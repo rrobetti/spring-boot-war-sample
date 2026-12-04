@@ -8,9 +8,24 @@ implementation before it was simplified. The current UI loads only Bootstrap
 and jQuery (with Popper bundled by Bootstrap); the old measurements are retained
 as historical evidence and are not claims about the current artifact.
 
-## Build and automated verification results
+## Current UI migration verification
 
-The final complete `mvn clean package` was executed using OpenJDK 21 and Maven
+Using OpenJDK 21 and Maven 3.9.8, `mvn clean package` succeeded with **84 tests,
+0 failures, 0 errors and 0 skipped**. The build produced a **106,489,271-byte**
+WAR with SHA-256
+`6f68b5994d294a36cc12292d8cef0a089e5e962e4f8b8bef4c386b93797476e7`.
+The WAR contains six local vendor files for Bootstrap and jQuery, and no
+removed UI-library assets.
+
+A local browser smoke test verified login, task counts, search, create, edit,
+delete, date input, and that markup in descriptions is displayed as plain text.
+The task count returned to 15 after deletion. The browser loaded only local
+Bootstrap/jQuery assets and same-origin application APIs; there were no remote
+requests or JavaScript errors.
+
+## Historical baseline before UI simplification
+
+The earlier complete `mvn clean package` was executed using OpenJDK 21 and Maven
 3.9.8 and succeeded:
 
 | Test class | Tests | Failures / errors / skipped |

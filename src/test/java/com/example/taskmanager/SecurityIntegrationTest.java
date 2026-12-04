@@ -93,18 +93,8 @@ class SecurityIntegrationTest {
 
     static Stream<String> protectedResources() {
         return Stream.of("/", "/index.html", "/css/app.css", "/js/app.js",
-                "/vendor/jquery/jquery.min.js", "/vendor/jquery-ui/jquery-ui.min.js",
-                "/vendor/jquery-ui/jquery-ui.min.css", "/vendor/bootstrap/css/bootstrap.min.css",
-                "/vendor/bootstrap/js/bootstrap.bundle.min.js", "/vendor/datatables/jquery.dataTables.min.js",
-                "/vendor/datatables/dataTables.bootstrap5.min.js", "/vendor/datatables/dataTables.bootstrap5.min.css",
-                "/vendor/tinymce/tinymce.min.js", "/vendor/tinymce/themes/silver/theme.min.js",
-                "/vendor/tinymce/icons/default/icons.min.js", "/vendor/tinymce/plugins/table/plugin.min.js",
-                "/vendor/tinymce/plugins/lists/plugin.min.js", "/vendor/tinymce/plugins/link/plugin.min.js",
-                "/vendor/tinymce/plugins/code/plugin.min.js", "/vendor/tinymce/plugins/wordcount/plugin.min.js",
-                "/vendor/tinymce/plugins/paste/plugin.min.js",
-                "/vendor/tinymce/skins/ui/oxide/skin.min.css", "/vendor/moment/moment.min.js",
-                "/vendor/d3/d3.min.js", "/vendor/semantic-ui/label.min.css",
-                "/vendor/semantic-ui/statistic.min.css");
+                "/vendor/jquery/jquery.min.js", "/vendor/bootstrap/css/bootstrap.min.css",
+                "/vendor/bootstrap/js/bootstrap.bundle.min.js");
     }
 
     @Test

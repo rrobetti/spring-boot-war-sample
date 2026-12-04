@@ -38,7 +38,12 @@
       var fragment = document.createElement('template');
       fragment.innerHTML = String(value || '');
       fragment.content.querySelectorAll('script,style,iframe,object').forEach(function (node) { node.remove(); });
-      return (fragment.content.textContent || '').replace(/\s+/g, ' ').trim();
+      fragment.content.querySelectorAll('br').forEach(function (node) { node.replaceWith(document.createTextNode('\n')); });
+      fragment.content.querySelectorAll('p,li,blockquote,div,h2,h3,h4').forEach(function (node) {
+        node.before(document.createTextNode('\n'));
+        node.after(document.createTextNode('\n'));
+      });
+      return (fragment.content.textContent || '').replace(/[ \t]+/g, ' ').replace(/ *\n */g, '\n').replace(/\n{3,}/g, '\n\n').trim();
     }
 
     function notify(message, type) {
@@ -119,7 +124,7 @@
       var priority = $('#priority-filter').val();
       var priorityOrder = { HIGH: 0, MEDIUM: 1, LOW: 2 };
       return tasks.filter(function (task) {
-        var text = (String(task.title || '') + ' ' + plainDescription(task.description)).toLocaleLowerCase();
+        var text = (String(task.title || '') + ' ' + plainDescription(task.description).replace(/\s+/g, ' ')).toLocaleLowerCase();
         return (!query || text.indexOf(query) !== -1) &&
           (!status || task.status === status) &&
           (!priority || task.priority === priority);
@@ -153,7 +158,7 @@
       shownTasks.forEach(function (task) {
         var row = $('<tr>').attr('data-task-id', task.id);
         var title = $('<td>').append($('<div>', { class: 'task-title' }).text(task.title || ''));
-        var description = plainDescription(task.description);
+        var description = plainDescription(task.description).replace(/\s+/g, ' ').trim();
         if (description) title.append($('<div>', { class: 'task-description' }).text(description.length > 130 ? description.slice(0, 130) + '\u2026' : description));
         row.append(title);
         row.append($('<td>').append(statusLabel(task.status)));
