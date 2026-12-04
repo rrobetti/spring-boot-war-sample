@@ -3,6 +3,11 @@
 Verification date: 2026-12-04. This application deliberately preserves the
 requested versions for **isolated compatibility testing, not production**.
 
+The build, WAR, and browser measurements below describe the earlier UI
+implementation before it was simplified. The current UI loads only Bootstrap
+and jQuery (with Popper bundled by Bootstrap); the old measurements are retained
+as historical evidence and are not claims about the current artifact.
+
 ## Build and automated verification results
 
 The final complete `mvn clean package` was executed using OpenJDK 21 and Maven
@@ -104,14 +109,8 @@ No Spring Boot executable-WAR repackage goal is configured.
 | Hibernate Validator | 8.0.3.Final | 8.0.3.Final | Tree; `@Valid` request DTO and entity validation |
 | H2 | 2.3.232 | 2.3.232 | Tree; in-memory database |
 | jQuery | 3.6.0 | 3.6.0 | Verified npm distribution and source header; AJAX/DOM/events |
-| jQuery UI | 1.13.0 | 1.13.0 | `jquery-ui-dist` distribution/header; date picker |
-| Bootstrap | 5.3.8 | 5.3.8 | Distribution/header; layout/forms/native modals |
-| DataTables | 1.13.11 | 1.13.11 | `datatables.net` distribution/header; table/search/sort/pages |
-| DataTables Bootstrap 5 integration | 1.13.11 | 1.13.11 | `datatables.net-bs5` distribution; Bootstrap styling |
-| TinyMCE | 5.10.9 | 5.10.9 | Distribution/source release; local rich-text editor |
-| Moment.js | 2.29.4 | 2.29.4 | Distribution/header; due dates and timestamps |
-| D3.js | 3.5.17 | 3.5.17 | Distribution/header; v3 scales, axes and SVG chart |
-| Semantic UI | 2.2.7 | 2.2.7 | `semantic-ui-css` distribution; label/statistic components |
+| Bootstrap | 5.3.8 | 5.3.8 | Distribution/header; layout/forms/native modals/progress |
+| Popper (bundled with Bootstrap) | 2.11.8 | 2.11.8 | Bundled distribution and required notice |
 
 Every requested version matches; none was silently substituted. OWASP Java HTML
 Sanitizer **20261110.1** is an additional necessary server-side HTML safety
@@ -142,22 +141,15 @@ All runtime JavaScript/CSS/theme/plugin/skin resources are inside the WAR.
 
 * Jakarta Servlet, Persistence and Validation APIs only; no legacy Java EE API
   implementation is introduced.
-* Bootstrap 5 uses its native JavaScript modal API. jQuery is loaded once and
-  jQuery UI widgets are bridged explicitly. TinyMCE auxiliary dialogs are not
-  blocked by Bootstrap's modal focus trap.
-* Semantic UI is intentionally limited to its standalone label and statistic
-  styles, avoiding global site/reset rules. These components require no remote
-  fonts or images. jQuery UI's referenced images are included.
-* TinyMCE uses the local silver theme, default icons, oxide skin and free plugins.
-  The full open-source distribution is present, with no premium components.
-  The application explicitly allows same-origin unload handlers through
-  `Permissions-Policy: unload=(self)` for modern browser compatibility with this
-  legacy version, without changing its distribution or suppressing console errors.
+* Bootstrap 5 uses its native JavaScript modal API. jQuery is loaded once for
+  DOM updates, events and AJAX. Browser-native APIs handle dates and timestamps;
+  jQuery and plain JavaScript implement table search, sorting, filtering and
+  pagination.
+* The status display uses Bootstrap progress components. Descriptions are plain
+  text in the UI and remain escaped when rendered; the server-side allowlist
+  sanitizer still protects HTML submitted through the API.
 * UTF-8 response encoding is enforced, including on external Tomcat; this is
   covered by security integration tests and Unicode roundtrip smoke checks.
-* D3 code uses v3 APIs, not modern modular D3 APIs.
-* Rich text is rebuilt conservatively before entering the legacy editor, and
-  independently sanitised by an OWASP allowlist at the server boundary.
 * Plain-text fields are escaped. User-supplied image/media/embed elements,
   handlers, unsafe protocols and styles are not retained.
 
@@ -177,10 +169,7 @@ features not used here; that reduces exposure but does not make the versions saf
 | Tomcat 10.1.55 | Rewrite valve control-flow/URL decoding, container authentication/authorization, HTTP/2 SNI validation | External server remains affected. No RewriteValve or container-managed authentication is configured by this app. Retained as required. |
 | Jackson Databind 2.21.2 (Boot-managed transitive) | Polymorphic validation/annotation bypasses, DNS/path deserialisation and resource-exhaustion issues | Input is a fixed DTO without polymorphic/default typing, DNS/path/XML temporal fields or JSON views. No automatic managed-version override; retained and documented. |
 | Jackson Core 2.21.2 (Boot-managed transitive) | Unbounded invalid-token error construction, numeric-input regex backtracking and async parser number-length bypass | No async/DataInput parser is explicitly configured. These remain known dependency risks; no automatic managed-version override. |
-| jQuery UI 1.13.0 | `GHSA-h6gj-6jjq-h8g9`, checkboxradio refresh XSS | Only datepicker is used, not checkboxradio refresh. Retained as required. |
-| TinyMCE 5.10.9 | Multiple editor XSS advisories, including protected comments, media, `data-mce-*`, noneditable regex, noscript, iframe and SVG handling | Unresolved upstream in the mandated version. Server-side sanitisation and restricted editor input/plugins reduce exposure, not a guarantee of immunity. |
-| Moment 2.29.4 | `GHSA-4p3w-j4w9-5jqw`, crafted locale path traversal | Browser distribution only, no Node locale loading. Retained as required. |
-| Other queried mandatory libraries | No matches returned for exact versions of Boot starter, Security, Data JPA, Hibernate ORM/Validator, H2, jQuery, Bootstrap, DataTables, D3 and Semantic UI | “No matches” is not a security guarantee. |
+| Other queried mandatory libraries | No matches returned for exact versions of Boot starter, Security, Data JPA, Hibernate ORM/Validator, H2, jQuery, Bootstrap and Popper | “No matches” is not a security guarantee. |
 
 Spring MVC advisory identifiers (links give current affected ranges):
 
@@ -216,19 +205,10 @@ Additional medium-severity annotation/deserialisation findings:
 `GHSA-5hh8-q8hv-fr38`, `GHSA-9fxm-vc8v-hj55`, `GHSA-5jmj-h7xm-6q6v`,
 `GHSA-hgj6-7826-r7m5`, `GHSA-rcqc-6cw3-h962`.
 
-TinyMCE identifiers and full frontend findings are preserved with affected
-ranges, severities and upstream links in the WAR's
-`META-INF/licenses/frontend-advisories.json` and `FRONTEND-NOTICES.txt`:
-`GHSA-vg35-5wq7-3x7w`, `GHSA-v98h-vmpc-fpqv`, `GHSA-q742-qvgc-gc2f`,
-`GHSA-9hcv-j9pv-qmph`, `GHSA-w9jx-4g6g-rp7x`, `GHSA-438c-3975-5x3f`,
-`GHSA-5359-pvf2-pw78`.
-
 ## Licensing
 
 No paid dependency or commercial extension is required.
 [THIRD-PARTY-LICENSES.md](THIRD-PARTY-LICENSES.md) covers the runtime graph,
 provided/test dependencies and redistribution obligations. The WAR contains
 licence texts/notices and corresponding copyleft sources under
-`META-INF/licenses/`. TinyMCE is the LGPL open-source edition; DataTables Editor
-and Tiny Cloud/premium plugins are absent. Source archives increase WAR size
-deliberately to meet redistribution obligations without a future source offer.
+`META-INF/licenses/`.

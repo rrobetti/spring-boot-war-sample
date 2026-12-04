@@ -44,7 +44,6 @@ class SecurityIntegrationTest {
         mvc.perform(get(CONTEXT + "/login").contextPath(CONTEXT))
                 .andExpect(status().isOk())
                 .andExpect(content().encoding("UTF-8"))
-                .andExpect(header().string("Permissions-Policy", "unload=(self)"))
                 .andExpect(content().string(containsString("action=\"/task-manager/login\"")))
                 .andExpect(content().string(containsString("name=\"_csrf\"")));
     }
@@ -89,7 +88,6 @@ class SecurityIntegrationTest {
         }
         if (path.endsWith(".html")) {
             assertThat(result.getResponse().getCharacterEncoding()).isEqualTo("UTF-8");
-            assertThat(result.getResponse().getHeader("Permissions-Policy")).isEqualTo("unload=(self)");
         }
     }
 

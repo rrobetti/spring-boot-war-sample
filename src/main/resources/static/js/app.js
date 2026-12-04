@@ -14,23 +14,20 @@
     var reloadRequested = false;
     var csrf = null;
     var chartCounts = { TODO: 0, IN_PROGRESS: 0, DONE: 0 };
-    var editorPromise;
+    var page = 0;
+    var pageSize = 10;
+    var sortKey = 'dueDate';
+    var sortAscending = true;
 
-    if (!$.fn.DataTable || !$.fn.datepicker || !window.bootstrap || !window.moment || !window.d3) {
+    if (!window.bootstrap) {
       notify('Some local application assets could not be loaded. Please reload the page or contact your administrator.', 'danger');
       $('#new-task-button, #refresh-button, #logout-button').prop('disabled', true);
       return;
     }
 
-    // Keep jQuery UI widgets distinct from Bootstrap; Bootstrap uses only its native API.
-    $.widget.bridge('uiButton', $.ui.button);
-    $.widget.bridge('uiTooltip', $.ui.tooltip);
-    $.fn.dataTable.ext.errMode = 'none';
-
     var taskModalElement = document.getElementById('task-modal');
     var deleteModalElement = document.getElementById('delete-modal');
-    // TinyMCE's link/table dialogs live outside the Bootstrap modal.
-    var taskModal = new bootstrap.Modal(taskModalElement, { focus: false });
+    var taskModal = new bootstrap.Modal(taskModalElement);
     var deleteModal = new bootstrap.Modal(deleteModalElement);
 
     function escapeHtml(value) {
@@ -42,44 +39,6 @@
       fragment.innerHTML = String(value || '');
       fragment.content.querySelectorAll('script,style,iframe,object').forEach(function (node) { node.remove(); });
       return (fragment.content.textContent || '').replace(/\s+/g, ' ').trim();
-    }
-
-    // Rebuild stored markup before handing it to the legacy editor; never retain data-mce attributes.
-    function safeEditorHtml(value) {
-      var source = document.createElement('template');
-      var output = document.createElement('div');
-      source.innerHTML = String(value || '');
-      var allowed = new Set('p br strong b em i u s ul ol li blockquote h2 h3 h4 a table thead tbody tfoot tr th td code pre span'.split(' '));
-      var blocked = new Set('script style iframe object embed svg math template link meta base img video audio source form input button textarea select'.split(' '));
-      function copy(node, parent) {
-        if (node.nodeType === Node.TEXT_NODE) {
-          parent.appendChild(document.createTextNode(node.textContent));
-          return;
-        }
-        if (node.nodeType !== Node.ELEMENT_NODE) return;
-        var tag = node.tagName.toLowerCase();
-        if (blocked.has(tag)) return;
-        var destination = parent;
-        if (allowed.has(tag)) {
-          destination = document.createElement(tag);
-          if (tag === 'a' && node.hasAttribute('href')) {
-            try {
-              var href = new URL(node.getAttribute('href'), document.baseURI);
-              if (['http:', 'https:', 'mailto:'].indexOf(href.protocol) !== -1) destination.setAttribute('href', node.getAttribute('href'));
-            } catch (ignored) { /* Drop malformed URLs. */ }
-          }
-          if (tag === 'td' || tag === 'th') {
-            ['colspan', 'rowspan'].forEach(function (name) {
-              var number = Number(node.getAttribute(name));
-              if (Number.isInteger(number) && number > 0 && number <= 100) destination.setAttribute(name, number);
-            });
-          }
-          parent.appendChild(destination);
-        }
-        Array.from(node.childNodes).forEach(function (child) { copy(child, destination); });
-      }
-      Array.from(source.content.childNodes).forEach(function (node) { copy(node, output); });
-      return output.innerHTML;
     }
 
     function notify(message, type) {
@@ -132,64 +91,111 @@
       }
     }
 
-    function statusLabel(value, type) {
-      if (type !== 'display') return statusNames[value] || String(value || '');
+    function statusLabel(value) {
       var key = Object.prototype.hasOwnProperty.call(statusNames, value) ? value : 'TODO';
-      return '<span class="ui label task-status status-' + key.toLowerCase() + '">' + escapeHtml(statusNames[value] || 'Unknown') + '</span>';
+      var badgeClass = { TODO: 'text-bg-secondary', IN_PROGRESS: 'text-bg-primary', DONE: 'text-bg-success' }[key];
+      return $('<span>', { class: 'badge task-status ' + badgeClass }).text(statusNames[value] || 'Unknown');
     }
 
-    var table = $('#tasks-table').DataTable({
-      data: [],
-      pageLength: 10,
-      lengthMenu: [10, 25, 50],
-      order: [[3, 'asc']],
-      autoWidth: false,
-      language: {
-        emptyTable: 'No tasks yet. Select \u201cNew task\u201d to get started.',
-        zeroRecords: 'No tasks match your search or filters.',
-        search: 'Search tasks:',
-        lengthMenu: 'Show _MENU_ tasks',
-        info: 'Showing _START_\u2013_END_ of _TOTAL_ tasks',
-        infoEmpty: 'No tasks to show',
-        infoFiltered: '(filtered from _MAX_ tasks)'
-      },
-      columns: [
-        { data: 'title', render: function (value, type, row) {
-          var description = plainDescription(row.description);
-          if (type !== 'display') return String(value || '') + ' ' + description;
-          return '<div class="task-title">' + escapeHtml(value) + '</div>' +
-            (description ? '<div class="task-description">' + escapeHtml(description.length > 130 ? description.slice(0, 130) + '\u2026' : description) + '</div>' : '');
-        } },
-        { data: 'status', render: statusLabel },
-        { data: 'priority', render: function (value, type) {
-          var key = Object.prototype.hasOwnProperty.call(priorityNames, value) ? value : 'MEDIUM';
-          if (type === 'sort' || type === 'type') return { HIGH: 0, MEDIUM: 1, LOW: 2 }[key];
-          if (type !== 'display') return priorityNames[value] || '';
-          return '<span class="priority priority-' + key.toLowerCase() + '">' + escapeHtml(priorityNames[value] || 'Unknown') + '</span>';
-        } },
-        { data: 'dueDate', defaultContent: '', render: function (value, type, row) {
-          if (type === 'sort' || type === 'type') return value || '9999-12-31';
-          if (!value) return type === 'display' ? '<span class="text-secondary">No due date</span>' : '';
-          var date = moment(value, 'YYYY-MM-DD', true);
-          if (!date.isValid()) return escapeHtml(value);
-          var overdue = row.status !== 'DONE' && date.isBefore(moment(), 'day');
-          return type === 'display' ? '<span class="' + (overdue ? 'due-overdue' : '') + '">' + escapeHtml(date.format('MMM D, YYYY')) + (overdue ? '<span class="visually-hidden"> (overdue)</span>' : '') + '</span>' : date.format('MMM D, YYYY');
-        } },
-        { data: null, orderable: false, searchable: false, render: function () {
-          return '<button type="button" class="btn btn-outline-secondary row-action me-2" data-action="edit">Edit<span class="visually-hidden"> task</span></button><button type="button" class="btn btn-outline-danger row-action" data-action="delete">Delete<span class="visually-hidden"> task</span></button>';
-        } }
-      ]
-    });
+    function validDueDate(value) {
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
+      var date = new Date(value + 'T00:00:00Z');
+      return !Number.isNaN(date.getTime()) && date.toISOString().slice(0, 10) === value;
+    }
 
-    // A table-specific predicate avoids changing the filters of other DataTables.
-    $.fn.dataTable.ext.search.push(function (settings, data, index) {
-      if (settings.nTable.id !== 'tasks-table') return true;
-      var row = table.row(index).data();
-      return (!$('#status-filter').val() || row.status === $('#status-filter').val()) &&
-        (!$('#priority-filter').val() || row.priority === $('#priority-filter').val());
+    function formattedDate(value) {
+      if (!validDueDate(value)) return value || '';
+      return new Intl.DateTimeFormat(undefined, { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' }).format(new Date(value + 'T00:00:00Z'));
+    }
+
+    function currentDate() {
+      var date = new Date();
+      return [date.getFullYear(), String(date.getMonth() + 1).padStart(2, '0'), String(date.getDate()).padStart(2, '0')].join('-');
+    }
+
+    function filteredTasks() {
+      var query = String($('#task-search').val() || '').trim().toLocaleLowerCase();
+      var status = $('#status-filter').val();
+      var priority = $('#priority-filter').val();
+      var priorityOrder = { HIGH: 0, MEDIUM: 1, LOW: 2 };
+      return tasks.filter(function (task) {
+        var text = (String(task.title || '') + ' ' + plainDescription(task.description)).toLocaleLowerCase();
+        return (!query || text.indexOf(query) !== -1) &&
+          (!status || task.status === status) &&
+          (!priority || task.priority === priority);
+      }).sort(function (left, right) {
+        var a = left[sortKey] || '';
+        var b = right[sortKey] || '';
+        if (sortKey === 'priority') {
+          a = priorityOrder[left.priority] == null ? 3 : priorityOrder[left.priority];
+          b = priorityOrder[right.priority] == null ? 3 : priorityOrder[right.priority];
+        } else {
+          a = String(a).toLocaleLowerCase();
+          b = String(b).toLocaleLowerCase();
+        }
+        if (sortKey === 'dueDate' && (!a || !b)) return !a ? (!b ? 0 : 1) : -1;
+        var comparison = a < b ? -1 : a > b ? 1 : 0;
+        return sortAscending ? comparison : -comparison;
+      });
+    }
+
+    function renderTasks() {
+      var visibleTasks = filteredTasks();
+      var pageCount = Math.ceil(visibleTasks.length / pageSize);
+      page = Math.min(page, Math.max(0, pageCount - 1));
+      var start = page * pageSize;
+      var shownTasks = visibleTasks.slice(start, start + pageSize);
+      var body = $('#tasks-table tbody').empty();
+      if (!shownTasks.length) {
+        $('<tr>').append($('<td>', { colspan: 5, class: 'text-center text-secondary py-4' })
+          .text(tasks.length ? 'No tasks match your search or filters.' : 'No tasks yet. Select “New task” to get started.')).appendTo(body);
+      }
+      shownTasks.forEach(function (task) {
+        var row = $('<tr>').attr('data-task-id', task.id);
+        var title = $('<td>').append($('<div>', { class: 'task-title' }).text(task.title || ''));
+        var description = plainDescription(task.description);
+        if (description) title.append($('<div>', { class: 'task-description' }).text(description.length > 130 ? description.slice(0, 130) + '\u2026' : description));
+        row.append(title);
+        row.append($('<td>').append(statusLabel(task.status)));
+        var priority = Object.prototype.hasOwnProperty.call(priorityNames, task.priority) ? task.priority : 'MEDIUM';
+        row.append($('<td>').append($('<span>', { class: 'priority priority-' + priority.toLowerCase() }).text(priorityNames[priority])));
+        var dueDate = $('<td>');
+        if (task.dueDate && validDueDate(task.dueDate)) {
+          var dueTime = $('<time>', { datetime: task.dueDate }).text(formattedDate(task.dueDate));
+          if (task.status !== 'DONE' && task.dueDate < currentDate()) dueTime.addClass('due-overdue').append($('<span>', { class: 'visually-hidden' }).text(' (overdue)'));
+          dueDate.append(dueTime);
+        } else {
+          dueDate.append($('<span>', { class: 'text-secondary' }).text(task.dueDate || 'No due date'));
+        }
+        row.append(dueDate);
+        var actions = $('<td>');
+        actions.append($('<button>', { type: 'button', class: 'btn btn-outline-secondary row-action me-2', 'data-action': 'edit' }).append('Edit', $('<span>', { class: 'visually-hidden' }).text(' task')));
+        actions.append($('<button>', { type: 'button', class: 'btn btn-outline-danger row-action', 'data-action': 'delete' }).append('Delete', $('<span>', { class: 'visually-hidden' }).text(' task')));
+        row.append(actions).appendTo(body);
+      });
+      var first = visibleTasks.length ? start + 1 : 0;
+      var last = Math.min(start + pageSize, visibleTasks.length);
+      $('#table-page-info').text('Showing ' + first + '–' + last + ' of ' + visibleTasks.length + ' tasks');
+      $('#previous-page').prop('disabled', page === 0);
+      $('#next-page').prop('disabled', page >= pageCount - 1);
+      $('#table-status').text(visibleTasks.length + ' tasks match the current filters.');
+    }
+
+    $('#task-search').on('input', function () { page = 0; renderTasks(); });
+    $('#status-filter, #priority-filter').on('change', function () { page = 0; renderTasks(); });
+    $('#previous-page').on('click', function () { if (page > 0) { page--; renderTasks(); } });
+    $('#next-page').on('click', function () {
+      if ((page + 1) * pageSize < filteredTasks().length) { page++; renderTasks(); }
     });
-    $('#status-filter, #priority-filter').on('change', function () { table.draw(); });
-    $('#task-due-date').datepicker({ dateFormat: 'yy-mm-dd', changeMonth: true, changeYear: true, constrainInput: true });
+    $('.table-sort').on('click', function () {
+      var nextKey = $(this).data('sort');
+      sortAscending = nextKey === sortKey ? !sortAscending : true;
+      sortKey = nextKey;
+      page = 0;
+      $('.table-sort').closest('th').removeAttr('aria-sort');
+      $(this).closest('th').attr('aria-sort', sortAscending ? 'ascending' : 'descending');
+      renderTasks();
+    });
 
     function updateOverview(counts, fromTasks) {
       var total = 0;
@@ -208,24 +214,29 @@
 
     function drawChart() {
       var container = document.getElementById('status-chart');
-      var width = Math.max(container.clientWidth, 240);
-      var height = 165;
-      var margin = { top: 22, right: 12, bottom: 30, left: 28 };
-      var innerWidth = width - margin.left - margin.right;
-      var innerHeight = height - margin.top - margin.bottom;
-      var values = Object.keys(chartCounts).map(function (key) { return { key: key, count: chartCounts[key] }; });
-      var description = values.map(function (item) { return statusNames[item.key] + ': ' + item.count; }).join(', ');
-      d3.select(container).selectAll('*').remove();
-      container.setAttribute('aria-label', description);
-      var svg = d3.select(container).append('svg').attr('viewBox', '0 0 ' + width + ' ' + height).attr('aria-hidden', 'true');
-      var plot = svg.append('g').attr('transform', 'translate(' + margin.left + ',' + margin.top + ')');
-      var x = d3.scale.ordinal().domain(values.map(function (item) { return item.key; })).rangeRoundBands([0, innerWidth], 0.5);
-      var maximum = Math.max(1, d3.max(values, function (item) { return item.count; }));
-      var y = d3.scale.linear().domain([0, maximum]).nice().range([innerHeight, 0]);
-      plot.append('g').attr('class', 'axis').call(d3.svg.axis().scale(y).orient('left').ticks(Math.min(maximum, 4)).tickFormat(d3.format('d')).tickSize(-innerWidth));
-      plot.append('g').attr('class', 'axis').attr('transform', 'translate(0,' + innerHeight + ')').call(d3.svg.axis().scale(x).orient('bottom').tickSize(0).tickPadding(10).tickFormat(function (key) { return statusNames[key]; }));
-      plot.selectAll('.bar').data(values).enter().append('rect').attr('class', 'bar').attr('x', function (item) { return x(item.key); }).attr('width', x.rangeBand()).attr('y', function (item) { return y(item.count); }).attr('height', function (item) { return innerHeight - y(item.count); }).attr('rx', 4).style('fill', function (item) { return { TODO: '#94a3b8', IN_PROGRESS: '#7770e7', DONE: '#36ad82' }[item.key]; });
-      plot.selectAll('.bar-count').data(values).enter().append('text').attr('class', 'bar-count').attr('text-anchor', 'middle').attr('x', function (item) { return x(item.key) + x.rangeBand() / 2; }).attr('y', function (item) { return y(item.count) - 7; }).text(function (item) { return item.count; });
+      var keys = Object.keys(chartCounts);
+      var total = keys.reduce(function (sum, key) { return sum + chartCounts[key]; }, 0);
+      var progress = $('<div>', { class: 'progress mb-4', role: 'img', 'aria-label': keys.map(function (key) { return statusNames[key] + ': ' + chartCounts[key]; }).join(', ') });
+      var legend = $('<div>', { class: 'chart-legend' });
+      keys.forEach(function (key) {
+        var count = chartCounts[key];
+        var percentage = total ? count / total * 100 : 0;
+        if (percentage) {
+          progress.append($('<div>', {
+            class: 'progress-bar chart-' + key.toLowerCase(),
+            role: 'progressbar',
+            style: 'width: ' + percentage + '%',
+            'aria-valuenow': Math.round(percentage),
+            'aria-valuemin': 0,
+            'aria-valuemax': 100,
+            'aria-label': statusNames[key] + ': ' + count
+          }));
+        }
+        legend.append($('<div>', { class: 'chart-legend-item' })
+          .append($('<strong>').text(count))
+          .append(document.createTextNode(statusNames[key])));
+      });
+      $(container).empty().append(progress, legend).attr('aria-label', 'Task status chart: ' + progress.attr('aria-label'));
     }
 
     async function loadTasks() {
@@ -241,9 +252,7 @@
         var result = await $.ajax({ url: 'api/tasks', dataType: 'json', cache: false });
         if (!Array.isArray(result)) throw new Error('Unexpected task response');
         tasks = result;
-        table.clear().rows.add(tasks).draw(false);
-        if (table.page.info().pages > 0 && table.page() >= table.page.info().pages) table.page('last').draw('page');
-        $('#table-status').text(tasks.length + ' tasks loaded.');
+        renderTasks();
         var fallbackCounts = { TODO: 0, IN_PROGRESS: 0, DONE: 0 };
         tasks.forEach(function (task) { if (Object.prototype.hasOwnProperty.call(fallbackCounts, task.status)) fallbackCounts[task.status]++; });
         try {
@@ -268,62 +277,21 @@
       }
     }
 
-    function ensureEditor() {
-      if (editorPromise) return editorPromise;
-      if (!window.tinymce) {
-        editorPromise = Promise.resolve(null);
-        notify('The rich-text editor could not load. You can still edit the description as plain text.', 'danger');
-        return editorPromise;
-      }
-      editorPromise = tinymce.init({
-        selector: '#task-description',
-        base_url: 'vendor/tinymce',
-        suffix: '.min',
-        theme: 'silver',
-        icons: 'default',
-        skin: 'oxide',
-        plugins: 'lists link table code wordcount paste',
-        toolbar: 'undo redo | bold italic | bullist numlist | link table | removeformat code',
-        menubar: false,
-        branding: false,
-        promotion: false,
-        height: 260,
-        resize: false,
-        browser_spellcheck: true,
-        iframe_attrs: { allow: 'unload' },
-        convert_urls: false,
-        paste_data_images: false,
-        paste_block_drop: true,
-        paste_preprocess: function (plugin, args) { args.content = safeEditorHtml(args.content); },
-        valid_elements: 'p,br,strong,b,em,i,u,s,ul,ol,li,blockquote,h2,h3,h4,a[href|title],table,thead,tbody,tfoot,tr,th[colspan|rowspan],td[colspan|rowspan],code,pre,span',
-        content_css: 'vendor/tinymce/skins/content/default/content.min.css',
-        content_style: 'body { font-family: system-ui, sans-serif; font-size: 14px; }',
-        setup: function (editor) {
-          editor.on('init', function () { editor.getBody().setAttribute('aria-label', 'Task description'); });
-          editor.on('BeforeSetContent', function (event) { event.content = safeEditorHtml(event.content); });
-        }
-      }).then(function (editors) { return editors[0]; }).catch(function () {
-        notify('The rich-text editor could not load. You can still edit the description as plain text.', 'danger');
-        $('#task-description').show();
-        return null;
-      });
-      return editorPromise;
-    }
-
     function showTimestamp(selector, value) {
-      var date = value ? moment(value, moment.ISO_8601, true) : null;
+      var date = value ? new Date(value) : null;
       var element = $(selector);
-      if (date && date.isValid()) {
+      if (date && !Number.isNaN(date.getTime())) {
         var hasTimezone = /(?:Z|[+-]\d{2}:?\d{2})$/i.test(value);
-        element.attr('datetime', hasTimezone ? date.toISOString() : value).text(hasTimezone ?
-          date.local().format('MMM D, YYYY [at] h:mm A [UTC]Z') :
-          date.format('MMM D, YYYY [at] h:mm A') + ' (server local time)');
+        var options = { year: 'numeric', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' };
+        if (hasTimezone) options.timeZoneName = 'short';
+        element.attr('datetime', hasTimezone ? date.toISOString() : value)
+          .text(new Intl.DateTimeFormat(undefined, options).format(date) + (hasTimezone ? '' : ' (server local time)'));
       } else {
         element.removeAttr('datetime').text('Not available');
       }
     }
 
-    async function openTask(task, trigger) {
+    function openTask(task, trigger) {
       editingId = task ? task.id : null;
       returnFocus = trigger;
       $('#task-form')[0].reset();
@@ -340,8 +308,6 @@
       showTimestamp('#task-updated-at', task && task.updatedAt);
       $('#task-description').val(task ? plainDescription(task.description) : '');
       taskModal.show();
-      var editor = await ensureEditor();
-      if (editor) editor.setContent(safeEditorHtml(task ? task.description || '' : ''));
     }
 
     taskModalElement.addEventListener('shown.bs.modal', function () { $('#task-title').trigger('focus'); });
@@ -349,21 +315,6 @@
     taskModalElement.addEventListener('hidden.bs.modal', function () {
       if (returnFocus && returnFocus.isConnected) returnFocus.focus();
       else $('#new-task-button').trigger('focus');
-    });
-    taskModalElement.addEventListener('keydown', function (event) {
-      if (event.key !== 'Tab') return;
-      var focusable = Array.from(taskModalElement.querySelectorAll('a[href],button,input,select,textarea,iframe,[tabindex]')).filter(function (element) {
-        return !element.disabled && element.tabIndex >= 0 && element.getClientRects().length;
-      });
-      var first = focusable[0];
-      var last = focusable[focusable.length - 1];
-      if (event.shiftKey && document.activeElement === first) {
-        event.preventDefault();
-        last.focus();
-      } else if (!event.shiftKey && document.activeElement === last) {
-        event.preventDefault();
-        first.focus();
-      }
     });
     deleteModalElement.addEventListener('shown.bs.modal', function () { $('#cancel-delete-button').trigger('focus'); });
     deleteModalElement.addEventListener('hide.bs.modal', function (event) { if (deleting) event.preventDefault(); });
@@ -374,7 +325,8 @@
     $('#new-task-button').on('click', function () { openTask(null, this); });
     $('#refresh-button').on('click', loadTasks);
     $('#tasks-table').on('click', 'button[data-action]', function () {
-      var task = table.row($(this).closest('tr')).data();
+      var id = $(this).closest('tr').attr('data-task-id');
+      var task = tasks.find(function (item) { return String(item.id) === id; });
       if (!task) return;
       if ($(this).data('action') === 'edit') {
         openTask(task, this);
@@ -392,7 +344,7 @@
       if (saving) return;
       var title = String($('#task-title').val()).trim();
       var dueDate = String($('#task-due-date').val()).trim();
-      var invalidDate = dueDate && !moment(dueDate, 'YYYY-MM-DD', true).isValid();
+      var invalidDate = dueDate && !validDueDate(dueDate);
       $('#task-title').toggleClass('is-invalid', !title || title.length > 150).attr('aria-invalid', !title || title.length > 150 ? 'true' : 'false');
       $('#task-due-date').toggleClass('is-invalid', !!invalidDate).attr('aria-invalid', invalidDate ? 'true' : 'false');
       if (!title || title.length > 150 || invalidDate) {
@@ -404,10 +356,9 @@
       $('#form-error').prop('hidden', true);
       $('#save-task-button').prop('disabled', true).text('Saving\u2026');
       try {
-        var editor = await ensureEditor();
         await mutate(editingId === null ? 'api/tasks' : 'api/tasks/' + encodeURIComponent(editingId), editingId === null ? 'POST' : 'PUT', {
           title: title,
-          description: editor ? safeEditorHtml(editor.getContent()) : escapeHtml($('#task-description').val()),
+          description: escapeHtml($('#task-description').val()),
           status: $('#task-status').val(),
           priority: $('#task-priority').val(),
           dueDate: dueDate || null
@@ -454,8 +405,6 @@
         $(this).prop('disabled', false);
       }
     });
-    var resizeTimer;
-    $(window).on('resize', function () { window.clearTimeout(resizeTimer); resizeTimer = window.setTimeout(drawChart, 150); });
     loadTasks();
   });
 })(window.jQuery);

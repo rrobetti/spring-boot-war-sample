@@ -21,15 +21,12 @@ This is a controlled compatibility fixture, **not a production application**.
 | Local frontend | Exact version / actual use |
 |---|---|
 | jQuery | 3.6.0 — DOM, events and AJAX |
-| jQuery UI | 1.13.0 — due-date picker |
 | Bootstrap | 5.3.8 — layout, forms and native modal |
-| DataTables + Bootstrap 5 integration | 1.13.11 — search, sort and pagination |
-| TinyMCE (open source) | 5.10.9 — rich-text descriptions |
-| Moment.js | 2.29.4 — date/time display |
-| D3.js | 3.5.17 — status bar chart |
-| Semantic UI | 2.2.7 — isolated labels and statistics components |
+| Popper (bundled with Bootstrap) | 2.11.8 — Bootstrap positioning |
 
-All distributions are committed under `src/main/resources/static/vendor/`.
+Only Bootstrap and jQuery are used by the UI; browser-native APIs handle task
+table sorting, filtering, dates, and the progress display. The distributions are
+committed under `src/main/resources/static/vendor/`.
 No CDN, Node.js, npm, API key or external service is needed to build or run.
 Maven needs repository access on the first build (or a populated local cache).
 The only additional application library is OWASP Java HTML Sanitizer 20261110.1,
@@ -120,8 +117,8 @@ database for shared-data testing.
 ## REST API
 
 All endpoints require the authenticated session cookie. JSON DTOs, not entities,
-are exchanged. List search, sorting and status/priority filtering are performed
-by the browser's DataTables instance.
+are exchanged. List search, sorting and status/priority filtering are performed in the browser
+using jQuery and native JavaScript.
 
 | Method | Path (relative to application context) | Result |
 |---|---|---|
@@ -181,40 +178,34 @@ automatically. CSRF protection is not disabled for the API.
 ## Browser acceptance checklist
 
 - [ ] Open `/task-manager/` and log in with the test account.
-- [ ] Check that 15 samples, summary counts and the status chart appear.
+- [ ] Check that 15 samples, summary counts and the Bootstrap progress display appear.
 - [ ] Create, inspect, edit and delete a task; cancel a delete as well.
-- [ ] Open the jQuery UI date picker and save an optional due date.
-- [ ] Use TinyMCE formatting and its link dialog inside the Bootstrap modal;
-      save and reopen the rich description. Check keyboard navigation/focus.
-- [ ] Search, sort, paginate and filter by status and priority in DataTables.
-- [ ] Check Moment's formatted dates and timestamps.
-- [ ] Verify D3 chart and Semantic UI statistics/labels update after changes.
+- [ ] Enter an optional due date using the browser's date input.
+- [ ] Save and reopen a plain-text description; check modal keyboard navigation/focus.
+- [ ] Search, sort, paginate and filter by status and priority.
+- [ ] Check browser-formatted dates and timestamps.
+- [ ] Verify counts and progress display update after task changes.
 - [ ] Check blank/oversized titles show errors and unsuccessful requests notify.
 - [ ] Log out and confirm the application/API is protected again.
 - [ ] In developer tools, confirm no JavaScript errors and all resources are
-      served locally, including TinyMCE plugins, skin, theme and icons.
+      served locally, with no external requests.
 - [ ] Disconnect external networking after deployment and repeat CRUD.
 - [ ] Redeploy and confirm the database resets to 15 samples.
 - [ ] Repeat at another context path (rename WAR, deploy one copy at a time).
 
 ## Compatibility, licensing and security
 
-Bootstrap is the layout framework. Semantic UI uses only its standalone label
-and statistic CSS, without its global reset/site styles or JavaScript. jQuery is
-loaded once; the UI bridges jQuery UI plugin names and uses Bootstrap 5's native
-modal API with its focus trap disabled for TinyMCE auxiliary dialogs. D3 uses
-v3 APIs and TinyMCE uses v5's local open-source plugins. A same-origin-only
-`Permissions-Policy: unload=(self)` header permits the legacy editor's unload
-handler in modern Chromium; vendor code is not patched and console messages
-are not suppressed. Responses explicitly use UTF-8.
+Bootstrap supplies layout, form, modal, badge, and progress styles. jQuery is
+loaded once for DOM updates, events, and AJAX; Bootstrap 5's native API controls
+the modals. The rest of the UI uses browser-native date and internationalized
+date/time APIs. Responses explicitly use UTF-8.
 
-Task titles and plain text are escaped. A server-side OWASP allowlist sanitises
-rich HTML; scripts, styles, handlers, embeds and unsafe URL schemes are removed.
-TinyMCE is not the security boundary. Do not add a raw-HTML rendering path or
-disable sanitisation.
+Task titles and descriptions are rendered as text. A server-side OWASP allowlist
+continues to sanitize rich HTML submitted through the API; scripts, styles,
+handlers, embeds and unsafe URL schemes are removed. Do not add a raw-HTML
+rendering path or disable sanitisation.
 
-All software is free/open source; no Tiny Cloud, premium plugins or DataTables
-Editor are used. See [THIRD-PARTY-LICENSES.md](THIRD-PARTY-LICENSES.md) for exact
+All software is free/open source. See [THIRD-PARTY-LICENSES.md](THIRD-PARTY-LICENSES.md) for exact
 licences, upstream URLs, obligations and corresponding-source availability.
 Licence texts, notices and redistributable copyleft sources are included in the
 WAR's `META-INF/licenses/`. Preserve them when redistributing.
@@ -234,13 +225,13 @@ or comprehensive vulnerability assessment is claimed.
 * **404:** check WAR filename/context, deployment logs and the trailing `/`.
 * **401 / redirect:** log in and retain the session cookie.
 * **403 on writes:** retrieve a fresh CSRF token for the current session.
-* **Missing editor/datepicker:** inspect local asset requests and browser console;
+* **Missing frontend assets:** inspect local asset requests and browser console;
   do not replace missing resources with a CDN.
 * **Data disappeared:** expected after restart/redeployment.
 
 Completion requires the exact-version build and automated tests to pass, a
-standard inspected WAR with only H2 and no embedded Tomcat, all eight frontend
-libraries used locally, CRUD/authentication/CSRF working, startup failure tests
+standard inspected WAR with only H2 and no embedded Tomcat, Bootstrap and jQuery
+served locally, CRUD/authentication/CSRF working, startup failure tests
 for missing credentials, and packaged notices/sources. External-Tomcat smoke
 results and any remaining manual acceptance work are recorded in the dependency
 verification report; automated API tests alone do not prove browser acceptance.

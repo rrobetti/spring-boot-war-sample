@@ -124,8 +124,7 @@ modified build, repackage and redeploy on Tomcat. There is no application-impose
 prohibition on modification or reverse engineering for debugging such changes.
 Do not add contractual or technical restrictions preventing those LGPL rights.
 The complete LGPL-2.1 text is in `backend/standard/LGPL-2.1.txt`; the GPL-2.0
-reference text is also supplied. TinyMCE has analogous browser-library
-replacement rights and its own full source archive (below).
+reference text is also supplied.
 
 ## License obligation key
 
@@ -148,31 +147,24 @@ The actual bundled upstream license texts prevail over this short summary.
 ## Frontend distributions
 
 All rows below have **no mandatory paid license** for the listed open-source
-distribution. No TinyMCE premium plugin, paid cloud service, Bootstrap commercial
-theme or proprietary DataTables Editor is included.
+distributions. Only Bootstrap and jQuery are used by the UI; Popper is included
+in Bootstrap's bundle.
 
 | Component | Exact version | License | Official source / applicable obligations |
 |---|---|---|---|
 | jQuery (including Sizzle) | 3.6.0 | MIT | [jquery/jquery:3.6.0](https://github.com/jquery/jquery/tree/3.6.0); preserve jQuery and bundled Sizzle notices |
-| jQuery UI | 1.13.0 | MIT | [jquery/jquery-ui:1.13.0](https://github.com/jquery/jquery-ui/tree/1.13.0); retain license/copyright |
 | Bootstrap | 5.3.8 | MIT | [twbs/bootstrap:v5.3.8](https://github.com/twbs/bootstrap/tree/v5.3.8); retain license/copyright |
 | Popper (in Bootstrap bundle) | 2.11.8 | MIT | [floating-ui/floating-ui:v2.11.8](https://github.com/floating-ui/floating-ui/tree/v2.11.8); retain bundled notice |
-| DataTables core and Bootstrap 5 integration | 1.13.11 | MIT | [DataTables/DataTablesSrc:1.13.11](https://github.com/DataTables/DataTablesSrc/tree/1.13.11), [Dist-DataTables-Bootstrap5:1.13.11](https://github.com/DataTables/Dist-DataTables-Bootstrap5/tree/1.13.11); retain both distributions' notices |
-| TinyMCE Community | 5.10.9 | LGPL-2.1-or-later | [tinymce/tinymce:5.10.9](https://github.com/tinymce/tinymce/tree/5.10.9); source/build files in `tinymce-5.10.9-source.tar.gz`, LGPL and GPL reference texts in `tinymce-5.10.9/`; permit modified library replacement and debugging/reverse engineering |
-| Moment.js | 2.29.4 | MIT | [moment/moment:2.29.4](https://github.com/moment/moment/tree/2.29.4); retain license/copyright |
-| D3 v3 | 3.5.17 | BSD-3-Clause | [d3/d3:v3.5.17](https://github.com/d3/d3/tree/v3.5.17); preserve copyright, conditions/disclaimer; no endorsement |
-| Semantic UI | 2.2.7 | MIT | [Semantic-Org/Semantic-UI:2.2.7](https://github.com/Semantic-Org/Semantic-UI/tree/2.2.7); retain license/copyright |
 
 See `META-INF/licenses/frontend-provenance.json` and `FRONTEND-NOTICES.txt` for
-the installed files, official origins, integrity hashes and TinyMCE rebuilding
-and replacement instructions. The frontend source archive and original notices
-are shipped with the WAR, not dependent on external source availability.
+the installed files, official origins, integrity hashes and original notices.
+These notices are shipped with the WAR, not dependent on external source
+availability.
 
-**Security is separate from licensing.** The deliberately pinned historical
-frontend versions have known advisories, including jQuery UI, Moment and
-TinyMCE; see `frontend-advisories.json`. The managed Jackson 2.21.2 dependencies
-also require review of known DoS/polymorphism-related advisories. This license
-audit is not a claim that those versions are safe. The optional sanitizer is
+**Security is separate from licensing.** The managed Jackson 2.21.2 dependencies
+require review of known DoS/polymorphism-related advisories. See
+`frontend-advisories.json` for exact-version checks of the retained frontend
+packages. This license audit is not a claim that those versions are safe. The optional sanitizer is
 **20261110.1**, not vulnerable predecessor 20240325.1; no obsolete shim jars are
 included in this inventory.
 
