@@ -1,0 +1,24 @@
+LOCALLY PACKAGED FRONTEND LIBRARIES
+
+These are unmodified upstream distribution files, not CDN dependencies.
+frontend-provenance.json records exact versions, verified source URLs, npm
+integrity values, distribution SHA-256 values, and individual packaged file
+SHA-256 values. Original copyright/license headers are retained.
+
+Library                 Version    License       License directory
+jQuery                  3.6.0      MIT           jquery-3.6.0
+  bundled Sizzle                   MIT           jquery-3.6.0/external/sizzle
+Bootstrap               5.3.8      MIT           bootstrap-5.3.8
+  bundled Popper core   2.11.8     MIT           popperjs-core-2.11.8
+
+Only Bootstrap and jQuery are used by the UI. Bootstrap includes Popper in its
+bundle; the separate Popper notice is retained. Preserve these licenses when
+redistributing the WAR.
+
+EXACT-VERSION SECURITY CHECKS
+
+Advisory lookup is a point-in-time dependency review, not proof of
+exploitability or a comprehensive security assessment. Exact-version results
+for the retained frontend packages are recorded in frontend-advisories.json.
+No advisory matches were returned for the exact versions queried. “No matches”
+is not a security guarantee.

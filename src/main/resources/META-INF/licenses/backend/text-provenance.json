@@ -1,0 +1,144 @@
+[
+  {
+    "file": "com.zaxxer.HikariCP-6.3.3/upstream/LICENSE",
+    "url": "https://raw.githubusercontent.com/brettwooldridge/HikariCP/HikariCP-6.3.3/LICENSE"
+  },
+  {
+    "file": "io.smallrye.jandex-3.2.0/upstream/LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/smallrye/jandex/3.2.0/LICENSE.txt"
+  },
+  {
+    "file": "org.hibernate.validator.hibernate-validator-8.0.3.Final/upstream/license.txt",
+    "url": "https://raw.githubusercontent.com/hibernate/hibernate-validator/8.0.3.Final/license.txt"
+  },
+  {
+    "file": "jakarta.validation.jakarta.validation-api-3.0.2/upstream/license.txt",
+    "url": "https://raw.githubusercontent.com/jakartaee/validation/3.0.2/license.txt"
+  },
+  {
+    "file": "com.googlecode.owasp-java-html-sanitizer.owasp-java-html-sanitizer-20261110.1/upstream/COPYING",
+    "url": "https://raw.githubusercontent.com/OWASP/java-html-sanitizer/release-20261110.1/COPYING"
+  },
+  {
+    "file": "org.antlr.antlr4-runtime-4.13.0/upstream/LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/antlr/antlr4/4.13.0/LICENSE.txt"
+  },
+  {
+    "file": "org.jboss.logging.jboss-logging-3.6.3.Final/upstream/LICENSE.txt",
+    "url": "https://raw.githubusercontent.com/jboss-logging/jboss-logging/v3.6.3.Final/LICENSE.txt"
+  },
+  {
+    "file": "com.sun.istack.istack-commons-runtime-4.1.2/upstream/LICENSE.md",
+    "url": "https://raw.githubusercontent.com/eclipse-ee4j/jaxb-istack-commons/4.1.2/LICENSE.md"
+  },
+  {
+    "file": "org.hibernate.common.hibernate-commons-annotations-7.0.3.Final/upstream/LICENSE",
+    "url": "https://raw.githubusercontent.com/hibernate/hibernate-commons-annotations/7.0.3.Final/LICENSE"
+  },
+  {
+    "file": "ch.qos.logback.logback-classic-1.5.32/upstream/LICENSE.txt",
+    "source_archive": "source/logback-1.5.32.tar.gz",
+    "archive_member": "logback-v_1.5.32/LICENSE.txt"
+  },
+  {
+    "file": "ch.qos.logback.logback-core-1.5.32/upstream/LICENSE.txt",
+    "source_archive": "source/logback-1.5.32.tar.gz",
+    "archive_member": "logback-v_1.5.32/LICENSE.txt"
+  },
+  {
+    "file": "org.yaml.snakeyaml-2.4/upstream/SOURCE-COPYRIGHT-HEADER.txt",
+    "url": "https://repo.maven.apache.org/maven2/org/yaml/snakeyaml/2.4/snakeyaml-2.4-sources.jar",
+    "archive_member": "org/yaml/snakeyaml/TypeDescription.java"
+  },
+  {
+    "file": "org.yaml.snakeyaml-2.4/upstream/LICENSE-2.0.txt",
+    "standard_license_text_copied_from": "io.smallrye.jandex-3.2.0/upstream/LICENSE.txt"
+  },
+  {
+    "file": "org.hibernate.orm.hibernate-core-6.6.49.Final/upstream/lgpl.txt",
+    "source_archive": "source/hibernate-orm-6.6.49.Final.tar.gz",
+    "archive_member": "hibernate-orm-6.6.49/lgpl.txt"
+  },
+  {
+    "file": "com.h2database.h2-2.3.232/upstream/LICENSE.txt",
+    "source_archive": "source/h2-2.3.232.tar.gz",
+    "archive_member": "h2database-version-2.3.232/LICENSE.txt"
+  },
+  {
+    "file": "com.jayway.jsonpath.json-path-2.9.0/upstream/SOURCE-COPYRIGHT-HEADER.txt",
+    "url": "https://repo.maven.apache.org/maven2/com/jayway/jsonpath/json-path/2.9.0/json-path-2.9.0-sources.jar",
+    "archive_member": "com/jayway/jsonpath/PathNotFoundException.java"
+  },
+  {
+    "file": "com.jayway.jsonpath.json-path-2.9.0/upstream/LICENSE-2.0.txt",
+    "standard_license_text_copied_from": "io.smallrye.jandex-3.2.0/upstream/LICENSE.txt"
+  },
+  {
+    "file": "net.minidev.json-smart-2.5.2/upstream/SOURCE-COPYRIGHT-HEADER.txt",
+    "url": "https://repo.maven.apache.org/maven2/net/minidev/json-smart/2.5.2/json-smart-2.5.2-sources.jar",
+    "archive_member": "net/minidev/json/JSONArray.java"
+  },
+  {
+    "file": "net.minidev.json-smart-2.5.2/upstream/LICENSE-2.0.txt",
+    "standard_license_text_copied_from": "io.smallrye.jandex-3.2.0/upstream/LICENSE.txt"
+  },
+  {
+    "file": "net.minidev.accessors-smart-2.5.2/upstream/SOURCE-COPYRIGHT-HEADER.txt",
+    "url": "https://repo.maven.apache.org/maven2/net/minidev/accessors-smart/2.5.2/accessors-smart-2.5.2-sources.jar",
+    "archive_member": "net/minidev/asm/ASMUtil.java"
+  },
+  {
+    "file": "net.minidev.accessors-smart-2.5.2/upstream/LICENSE-2.0.txt",
+    "standard_license_text_copied_from": "io.smallrye.jandex-3.2.0/upstream/LICENSE.txt"
+  },
+  {
+    "file": "org.ow2.asm.asm-9.7.1/upstream/SOURCE-COPYRIGHT-HEADER.txt",
+    "url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.7.1/asm-9.7.1-sources.jar",
+    "archive_member": "org/objectweb/asm/AnnotationVisitor.java"
+  },
+  {
+    "file": "org.assertj.assertj-core-3.27.7/upstream/SOURCE-COPYRIGHT-HEADER.txt",
+    "url": "https://repo.maven.apache.org/maven2/org/assertj/assertj-core/3.27.7/assertj-core-3.27.7-sources.jar",
+    "archive_member": "org/assertj/core/api/AbstractDurationAssert.java"
+  },
+  {
+    "file": "org.assertj.assertj-core-3.27.7/upstream/LICENSE-2.0.txt",
+    "standard_license_text_copied_from": "io.smallrye.jandex-3.2.0/upstream/LICENSE.txt"
+  },
+  {
+    "file": "org.awaitility.awaitility-4.2.2/upstream/SOURCE-COPYRIGHT-HEADER.txt",
+    "url": "https://repo.maven.apache.org/maven2/org/awaitility/awaitility/4.2.2/awaitility-4.2.2-sources.jar",
+    "archive_member": "org/awaitility/Durations.java"
+  },
+  {
+    "file": "org.awaitility.awaitility-4.2.2/upstream/LICENSE-2.0.txt",
+    "standard_license_text_copied_from": "io.smallrye.jandex-3.2.0/upstream/LICENSE.txt"
+  },
+  {
+    "file": "org.skyscreamer.jsonassert-1.5.3/upstream/SOURCE-COPYRIGHT-HEADER.txt",
+    "url": "https://repo.maven.apache.org/maven2/org/skyscreamer/jsonassert/1.5.3/jsonassert-1.5.3-sources.jar",
+    "archive_member": "org/skyscreamer/jsonassert/comparator/JSONCompareUtil.java"
+  },
+  {
+    "file": "org.skyscreamer.jsonassert-1.5.3/upstream/LICENSE-2.0.txt",
+    "standard_license_text_copied_from": "io.smallrye.jandex-3.2.0/upstream/LICENSE.txt"
+  },
+  {
+    "file": "com.vaadin.external.google.android-json-0.0.20131108.vaadin1/upstream/SOURCE-COPYRIGHT-HEADER.txt",
+    "url": "https://repo.maven.apache.org/maven2/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1-sources.jar",
+    "archive_member": "org/json/JSONObject.java"
+  },
+  {
+    "file": "com.vaadin.external.google.android-json-0.0.20131108.vaadin1/upstream/LICENSE-2.0.txt",
+    "standard_license_text_copied_from": "io.smallrye.jandex-3.2.0/upstream/LICENSE.txt"
+  },
+  {
+    "file": "org.xmlunit.xmlunit-core-2.10.4/upstream/SOURCE-COPYRIGHT-HEADER.txt",
+    "url": "https://repo.maven.apache.org/maven2/org/xmlunit/xmlunit-core/2.10.4/xmlunit-core-2.10.4-sources.jar",
+    "archive_member": "org/xmlunit/xpath/XPathEngine.java"
+  },
+  {
+    "file": "org.xmlunit.xmlunit-core-2.10.4/upstream/LICENSE-2.0.txt",
+    "standard_license_text_copied_from": "io.smallrye.jandex-3.2.0/upstream/LICENSE.txt"
+  }
+]

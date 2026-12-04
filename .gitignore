@@ -22,3 +22,13 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# Maven output and local editor files
+target/
+.idea/
+*.iml
+
+# Redistributable corresponding sources, intentionally shipped with the WAR
+!src/main/resources/META-INF/licenses/**/*.tar.gz
+!src/main/resources/META-INF/licenses/**/*.zip
+!src/main/resources/META-INF/licenses/**/*-sources.jar

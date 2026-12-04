@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-12-04",
+  "source": "GitHub Advisory Database REST API, exact-version queries; additionally checked with required advisory tool before acquisition.",
+  "results": [
+    {
+      "package": "jquery",
+      "version": "3.6.0",
+      "query_url": "https://api.github.com/advisories?ecosystem=npm&affects=jquery%403.6.0&per_page=100",
+      "advisories": []
+    },
+    {
+      "package": "bootstrap",
+      "version": "5.3.8",
+      "query_url": "https://api.github.com/advisories?ecosystem=npm&affects=bootstrap%405.3.8&per_page=100",
+      "advisories": []
+    },
+    {
+      "package": "@popperjs/core",
+      "version": "2.11.8",
+      "query_url": "https://api.github.com/advisories?ecosystem=npm&affects=%40popperjs%2Fcore%402.11.8&per_page=100",
+      "advisories": []
+    }
+  ]
+}

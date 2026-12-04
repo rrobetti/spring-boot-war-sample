@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "package": "jquery",
+      "version": "3.6.0",
+      "metadata_url": "https://registry.npmjs.org/jquery/3.6.0",
+      "distribution_url": "https://registry.npmjs.org/jquery/-/jquery-3.6.0.tgz",
+      "distribution_sha256": "81aba42cff61ab4f21ddf493eb1873dd9702a685eca9a8a182c9d4002846f0f8",
+      "registry_integrity": "sha512-JVzAR/AjBvVt2BmYhxRCSYysDsPcssdmTFnzyLEts9qNwmjmu4JTAMYubEfwVOSwpQ1I1sKKFcxhZCI2buerfw==",
+      "license": "MIT",
+      "files": [
+        {
+          "path": "static/vendor/jquery/jquery.min.js",
+          "sha256": "ff1523fb7389539c84c65aba19260648793bb4f5e29329d2ee8804bc37a3fe6e"
+        },
+        {
+          "path": "static/vendor/jquery/jquery.min.map",
+          "sha256": "877907056bec379928651090863e7c48b3230ed31857f043c98d377e88bcbb03"
+        },
+        {
+          "path": "META-INF/licenses/jquery-3.6.0/external/sizzle/LICENSE.txt",
+          "sha256": "a078a8f80016416042c2e5f04dbb7f499f0f6deebb086511f3a3b72633a2d761"
+        },
+        {
+          "path": "META-INF/licenses/jquery-3.6.0/LICENSE.txt",
+          "sha256": "d4db9ebe6f29f5168eac45ad713f055623ac5d0dcd5ba92da23d650ae012020d"
+        }
+      ]
+    },
+    {
+      "package": "bootstrap",
+      "version": "5.3.8",
+      "metadata_url": "https://registry.npmjs.org/bootstrap/5.3.8",
+      "distribution_url": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.8.tgz",
+      "distribution_sha256": "8b02d4a7482e0f0a2b1da58f1c9c86830e96cc2f77f094f89e4681b19886bc38",
+      "registry_integrity": "sha512-HP1SZDqaLDPwsNiqRqi5NcP0SSXciX2s9E+RyqJIIqGo+vJeN5AJVM98CXmW/Wux0nQ5L7jeWUdplCEf0Ee+tg==",
+      "license": "MIT",
+      "files": [
+        {
+          "path": "META-INF/licenses/bootstrap-5.3.8/LICENSE",
+          "sha256": "4620c84ad5ce8602ff65640ed6b7c8b78ebb9e036584f0ebc1ccc88206a4bb51"
+        },
+        {
+          "path": "static/vendor/bootstrap/css/bootstrap.min.css",
+          "sha256": "d85327d99c7a3ee1f9b5d0500d1370acea3ad2db39c163c2f51f232baedbdede"
+        },
+        {
+          "path": "static/vendor/bootstrap/js/bootstrap.bundle.min.js",
+          "sha256": "e4fd49181388c48ec5040bd3fe66f57c29c8e67fcd8502b3354b96ec7ab47cc7"
+        },
+        {
+          "path": "static/vendor/bootstrap/js/bootstrap.bundle.min.js.map",
+          "sha256": "c61123e58cc0a4b65d737ba070c485911b3dbec6d7b802bdf6628395abd9c08b"
+        },
+        {
+          "path": "static/vendor/bootstrap/css/bootstrap.min.css.map",
+          "sha256": "48144faf6aa0fb3cd2ce748d9730238f888f4ab715f05dabd1c9af2c5671988a"
+        }
+      ]
+    },
+    {
+      "package": "@popperjs/core",
+      "version": "2.11.8",
+      "distribution_url": "https://registry.npmjs.org/@popperjs/core/-/core-2.11.8.tgz",
+      "distribution_sha256": "8e09bdfa912035668e62cea61321bce27cbd011b85672055db25d271bd63af49",
+      "registry_integrity": "sha512-P1st0aksCrn9sGZhp8GMYwBnQsbvAWsZAX44oXNNvLHGqAOcoVxmjZiohstwQ7SqKnbR47akdNi+uleWD8+g6A==",
+      "note": "MIT license for Popper embedded in Bootstrap bundle and source map; no separate runtime added.",
+      "files": [
+        {
+          "path": "META-INF/licenses/popperjs-core-2.11.8/LICENSE",
+          "sha256": "bf67e2c9b7974543bb18ced3a0b37f53729aaff953b442dd89a3adaf90fd93e8"
+        }
+      ]
+    }
+  ]
+}
