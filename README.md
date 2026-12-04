@@ -203,7 +203,10 @@ Bootstrap is the layout framework. Semantic UI uses only its standalone label
 and statistic CSS, without its global reset/site styles or JavaScript. jQuery is
 loaded once; the UI bridges jQuery UI plugin names and uses Bootstrap 5's native
 modal API with its focus trap disabled for TinyMCE auxiliary dialogs. D3 uses
-v3 APIs and TinyMCE uses v5's local open-source plugins.
+v3 APIs and TinyMCE uses v5's local open-source plugins. A same-origin-only
+`Permissions-Policy: unload=(self)` header permits the legacy editor's unload
+handler in modern Chromium; vendor code is not patched and console messages
+are not suppressed. Responses explicitly use UTF-8.
 
 Task titles and plain text are escaped. A server-side OWASP allowlist sanitises
 rich HTML; scripts, styles, handlers, embeds and unsafe URL schemes are removed.

@@ -290,6 +290,7 @@
         height: 260,
         resize: false,
         browser_spellcheck: true,
+        iframe_attrs: { allow: 'unload' },
         convert_urls: false,
         paste_data_images: false,
         paste_block_drop: true,

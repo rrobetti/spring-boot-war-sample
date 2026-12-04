@@ -72,6 +72,11 @@ All runtime JavaScript/CSS/theme/plugin/skin resources are inside the WAR.
   fonts or images. jQuery UI's referenced images are included.
 * TinyMCE uses the local silver theme, default icons, oxide skin and free plugins.
   The full open-source distribution is present, with no premium components.
+  The application explicitly allows same-origin unload handlers through
+  `Permissions-Policy: unload=(self)` for modern browser compatibility with this
+  legacy version, without changing its distribution or suppressing console errors.
+* UTF-8 response encoding is enforced, including on external Tomcat; this is
+  covered by security integration tests and Unicode roundtrip smoke checks.
 * D3 code uses v3 APIs, not modern modular D3 APIs.
 * Rich text is rebuilt conservatively before entering the legacy editor, and
   independently sanitised by an OWASP allowlist at the server boundary.
