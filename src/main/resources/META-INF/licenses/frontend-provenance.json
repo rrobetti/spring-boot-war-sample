@@ -1,0 +1,1003 @@
+{
+  "artifacts": [
+    {
+      "package": "jquery",
+      "version": "3.6.0",
+      "metadata_url": "https://registry.npmjs.org/jquery/3.6.0",
+      "distribution_url": "https://registry.npmjs.org/jquery/-/jquery-3.6.0.tgz",
+      "distribution_sha256": "81aba42cff61ab4f21ddf493eb1873dd9702a685eca9a8a182c9d4002846f0f8",
+      "registry_integrity": "sha512-JVzAR/AjBvVt2BmYhxRCSYysDsPcssdmTFnzyLEts9qNwmjmu4JTAMYubEfwVOSwpQ1I1sKKFcxhZCI2buerfw==",
+      "license": "MIT",
+      "files": [
+        {
+          "path": "static/vendor/jquery/jquery.min.js",
+          "sha256": "ff1523fb7389539c84c65aba19260648793bb4f5e29329d2ee8804bc37a3fe6e"
+        },
+        {
+          "path": "static/vendor/jquery/jquery.min.map",
+          "sha256": "877907056bec379928651090863e7c48b3230ed31857f043c98d377e88bcbb03"
+        },
+        {
+          "path": "META-INF/licenses/jquery-3.6.0/external/sizzle/LICENSE.txt",
+          "sha256": "a078a8f80016416042c2e5f04dbb7f499f0f6deebb086511f3a3b72633a2d761"
+        },
+        {
+          "path": "META-INF/licenses/jquery-3.6.0/LICENSE.txt",
+          "sha256": "d4db9ebe6f29f5168eac45ad713f055623ac5d0dcd5ba92da23d650ae012020d"
+        }
+      ]
+    },
+    {
+      "package": "jquery-ui-dist",
+      "version": "1.13.0",
+      "metadata_url": "https://registry.npmjs.org/jquery-ui-dist/1.13.0",
+      "distribution_url": "https://registry.npmjs.org/jquery-ui-dist/-/jquery-ui-dist-1.13.0.tgz",
+      "distribution_sha256": "9c6fb5bd4d588191b629afffdda643e55e834674f3572a883b86e428bb09a2d9",
+      "registry_integrity": "sha512-fgpGOW098swRvTLglH3RLyAjW/8Ecxd35fO7Z1WtBidhZgnPDvTJzZ+XFybAFzv3zZiEESI8TkK6oYXbzu/rKw==",
+      "license": "MIT",
+      "files": [
+        {
+          "path": "static/vendor/jquery-ui/jquery-ui.min.css",
+          "sha256": "096f196b783388020de0c96ab6a23a8a2919f058b4b9058b469fc803d8490c85"
+        },
+        {
+          "path": "static/vendor/jquery-ui/jquery-ui.min.js",
+          "sha256": "86528b9b3691944f120890b52b0f33a146d4f01c40fbc911de0b1eb8a7cc8f10"
+        },
+        {
+          "path": "static/vendor/jquery-ui/images/ui-icons_444444_256x240.png",
+          "sha256": "8a920ba9866f8a20f3f4f31c13c00eb1bdac2c8fa2e4b313a963b8861485d57a"
+        },
+        {
+          "path": "static/vendor/jquery-ui/images/ui-icons_555555_256x240.png",
+          "sha256": "16e090ea2a6a7b02a8c3f4817844548028a47009fff5a63a33c734625d08c331"
+        },
+        {
+          "path": "static/vendor/jquery-ui/images/ui-icons_777620_256x240.png",
+          "sha256": "06a90789663ccee7fd5c61db496ce9379b97563b28a4292254bfadc4310318e6"
+        },
+        {
+          "path": "static/vendor/jquery-ui/images/ui-icons_777777_256x240.png",
+          "sha256": "da3ca6c11bc4edaa213d27e9726fabfcf93c7795efce5df8527c2bb67f9cec74"
+        },
+        {
+          "path": "static/vendor/jquery-ui/images/ui-icons_cc0000_256x240.png",
+          "sha256": "08c114b8b941519446715fdc1efa6d800bac0cd35f08a5554f3b4a420a90f77f"
+        },
+        {
+          "path": "static/vendor/jquery-ui/images/ui-icons_ffffff_256x240.png",
+          "sha256": "c81fc2f36139135377b963d540205cd5e929cbb39a2349280fcb10d197464b4d"
+        },
+        {
+          "path": "META-INF/licenses/jquery-ui-dist-1.13.0/LICENSE.txt",
+          "sha256": "de33fb695880d0b07615d4b86f78cd43796906959ade5fdfef70968827a0db78"
+        }
+      ]
+    },
+    {
+      "package": "bootstrap",
+      "version": "5.3.8",
+      "metadata_url": "https://registry.npmjs.org/bootstrap/5.3.8",
+      "distribution_url": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.8.tgz",
+      "distribution_sha256": "8b02d4a7482e0f0a2b1da58f1c9c86830e96cc2f77f094f89e4681b19886bc38",
+      "registry_integrity": "sha512-HP1SZDqaLDPwsNiqRqi5NcP0SSXciX2s9E+RyqJIIqGo+vJeN5AJVM98CXmW/Wux0nQ5L7jeWUdplCEf0Ee+tg==",
+      "license": "MIT",
+      "files": [
+        {
+          "path": "META-INF/licenses/bootstrap-5.3.8/LICENSE",
+          "sha256": "4620c84ad5ce8602ff65640ed6b7c8b78ebb9e036584f0ebc1ccc88206a4bb51"
+        },
+        {
+          "path": "static/vendor/bootstrap/css/bootstrap.min.css",
+          "sha256": "d85327d99c7a3ee1f9b5d0500d1370acea3ad2db39c163c2f51f232baedbdede"
+        },
+        {
+          "path": "static/vendor/bootstrap/js/bootstrap.bundle.min.js",
+          "sha256": "e4fd49181388c48ec5040bd3fe66f57c29c8e67fcd8502b3354b96ec7ab47cc7"
+        },
+        {
+          "path": "static/vendor/bootstrap/js/bootstrap.bundle.min.js.map",
+          "sha256": "c61123e58cc0a4b65d737ba070c485911b3dbec6d7b802bdf6628395abd9c08b"
+        },
+        {
+          "path": "static/vendor/bootstrap/css/bootstrap.min.css.map",
+          "sha256": "48144faf6aa0fb3cd2ce748d9730238f888f4ab715f05dabd1c9af2c5671988a"
+        }
+      ]
+    },
+    {
+      "package": "datatables.net",
+      "version": "1.13.11",
+      "metadata_url": "https://registry.npmjs.org/datatables.net/1.13.11",
+      "distribution_url": "https://registry.npmjs.org/datatables.net/-/datatables.net-1.13.11.tgz",
+      "distribution_sha256": "4fef8e7242b7ea2d90ade875d4c57aa4c9c7159ce5cdc9d7c619977d1599775c",
+      "registry_integrity": "sha512-AE6RkMXziRaqzPcu/pl3SJXeRa6fmXQG/fVjuRESujvkzqDCYEeKTTpPMuVJSGYJpPi32WGSphVNNY1G4nSN/g==",
+      "license": "MIT",
+      "files": [
+        {
+          "path": "static/vendor/datatables/jquery.dataTables.min.js",
+          "sha256": "a33146fad8c7228dc4dc90043e3e50d51cead8b2267aeac32b0a8f3be8a52b86"
+        },
+        {
+          "path": "META-INF/licenses/datatables.net-1.13.11/License.txt",
+          "sha256": "62b5fdd54371b4f6bd07a60dbc78b38814f49a8028213f540dc2733cad605382"
+        }
+      ]
+    },
+    {
+      "package": "datatables.net-bs5",
+      "version": "1.13.11",
+      "metadata_url": "https://registry.npmjs.org/datatables.net-bs5/1.13.11",
+      "distribution_url": "https://registry.npmjs.org/datatables.net-bs5/-/datatables.net-bs5-1.13.11.tgz",
+      "distribution_sha256": "a3aeb6dcd14d8eeeaa898b3a453fdb63ed1424db15cb2d754cc7855643543dad",
+      "registry_integrity": "sha512-NQO15TjXo4xvZ0jReC4Uf86ezbQzPQPdaN2YncrCPhzQ6fx+2WD7DUq4ur0HbAcYHo94/M+MtD5Ch29To7Rj3Q==",
+      "license": "MIT",
+      "files": [
+        {
+          "path": "static/vendor/datatables/dataTables.bootstrap5.min.css",
+          "sha256": "0ae5932febd7f705905c7f0bb22c96a596fb7579441e6998b488feeda24f8270"
+        },
+        {
+          "path": "static/vendor/datatables/dataTables.bootstrap5.min.js",
+          "sha256": "de25c7adf49de31cc8d58caba281748c6e0e5701a2480a14d7e59d6301306199"
+        },
+        {
+          "path": "META-INF/licenses/datatables.net-bs5-1.13.11/License.txt",
+          "sha256": "62b5fdd54371b4f6bd07a60dbc78b38814f49a8028213f540dc2733cad605382"
+        }
+      ]
+    },
+    {
+      "package": "tinymce",
+      "version": "5.10.9",
+      "metadata_url": "https://registry.npmjs.org/tinymce/5.10.9",
+      "distribution_url": "https://registry.npmjs.org/tinymce/-/tinymce-5.10.9.tgz",
+      "distribution_sha256": "6d16705402a2e56f461deff9d51d5cee8b271b4aee46c8ef46fda91615c2781a",
+      "registry_integrity": "sha512-5bkrors87X9LhYX2xq8GgPHrIgJYHl87YNs+kBcjQ5I3CiUgzo/vFcGvT3MZQ9QHsEeYMhYO6a5CLGGffR8hMg==",
+      "license": "LGPL-2.1",
+      "files": [
+        {
+          "path": "static/vendor/tinymce/skins/content/dark/content.css",
+          "sha256": "9ee5239b3047d7886e77260cc103b5cd9fc833cdea24f7e5a10b4090be2f02fb"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/content/default/content.css",
+          "sha256": "b63a09cc91f0bc25847015771d9ff5630bdcdd05d1eeae025dc34bb0fe0a0884"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/content/document/content.css",
+          "sha256": "92734fd0d145a6a356c935b86a53640718d3771a6060a2c6033667037528ef05"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/content/writer/content.css",
+          "sha256": "89507bbe5886dea7490ca31565855a36dc9c7452177823546f6766b09da5809d"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/ui/oxide-dark/content.css",
+          "sha256": "5ac385512c983e3a416d7e500d8813d926f3b6943712d046703013d9292edc18"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/ui/oxide/content.css",
+          "sha256": "8892d68c2d9ac91943b7ea5af17d35e1afea439dbddd988de7829fda81f0d715"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/ui/oxide-dark/content.inline.css",
+          "sha256": "50eb076eba4dcc50a9a13aeaa61cfa7520311b30155723b5d7e9ebb8b18fa061"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/ui/oxide/content.inline.css",
+          "sha256": "50eb076eba4dcc50a9a13aeaa61cfa7520311b30155723b5d7e9ebb8b18fa061"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/ui/oxide-dark/content.inline.min.css",
+          "sha256": "babcef077246d9dc5d6f7d5756c980dbac32aafd3992be021e11285ec0b76e16"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/ui/oxide/content.inline.min.css",
+          "sha256": "babcef077246d9dc5d6f7d5756c980dbac32aafd3992be021e11285ec0b76e16"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/content/dark/content.min.css",
+          "sha256": "6ae1ee9da9833e71b64005885f99373358d323bcb96207a4bae1a7ebc79a8226"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/content/default/content.min.css",
+          "sha256": "745fce7256a5c32c08164e452d9b5565dd4f732a789060cd29aeae2a0bb38997"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/content/document/content.min.css",
+          "sha256": "8341b9bbbe3b03ba4e46956729333f00b394b7dd400f47dea885a72819f99922"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/content/writer/content.min.css",
+          "sha256": "be20787478fa4ea2aabf7349341e51be90a5c050cf095377630cdded59a58c98"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/ui/oxide-dark/content.min.css",
+          "sha256": "a3be00e717763b9f43b8a9a2a9bb29cd7b89485d1cf4f89e55535906e3b45739"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/ui/oxide/content.min.css",
+          "sha256": "9298b5289424630e18080bcd98a8306a8d061a91cde503fb6ae091fb2c1beb51"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/ui/oxide-dark/content.mobile.css",
+          "sha256": "2a89a7ddfe3a611cbffb65e8f2769220b03943468804c57d95bb938240b8177f"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/ui/oxide/content.mobile.css",
+          "sha256": "2a89a7ddfe3a611cbffb65e8f2769220b03943468804c57d95bb938240b8177f"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/ui/oxide-dark/content.mobile.min.css",
+          "sha256": "54cbb00de32f005fb21faf16ca7a973ee671b6e0a91e223bbafde43cb82591b4"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/ui/oxide/content.mobile.min.css",
+          "sha256": "54cbb00de32f005fb21faf16ca7a973ee671b6e0a91e223bbafde43cb82591b4"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/ui/oxide-dark/skin.css",
+          "sha256": "884475e50c88bcc6fd5b7c49761622ab5209182a73a8edfc60f64582754c64d9"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/ui/oxide/skin.css",
+          "sha256": "d0b796cd5c9922a9af5e385df6792f3016a037b4d91daad876c7b73b1a364634"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/ui/oxide-dark/skin.min.css",
+          "sha256": "7b0985dfe42e04babb7f9b4212412b9b3f1d9cd494678b0df555e1c5c2104954"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/ui/oxide/skin.min.css",
+          "sha256": "005437a822f999bed1ac377a6148a80f352089f142fe944436282c36fe9ccda9"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/ui/oxide-dark/skin.mobile.css",
+          "sha256": "43e0f869dbd11f0b80ab2c11d5fdf24f03e68f84625012ce262144473ceba974"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/ui/oxide/skin.mobile.css",
+          "sha256": "43e0f869dbd11f0b80ab2c11d5fdf24f03e68f84625012ce262144473ceba974"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/ui/oxide-dark/skin.mobile.min.css",
+          "sha256": "f84b3a578836a33f81dbdf716a89e3329cd1d510a4432dce7592152356866690"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/ui/oxide/skin.mobile.min.css",
+          "sha256": "f84b3a578836a33f81dbdf716a89e3329cd1d510a4432dce7592152356866690"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/ui/oxide-dark/skin.shadowdom.css",
+          "sha256": "758ac006278f144c2175b40f9664afb5d611d366c4a32d81e25de459e40aaa40"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/ui/oxide/skin.shadowdom.css",
+          "sha256": "758ac006278f144c2175b40f9664afb5d611d366c4a32d81e25de459e40aaa40"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/ui/oxide-dark/skin.shadowdom.min.css",
+          "sha256": "2dc7245a107c73fdc7011abc3c3b923dd59c43c760ed73494f7ddf15b340d833"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/ui/oxide/skin.shadowdom.min.css",
+          "sha256": "2dc7245a107c73fdc7011abc3c3b923dd59c43c760ed73494f7ddf15b340d833"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/emoticons/js/emojiimages.js",
+          "sha256": "498c4614b7363884c469599aed4290a30c8eb2eebbbf07d5bb16886d8090aa43"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/emoticons/js/emojiimages.min.js",
+          "sha256": "39ede17a1386121cbd7a543ab27a27f2b4dd79c7873377bea577fc0c9e942a8b"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/emoticons/js/emojis.js",
+          "sha256": "2f086a646d26f121f214f9de1df8c2ac45020e40dba0cbe4d8fd31b1df3381d7"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/emoticons/js/emojis.min.js",
+          "sha256": "57bb9d32b2a696c30269a8af59d2d13ca7724e501bd054986c9702069acb9b0b"
+        },
+        {
+          "path": "static/vendor/tinymce/icons/default/icons.js",
+          "sha256": "cddbc569467f55c984f4236d0e6b7a54b35006c47eb18813ad7ca367b14c45bb"
+        },
+        {
+          "path": "static/vendor/tinymce/icons/default/icons.min.js",
+          "sha256": "6c5a69c090aa1418082e7ad5e707bbe6c531269607e080821a7089a16e0f2b61"
+        },
+        {
+          "path": "static/vendor/tinymce/icons/default/index.js",
+          "sha256": "772e5e2b50c2288b47f812cd3219901d992020c71940628b4cdd0ee23f3c8cc2"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/advlist/index.js",
+          "sha256": "0e88dc5e755ed26a62535b443dc90fed27844b58677a97fb1ffa3cccdc6d410c"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/anchor/index.js",
+          "sha256": "199df9a5149e52b35f0fad38f46eca0ccfc98e3c7b09de4a6e3562ed97f8190d"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/autolink/index.js",
+          "sha256": "cf9dbb0d6d43ecab9faa41baf38db169f11d668573349d2d7f879be5868e8d43"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/autoresize/index.js",
+          "sha256": "f218e9db68e5e70965a405e2c2204ce9711067ae0c277f014844a40f7c7fee66"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/autosave/index.js",
+          "sha256": "3b68f2f8049499f537ba66c2fa27aa9648aa93a43e81b977dac7ae20eeb803fe"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/bbcode/index.js",
+          "sha256": "98fe74eb6872c6e65d9a400d9da7b9b77d6fc4cfbfd7acc0fb9bbe697e43c73c"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/charmap/index.js",
+          "sha256": "1701e8a9ccea8f198bf323636b8ceeb6dd8972625d07b466f92c65b16fc635bb"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/code/index.js",
+          "sha256": "defd6476de2e2c8f411eed38d53a774d52c7408565280806bcba0bc32e98192f"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/codesample/index.js",
+          "sha256": "60856a5c13ac87dcb4e3ecea3ce3eefd47e348c4b696b5b74f0be9766cbd1f08"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/colorpicker/index.js",
+          "sha256": "15de4cb9a7437d15f6631509fd379df2fdf4cc6c6c35dfcaad47c87e899e96b0"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/contextmenu/index.js",
+          "sha256": "f24829122684173e779bcdf89afb1736b6cad304d08b002698753504db32b80e"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/directionality/index.js",
+          "sha256": "75a8d057b97663fbdb36db445ac97baedc0d4ca3948f4ee6ee5a45ca56c6fc5f"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/emoticons/index.js",
+          "sha256": "5b3937addd68158ae4add69fa47d2c47ae49ce17165a08dc7ce26f376979126a"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/fullpage/index.js",
+          "sha256": "b1d2d7667f4be6d981f9fd5f58219a414d83c4068cd77c3b0c9d2fbac6ec90f1"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/fullscreen/index.js",
+          "sha256": "ecfc6baf3a081373dfc60f97efc1f14f7a6840f398ee8dee57502ed547370190"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/help/index.js",
+          "sha256": "90ef3eb5f05933c63e52ac470156c1eee495583b1184ae9a6abc8702e9685b36"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/hr/index.js",
+          "sha256": "1dbf6d7a4b2d4cea2135823eea377fd6052a510cca33935d23f4f58e3d49af98"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/image/index.js",
+          "sha256": "ba0e02cc9a0a8ab32790d825b0711c27452e297c4c72c8479cfd00c00a228c36"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/imagetools/index.js",
+          "sha256": "3a075c96ab9819e53918f2fdf308f1390e339cee21755ea4112c71a9d012b53f"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/importcss/index.js",
+          "sha256": "da3a35bf760696421d5dee9795c287730c310cc56f2f955ef8d7418f243ea5ef"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/insertdatetime/index.js",
+          "sha256": "6a58d89cb41c85fe3ec472376fcdaa55bb875b6397a054bf4a3d53e7734fd440"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/legacyoutput/index.js",
+          "sha256": "a6ad834a6a462e968bdb77190a1d8660d3bccc4e5b55b905420d6c6a1707cbeb"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/link/index.js",
+          "sha256": "393a397a9577a880392172405182506aeabc1a368da461853f6fd98c19b96292"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/lists/index.js",
+          "sha256": "8ca0f39fb279b30498948068be734b8a2a2178e32b094b98931622ee4c649ae5"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/media/index.js",
+          "sha256": "2cf1f01a424a6e9981e16a7c162bd51ecdf2785cd5d7e36d78edba78aa91b0c0"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/nonbreaking/index.js",
+          "sha256": "ec23845a38bfd445146565839769274deb1c0d83adb74c8e464c2714f6509b87"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/noneditable/index.js",
+          "sha256": "73b8c1e02264f43e6acd2d72b9882d87550b913c71b87a6ccd1caa2d88c0ee24"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/pagebreak/index.js",
+          "sha256": "3239c47c5ea169f05c26f2cb0726e85aa4a365a4e3cff8d16f79bec35d393ee4"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/paste/index.js",
+          "sha256": "ce91452b503e136d45e552ab157ab3f8b123530950cc02e7b778d04bcb6a0de0"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/preview/index.js",
+          "sha256": "da5b43a242cf576435e63e27522182fe61afb1ea0d28aee116193c24d60c18f3"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/print/index.js",
+          "sha256": "c54ff5c05b484d6eac7bb601ddd4bcf916faf8dbdebf65a707fa6f7510a99c52"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/quickbars/index.js",
+          "sha256": "a61d6bc69e64f107292c929d2ac70819a3970890e79c9895bc0fe0999803ce2d"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/save/index.js",
+          "sha256": "bcda64c02c52e23430e42fd33907ffe16b02d163174a5896f6e9f96cc1b08411"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/searchreplace/index.js",
+          "sha256": "7f93e70dba14735765044f7199ff8b24fcd517b285f806d34cefb0d2e55a098c"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/spellchecker/index.js",
+          "sha256": "bcb0b4911bd0fef17ee195fc758585e7717500248fafdc58f32c94f6a12f08bd"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/tabfocus/index.js",
+          "sha256": "779f4c8d8f7804301d0d3d63c6f4d7d12e5a4f3fc409b6433aa465ce51309bad"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/table/index.js",
+          "sha256": "d571c3bcfa2fb750545e52334325e494d60916f8db2504a8e64fbd421e901929"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/template/index.js",
+          "sha256": "07acf1abcbf6231d2ca53a091fa7cc1fb6206e4b268301750ef9020d6881425c"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/textcolor/index.js",
+          "sha256": "4c54b2959afce4d61251463bbbd0d2e32dadc074d3634192bce2bc937ee59633"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/textpattern/index.js",
+          "sha256": "955780d950579ce70deeb8e7ba2ca04eff56e53fe983ce81e9bf932c69d7652c"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/toc/index.js",
+          "sha256": "2f3e63d7b8e0f9597a78fa84e92790bc91099fb7382037e870f06afc8e23d95f"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/visualblocks/index.js",
+          "sha256": "ac58944fdb4136e5d63fd08b6070d40a9c964ba2739ea46970f1c27464f0059f"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/visualchars/index.js",
+          "sha256": "4cc095ed74a300b53b61907f46468821a3fd16e9abfd9b96157e72c5a6a4f901"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/wordcount/index.js",
+          "sha256": "ea19d7ceae4197532bdfdb08d97f4b64ff025cfd3016ec12428b81517f2e92fb"
+        },
+        {
+          "path": "static/vendor/tinymce/themes/mobile/index.js",
+          "sha256": "e20188436d5d6ad6bd97a590c274fdbe955fc83715e800509e4a61b25bda4e0e"
+        },
+        {
+          "path": "static/vendor/tinymce/themes/silver/index.js",
+          "sha256": "3bc724f73bd41f1c6af41d5c08cd472a1da8ccf6db49c6fad853998a130231d6"
+        },
+        {
+          "path": "static/vendor/tinymce/jquery.tinymce.js",
+          "sha256": "20e802d69c0fd9912eb39bfdaad9f85f089e383d415ef193ac6aaa2e108a8949"
+        },
+        {
+          "path": "static/vendor/tinymce/jquery.tinymce.min.js",
+          "sha256": "20e802d69c0fd9912eb39bfdaad9f85f089e383d415ef193ac6aaa2e108a8949"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/advlist/plugin.js",
+          "sha256": "d9457557927bd306e2cd90b622494db6d36d346ffd04aa825e71d061c243f7d6"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/anchor/plugin.js",
+          "sha256": "8bf2878b95bfbe4ddef911cfebb70a07815060a6c52d85227695267900a45085"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/autolink/plugin.js",
+          "sha256": "2b218bd0095199604914b22b67b4b1a68fbcb0fab309a734f2fae54496f734b9"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/autoresize/plugin.js",
+          "sha256": "4c7802957b5f7ddc47a97d1cab371e7c0b39592f17fbb86103626762e593c872"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/autosave/plugin.js",
+          "sha256": "8739940eef76bbc0ad0ea5e4b6f7ded4e1ceda9aba15a52543fd00c180373756"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/bbcode/plugin.js",
+          "sha256": "960eb4c3c3d150b615d4ee81042b4a5f0616d876af4ca66d7841597192313ac1"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/charmap/plugin.js",
+          "sha256": "07beee90d71107fff1ffd218d552ede08c0393118345c052ef1540d2070221de"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/code/plugin.js",
+          "sha256": "bb6ada6875a1d6432000990c110825e5c12cc9d13a33dc1fc215c199f96c27e4"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/codesample/plugin.js",
+          "sha256": "8a19cde548a1dd6b0970a24eead3e04e85e69a3117642891a42d7b7b5361495d"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/colorpicker/plugin.js",
+          "sha256": "b7ff65effc877a633ad79dfc82ef0b3cd6c6c16107cd03580479b1239006091b"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/contextmenu/plugin.js",
+          "sha256": "e7070041c1a1edfa77a48438ef4294f8da38caeb50411c25207e16316cd0c889"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/directionality/plugin.js",
+          "sha256": "2e201c96ce771956becaf72e4f2d4abf67d4941e5735f5d0dce965d5150a5ed5"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/emoticons/plugin.js",
+          "sha256": "374fb04498849e7e18bc5a698387055dbe1de48fff78f7fc8bd5668c73b73d54"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/fullpage/plugin.js",
+          "sha256": "b6a5c94a76cf5fb719b6455c239d39e678e3fbb7c053e049103d2d02bbd2ea04"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/fullscreen/plugin.js",
+          "sha256": "197cc4190c8782e40dfca6b28225cb4766c1ab0b1bf60cc445fe024265d18db2"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/help/plugin.js",
+          "sha256": "35d0d9f12208794695c9e3594e309feb53af67897d9a31ce0eb85d06f17e9953"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/hr/plugin.js",
+          "sha256": "e11ffde0e9f4d65d0ce9214df8176401176b795d5fa15e95d00458e39328ffef"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/image/plugin.js",
+          "sha256": "47fa10a331f5515c0d838a0f33d6b5447a55e32342351fd20c95b00c4265e6bc"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/imagetools/plugin.js",
+          "sha256": "cd6286fa790dcb7351a562f856620986a8a2d68f7095c1a3aad5a4f2d96887ff"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/importcss/plugin.js",
+          "sha256": "e7d53d5e29ff44e1505671f160bf2c300864e7b8de6ef937661af0e77fd15067"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/insertdatetime/plugin.js",
+          "sha256": "6d5492320474868f5ec67e14057819a762c46f8962726b307eb3d26d011c49f9"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/legacyoutput/plugin.js",
+          "sha256": "5ba6ccaa7469904d908818b1dd6c5331c643b586f9489987411faecaccae6de6"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/link/plugin.js",
+          "sha256": "34de8ceb8abf707ad68cdcde8a7d0aa174f0814891be74edf444fee067a2b855"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/lists/plugin.js",
+          "sha256": "c9b0aa3c06581904734ac6b8b3fb4aea155e39d1e91f1f039bb338a5b9e72b01"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/media/plugin.js",
+          "sha256": "c7e3539ab59b62e06199f97fa9f24b57810a1089419ae10b4120be59d1ef1e73"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/nonbreaking/plugin.js",
+          "sha256": "db5d0af653b72f4eed01361aadfbdb8d6156166764a6560f26094bb8af4b1dd0"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/noneditable/plugin.js",
+          "sha256": "b744c8b53bfd3743261cdf34c97adcc906ee0e8bb4d6e5f678ec17aa94ace620"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/pagebreak/plugin.js",
+          "sha256": "428ed1c11ed3db50d423675174945be116a37f9f0272962ee963c5761e46ee53"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/paste/plugin.js",
+          "sha256": "3707fd09dec450191849481685e06a0f772fdb864ecc65ea7d44408bb5eda060"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/preview/plugin.js",
+          "sha256": "bea49d22120d6084722e0622159923503c64ef38381627ba59453315c79899fe"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/print/plugin.js",
+          "sha256": "c2ed0f9eb835dbe6dbc07720f357d305d6d92f5f3b3f6c93582a08913f071a38"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/quickbars/plugin.js",
+          "sha256": "edc7cac600a5a192dd9631e1ce4486a9b2a4cf57130a854f95ed14407957a7ed"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/save/plugin.js",
+          "sha256": "b1ceb34483e8524a67f86f0fafe3a4912b9cdbc459edd836d7d68782278929aa"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/searchreplace/plugin.js",
+          "sha256": "352556506ab24dcc232614318170876cbfb89cdf3d4365b6b8b7768c9d10048b"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/spellchecker/plugin.js",
+          "sha256": "a4a22a608a50d5674a7e92f3c9049eb69932b9641f8356f4ce200b38c38f29d3"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/tabfocus/plugin.js",
+          "sha256": "f5b1882e884a14b216bc1d7edd8a61e1b50161cf5010dca09566d35aa53a6c0e"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/table/plugin.js",
+          "sha256": "858bd022fa57b3d57340a2c87a58f8ef7e653e866f1cc22b0123391a0fb11977"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/template/plugin.js",
+          "sha256": "339a4e659e0647090aee2bc5fc343479303dea8e928cac3c5ede9f1584ea61d0"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/textcolor/plugin.js",
+          "sha256": "09c4059de65cd8ce14bb8fcf927787e77ec90d4daaa0160fd0e21002b8078171"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/textpattern/plugin.js",
+          "sha256": "8dd84aec717ae70a619ad5f4d3f3fbe4119ff590884537d47d4225aa7b5ab460"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/toc/plugin.js",
+          "sha256": "4d27f86380b38c414e7b626863811d39bc6a3a1e7ab47e253259dadaca3a2830"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/visualblocks/plugin.js",
+          "sha256": "33e5237bfeffe2ed9eb14a2418ebe6be1baf4395465661f66c3f9ca00bdc72cb"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/visualchars/plugin.js",
+          "sha256": "5be2c7c5ad1025ad62c0e89d39bf6b8ee44c97e21d2f30e21ca13794e1cd7bdc"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/wordcount/plugin.js",
+          "sha256": "d3c70ee49b0f099523d93bcf93f9e37d6a248c35c960f49a76085b17e5fb0958"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/advlist/plugin.min.js",
+          "sha256": "d30b35f56c2366c7e0a291f1be18171851d412d926ea4b91784d212101e36cde"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/anchor/plugin.min.js",
+          "sha256": "cf1e93f7be5e348ee4776f6e65f54298aef6b6fca5d44aa24997b9d4b9d7212e"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/autolink/plugin.min.js",
+          "sha256": "309c10e01eb2a9d35f84ed872ccbacbef6d5c4d2f5f2d8355bc9ec2bf44eb346"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/autoresize/plugin.min.js",
+          "sha256": "8ac4ad0984018281d653b8ba59747a797d7d8cf9ad2c6d4097f626686d75f7ed"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/autosave/plugin.min.js",
+          "sha256": "6e409f97910c72655fd039e18989d8014b12e78bdb05857e8d6c7bbe54aac446"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/bbcode/plugin.min.js",
+          "sha256": "74a9c60d78820683b8ce5aab6ca007bf4272c79365cc3e38c76c15b32707c7f3"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/charmap/plugin.min.js",
+          "sha256": "f02db784fa9fbff1ad2c355d51b7f5ac1eb88f66323d88d6ab7a9de24ca40941"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/code/plugin.min.js",
+          "sha256": "2bd8c63c4d6361b92ce0babc4926c162dc03af995d9e4d16f3ee7a04719840f0"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/codesample/plugin.min.js",
+          "sha256": "2259133ad05e1690cb479fd270193fa560462ac382dddded37059f5fa9260802"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/colorpicker/plugin.min.js",
+          "sha256": "5a00b7584123d24eebedd3b90ba83e82eb3d92e6b25b308138e85b2b1ca9dcf3"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/contextmenu/plugin.min.js",
+          "sha256": "a5ac1a81055ca6448c15958011faeba3c194fc1b9028336a13d50dd121abf4e7"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/directionality/plugin.min.js",
+          "sha256": "f6c7d021ff2c3298dd324d3de5d468a37aedd3919fdfa04738c38878ad43f64f"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/emoticons/plugin.min.js",
+          "sha256": "4ee4a74d6b13afa099bc6dd48f7a240219b87a24626d25a80fcdf06f3535b840"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/fullpage/plugin.min.js",
+          "sha256": "3563499ed8b42c6d986ed4f805de9066a7a04f99d3343e2123369491fb6daa6c"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/fullscreen/plugin.min.js",
+          "sha256": "72033751454cb26f52d9981653f49b2eb2b727e500b8a6ac941cebe0c6287c10"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/help/plugin.min.js",
+          "sha256": "611e336e89f80588550f49e8c15ba06bafba2902af4f81dbd63193548f18cfb1"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/hr/plugin.min.js",
+          "sha256": "ee59ded600aa421083e0787156220364a82df074ef9b325c3238440404fb2c81"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/image/plugin.min.js",
+          "sha256": "b0b7035786562496f47ccc7f69e2917966d1227a9f405f67e5e61d75deb619a3"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/imagetools/plugin.min.js",
+          "sha256": "d6993e4195cf8098114f3024c8c556a9aaee2ad2249150ac84d9b5230f076dbb"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/importcss/plugin.min.js",
+          "sha256": "3c92a77bb7032d571c3c6c0a18123891e06bb40ae4498f137743d25ee6414ea8"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/insertdatetime/plugin.min.js",
+          "sha256": "321c0a514308e5c84257d8cdd3969e350486a6db0978e0e5ad143c0bc6a4ce0c"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/legacyoutput/plugin.min.js",
+          "sha256": "57c72a86b59964c2b67e744ae14557c3eeb3839eed6bca42883e3190dc2620eb"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/link/plugin.min.js",
+          "sha256": "d539e25d6b9b7c1d912d731846be75285fd7813e9d23e6868a0fd602ed4d9bfe"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/lists/plugin.min.js",
+          "sha256": "2e7d9385c8fd8248220ff2c5f34b30ad92a6bf34e65f05b611f24c9fd820a2a2"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/media/plugin.min.js",
+          "sha256": "c4ddc7ef78871c0e384b32eede7953b391f1ebfab367fd6e38cd24aacb74808b"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/nonbreaking/plugin.min.js",
+          "sha256": "9bb250342be2c9a4b71b46f553e5700b958b90356796f9d136c2d30cf51613af"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/noneditable/plugin.min.js",
+          "sha256": "a3dcfa365c12b7cdc0102e3a3ba5f139cffbcb58c93de5cfd1cfd6758787e3f8"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/pagebreak/plugin.min.js",
+          "sha256": "e8796cc7df647c286d04bca204e397e9f77e274aa31a982196424842284dc11f"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/paste/plugin.min.js",
+          "sha256": "02f6cf2f00a0470edc2ce45521fe9e7ef083f1c0315558ee42c0f8c90d5059b8"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/preview/plugin.min.js",
+          "sha256": "c56fdc4fc82a79bdcfaffa7173b9d73eb4ece00386a1cd6a3cf08441eaeca800"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/print/plugin.min.js",
+          "sha256": "b4dd176e085a39bddd30362cc503b757e8648fa763374927cc1f771032f2c432"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/quickbars/plugin.min.js",
+          "sha256": "4f0a83cc96e7e818d2ee734b8dabcb31e2de69516c2f6a3338cc412d53795ab5"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/save/plugin.min.js",
+          "sha256": "887deb37b92ba8b6aff6e65565fd22e338d267622e308d30c768cc5b1d11527e"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/searchreplace/plugin.min.js",
+          "sha256": "2c00411b358e2836734b729c7dd85155c7398086f52be27124b314536d1ced65"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/spellchecker/plugin.min.js",
+          "sha256": "4e7e4741970c39f8c2e10f4b9375e2841ef82520e2f092daabfdec68bcd72c50"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/tabfocus/plugin.min.js",
+          "sha256": "13c873fca170d4949c38b556f8d76c09abfedb4c4a01b4e056a2d1ddaeaf915f"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/table/plugin.min.js",
+          "sha256": "9130f4972ccd49565986d6e624d3a70109de6b5dfd56a9e0ff23954f17877e6d"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/template/plugin.min.js",
+          "sha256": "9bb402bbdba8a4d4b5a73a9f91d8150ef2805dda6ed96fd393c11e369c92a8ac"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/textcolor/plugin.min.js",
+          "sha256": "1a882eb097c9d69037a035c897a63cbbad1bd3b59cf5d22bacb4784d8994a3c1"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/textpattern/plugin.min.js",
+          "sha256": "166cbed9d86dce2a0890c62f6757500d3d4212a26c39757d9921f9e2615ba948"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/toc/plugin.min.js",
+          "sha256": "3a2df41858244f3207c16189f0eb78079e3da18d1151fe2a99c1adab3f117331"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/visualblocks/plugin.min.js",
+          "sha256": "0f1e3d314633726deea43eff70a76e1308fcc6d85570aa4cf6392abaa7d81e78"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/visualchars/plugin.min.js",
+          "sha256": "469be54f8ba9ddbb9c8020d65aae0521d43f05a9197b8412e0247501f8da4490"
+        },
+        {
+          "path": "static/vendor/tinymce/plugins/wordcount/plugin.min.js",
+          "sha256": "7b59f6d1fd0047cf530d9358dcbb7af7cc8982ab52642d230e10b0534ef1480e"
+        },
+        {
+          "path": "static/vendor/tinymce/themes/mobile/theme.js",
+          "sha256": "a0ca0d72dd1b77c66cbed1eab25daa174ed8048507027218477bacf04e4cef11"
+        },
+        {
+          "path": "static/vendor/tinymce/themes/silver/theme.js",
+          "sha256": "0147750f4214d0acd55cadda52809ac73766443333bb65947c7fe1e0684d85c7"
+        },
+        {
+          "path": "static/vendor/tinymce/themes/mobile/theme.min.js",
+          "sha256": "41c734ae3943763aa08ab0b42b85aa755621e26124f15a7a0708ccb8b3ae3c63"
+        },
+        {
+          "path": "static/vendor/tinymce/themes/silver/theme.min.js",
+          "sha256": "05f5cf013cd5b6c793f9d5f745350088d3c5686ba001197b7ce2e1cb8c961f99"
+        },
+        {
+          "path": "static/vendor/tinymce/tinymce.js",
+          "sha256": "a78ee6bd10002d050a314768a523533144228f654d80571a8ed28ff3011208a1"
+        },
+        {
+          "path": "static/vendor/tinymce/tinymce.min.js",
+          "sha256": "3c3041cb95a1c979ee2205901cf1c670a36c192ef089e6f63b94beabef386c30"
+        },
+        {
+          "path": "META-INF/licenses/tinymce-5.10.9/license.txt",
+          "sha256": "47a9dcd2574891a5a465112fd9dfcebcc7e61844edec27fa936a64642008fe66"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/ui/oxide-dark/fonts/tinymce-mobile.woff",
+          "sha256": "e64bf156a432d63f5b34b4567b513dc0d351b49161c7f608fb82574bfdd9d213"
+        },
+        {
+          "path": "static/vendor/tinymce/skins/ui/oxide/fonts/tinymce-mobile.woff",
+          "sha256": "e64bf156a432d63f5b34b4567b513dc0d351b49161c7f608fb82574bfdd9d213"
+        },
+        {
+          "path": "static/vendor/tinymce/license.txt",
+          "sha256": "47a9dcd2574891a5a465112fd9dfcebcc7e61844edec27fa936a64642008fe66"
+        }
+      ]
+    },
+    {
+      "package": "moment",
+      "version": "2.29.4",
+      "metadata_url": "https://registry.npmjs.org/moment/2.29.4",
+      "distribution_url": "https://registry.npmjs.org/moment/-/moment-2.29.4.tgz",
+      "distribution_sha256": "42bc763358b31c962bfd0c2563e6cd66e73b8e952833ed03faf351a3ad871c74",
+      "registry_integrity": "sha512-5LC9SOxjSc2HF6vO2CyuTDNivEdoz2IvyJJGj6X8DJ0eFyfszE0QiEd+iXmBvUP3WHxSjFH/vIsA0EN00cgr8w==",
+      "license": "MIT",
+      "files": [
+        {
+          "path": "META-INF/licenses/moment-2.29.4/LICENSE",
+          "sha256": "8f38f320bbf5eb84c08e08676f7ee1d2204ebe5797f6a090d077329cf212fca3"
+        },
+        {
+          "path": "static/vendor/moment/moment.min.js",
+          "sha256": "f343aa319a17a3fc372ee6ad5af482b9bf6a298cb22652b4aa7502604821071f"
+        },
+        {
+          "path": "static/vendor/moment/moment.min.js.map",
+          "sha256": "c41f40af488dc4c102524bf7dd73e0ea5e3e9cbc6f8dac58a275e0ff6002d241"
+        }
+      ]
+    },
+    {
+      "package": "d3",
+      "version": "3.5.17",
+      "metadata_url": "https://registry.npmjs.org/d3/3.5.17",
+      "distribution_url": "https://registry.npmjs.org/d3/-/d3-3.5.17.tgz",
+      "distribution_sha256": "da49ebf01f88a039c748eb4aa682fec45672f7c2abca3b363633b8f835065b35",
+      "registry_integrity": "sha512-yFk/2idb8OHPKkbAL8QaOaqENNoMhIaSHZerk3oQsECwkObkCpJyjYwCe+OHiq6UEdhe1m8ZGARRRO3ljFjlKg==",
+      "license": "BSD-3-Clause",
+      "files": [
+        {
+          "path": "META-INF/licenses/d3-3.5.17/LICENSE",
+          "sha256": "e4796bd1fdc09e06a3683957a177d59b38aec4143df81b2d25472438f5763482"
+        },
+        {
+          "path": "static/vendor/d3/d3.min.js",
+          "sha256": "76c39718d1c0a3fb321676b3b7e29306c0907919a5716d5728bd1b08ae0169e7"
+        }
+      ]
+    },
+    {
+      "package": "semantic-ui-css",
+      "version": "2.2.7",
+      "metadata_url": "https://registry.npmjs.org/semantic-ui-css/2.2.7",
+      "distribution_url": "https://registry.npmjs.org/semantic-ui-css/-/semantic-ui-css-2.2.7.tgz",
+      "distribution_sha256": "9a3188a31cea73b50bd04b8fcb97313b800afdd7f17e827dc55aa601097139ee",
+      "registry_integrity": "sha512-4MOR2G8ZJvZ+MVW9o4ppFDmUO/fNdYmxpYmqMSE/tElSt7qK4wbEvR10ucquULiOAtzJtiNA3fX5pobAH1VG9g==",
+      "license": "MIT",
+      "files": [
+        {
+          "path": "META-INF/licenses/semantic-ui-css-2.2.7/LICENSE",
+          "sha256": "f75fed31d81357a5b70db24ea9b970846e12310829ca458f76ce69a5dc729ca6"
+        },
+        {
+          "path": "static/vendor/semantic-ui/label.min.css",
+          "sha256": "d9c152987a34e90211fcf86f225ddd4f35551f8895c164d423667b64ec3949bb"
+        },
+        {
+          "path": "static/vendor/semantic-ui/statistic.min.css",
+          "sha256": "8fdce63e13cc425e3032314e04ddd59de3a0e3af0d9fc3cb635ac0d4d10b725c"
+        }
+      ]
+    },
+    {
+      "package": "tinymce-corresponding-source",
+      "version": "5.10.9",
+      "distribution_url": "https://codeload.github.com/tinymce/tinymce/tar.gz/refs/tags/5.10.9",
+      "distribution_sha256": "c7c0cb3a72cbd4fab0a8cac642c8302df93f510863f785df069681280de8e6ad",
+      "files": [
+        {
+          "path": "META-INF/licenses/tinymce-5.10.9-source.tar.gz",
+          "sha256": "c7c0cb3a72cbd4fab0a8cac642c8302df93f510863f785df069681280de8e6ad"
+        }
+      ]
+    },
+    {
+      "package": "GPL-2.0-license-text",
+      "distribution_url": "https://raw.githubusercontent.com/gcc-mirror/gcc/master/COPYING",
+      "files": [
+        {
+          "path": "META-INF/licenses/tinymce-5.10.9/GPL-2.0.txt",
+          "sha256": "231f7edcc7352d7734a96eef0b8030f77982678c516876fcb81e25b32d68564c"
+        }
+      ]
+    },
+    {
+      "package": "@popperjs/core",
+      "version": "2.11.8",
+      "distribution_url": "https://registry.npmjs.org/@popperjs/core/-/core-2.11.8.tgz",
+      "distribution_sha256": "8e09bdfa912035668e62cea61321bce27cbd011b85672055db25d271bd63af49",
+      "registry_integrity": "sha512-P1st0aksCrn9sGZhp8GMYwBnQsbvAWsZAX44oXNNvLHGqAOcoVxmjZiohstwQ7SqKnbR47akdNi+uleWD8+g6A==",
+      "note": "MIT license for Popper embedded in Bootstrap bundle and source map; no separate runtime added.",
+      "files": [
+        {
+          "path": "META-INF/licenses/popperjs-core-2.11.8/LICENSE",
+          "sha256": "bf67e2c9b7974543bb18ced3a0b37f53729aaff953b442dd89a3adaf90fd93e8"
+        }
+      ]
+    }
+  ]
+}

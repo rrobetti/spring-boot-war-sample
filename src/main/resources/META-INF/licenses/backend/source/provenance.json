@@ -1,0 +1,38 @@
+[
+  {
+    "file": "hibernate-orm-6.6.49.Final.tar.gz",
+    "url": "https://codeload.github.com/hibernate/hibernate-orm/tar.gz/refs/tags/6.6.49",
+    "sha256": "d02e681220e3a5c25091066fbe6dfdbca3a1c8ec175d4c7a7b34f28888ec7ba1",
+    "bytes": 16226795
+  },
+  {
+    "file": "logback-1.5.32.tar.gz",
+    "url": "https://codeload.github.com/qos-ch/logback/tar.gz/refs/tags/v_1.5.32",
+    "sha256": "169b2dbe22cdaeb9a68728b0e27035729df121907ea86bdaa557eaf62db66936",
+    "bytes": 798651
+  },
+  {
+    "file": "aspectj-1.9.25.1.tar.gz",
+    "url": "https://codeload.github.com/eclipse-aspectj/aspectj/tar.gz/refs/tags/V1_9_25_1",
+    "sha256": "7ef2039ed07f95d69d223e93e83c392dbf5321c2f2e674c64bd02af83c38702a",
+    "bytes": 35243082
+  },
+  {
+    "file": "h2-2.3.232.tar.gz",
+    "url": "https://codeload.github.com/h2database/h2database/tar.gz/refs/tags/version-2.3.232",
+    "sha256": "ef4ae7752f7474341a5f6f6bce05fcc7d1d780b192f8a59bd6644a8e0915f22b",
+    "bytes": 3832683
+  },
+  {
+    "file": "jakarta.annotation-api-2.1.1.tar.gz",
+    "url": "https://codeload.github.com/jakartaee/common-annotations-api/tar.gz/refs/tags/2.1.1",
+    "sha256": "06eccfd01cd59bb1d3778c13a12759363b0f58e5d05f97c68db83c9d703c57b5",
+    "bytes": 83788
+  },
+  {
+    "file": "jakarta.transaction-api-2.0.1.tar.gz",
+    "url": "https://codeload.github.com/jakartaee/transactions/tar.gz/refs/tags/2.0.1",
+    "sha256": "0511cfde0d5cfd328c94ddb040b692a8d419f364e0b3f58c295baa4507e0580e",
+    "bytes": 106368
+  }
+]

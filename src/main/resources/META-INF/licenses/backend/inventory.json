@@ -1,0 +1,2947 @@
+[
+  {
+    "coordinate": "org.springframework.boot:spring-boot-starter-web:3.5.14",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-web/3.5.14/spring-boot-starter-web-3.5.14.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-web/3.5.14/spring-boot-starter-web-3.5.14.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-web/3.5.14/spring-boot-starter-web-3.5.14-sources.jar",
+    "sha256": "d89acd68cd5b812b576146e54d259120aa34957a06f29adff0225c825598bd90",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.boot.spring-boot-starter-web-3.5.14/jar/META-INF/LICENSE.txt",
+      "org.springframework.boot.spring-boot-starter-web-3.5.14/jar/META-INF/NOTICE.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": true,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.boot.spring-boot-starter-web-3.5.14/jar/META-INF/LICENSE.txt": "7200000367e0e8b47822d563a5ddd2dd3a97cc05b32bd7dbcc7b4eeb92b76628",
+      "org.springframework.boot.spring-boot-starter-web-3.5.14/jar/META-INF/NOTICE.txt": "c4c72eeb7d16be2176d6ceea25aedc6e1d9c8c892e74923deb5d9f51ee02f2e5"
+    }
+  },
+  {
+    "coordinate": "org.springframework.boot:spring-boot-starter:3.5.14",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter/3.5.14/spring-boot-starter-3.5.14.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter/3.5.14/spring-boot-starter-3.5.14.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter/3.5.14/spring-boot-starter-3.5.14-sources.jar",
+    "sha256": "2f6a4422ac71dd83269b89c542f57e1796ef4f309cd1c92aa5d185f1809dfc55",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.boot.spring-boot-starter-3.5.14/jar/META-INF/LICENSE.txt",
+      "org.springframework.boot.spring-boot-starter-3.5.14/jar/META-INF/NOTICE.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.boot.spring-boot-starter-3.5.14/jar/META-INF/LICENSE.txt": "7200000367e0e8b47822d563a5ddd2dd3a97cc05b32bd7dbcc7b4eeb92b76628",
+      "org.springframework.boot.spring-boot-starter-3.5.14/jar/META-INF/NOTICE.txt": "c4c72eeb7d16be2176d6ceea25aedc6e1d9c8c892e74923deb5d9f51ee02f2e5"
+    }
+  },
+  {
+    "coordinate": "org.springframework.boot:spring-boot:3.5.14",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot/3.5.14/spring-boot-3.5.14.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot/3.5.14/spring-boot-3.5.14.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot/3.5.14/spring-boot-3.5.14-sources.jar",
+    "sha256": "3f1d94101be1ad63fbd067432280e3ffd7fc6549cce43d11c87609843d46ed56",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.boot.spring-boot-3.5.14/jar/META-INF/LICENSE.txt",
+      "org.springframework.boot.spring-boot-3.5.14/jar/META-INF/NOTICE.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.boot.spring-boot-3.5.14/jar/META-INF/LICENSE.txt": "7200000367e0e8b47822d563a5ddd2dd3a97cc05b32bd7dbcc7b4eeb92b76628",
+      "org.springframework.boot.spring-boot-3.5.14/jar/META-INF/NOTICE.txt": "c4c72eeb7d16be2176d6ceea25aedc6e1d9c8c892e74923deb5d9f51ee02f2e5"
+    }
+  },
+  {
+    "coordinate": "org.springframework.boot:spring-boot-autoconfigure:3.5.14",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-autoconfigure/3.5.14/spring-boot-autoconfigure-3.5.14.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-autoconfigure/3.5.14/spring-boot-autoconfigure-3.5.14.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-autoconfigure/3.5.14/spring-boot-autoconfigure-3.5.14-sources.jar",
+    "sha256": "af850d1c416d329947dfcf2a145b91663f415aecf3bb1c73953283f03a708962",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.boot.spring-boot-autoconfigure-3.5.14/jar/META-INF/LICENSE.txt",
+      "org.springframework.boot.spring-boot-autoconfigure-3.5.14/jar/META-INF/NOTICE.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.boot.spring-boot-autoconfigure-3.5.14/jar/META-INF/LICENSE.txt": "7200000367e0e8b47822d563a5ddd2dd3a97cc05b32bd7dbcc7b4eeb92b76628",
+      "org.springframework.boot.spring-boot-autoconfigure-3.5.14/jar/META-INF/NOTICE.txt": "c4c72eeb7d16be2176d6ceea25aedc6e1d9c8c892e74923deb5d9f51ee02f2e5"
+    }
+  },
+  {
+    "coordinate": "org.springframework.boot:spring-boot-starter-logging:3.5.14",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-logging/3.5.14/spring-boot-starter-logging-3.5.14.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-logging/3.5.14/spring-boot-starter-logging-3.5.14.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-logging/3.5.14/spring-boot-starter-logging-3.5.14-sources.jar",
+    "sha256": "eff2ebe9457711166aa60cf22141a88371e8cc03160ecd0d62b7159b67dbd9b1",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.boot.spring-boot-starter-logging-3.5.14/jar/META-INF/LICENSE.txt",
+      "org.springframework.boot.spring-boot-starter-logging-3.5.14/jar/META-INF/NOTICE.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.boot.spring-boot-starter-logging-3.5.14/jar/META-INF/LICENSE.txt": "7200000367e0e8b47822d563a5ddd2dd3a97cc05b32bd7dbcc7b4eeb92b76628",
+      "org.springframework.boot.spring-boot-starter-logging-3.5.14/jar/META-INF/NOTICE.txt": "c4c72eeb7d16be2176d6ceea25aedc6e1d9c8c892e74923deb5d9f51ee02f2e5"
+    }
+  },
+  {
+    "coordinate": "ch.qos.logback:logback-classic:1.5.32",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/ch/qos/logback/logback-classic/1.5.32/logback-classic-1.5.32.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/ch/qos/logback/logback-classic/1.5.32/logback-classic-1.5.32.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/ch/qos/logback/logback-classic/1.5.32/logback-classic-1.5.32-sources.jar",
+    "sha256": "2d4cf592db78be2de4d6140434c2fec170dcb16a09e8c8b7b207dbf5e31b848a",
+    "declared_licenses": [
+      {
+        "name": "Eclipse Public License - v 2.0",
+        "url": "https://www.eclipse.org/legal/epl-v20.html"
+      },
+      {
+        "name": "GNU Lesser General Public License",
+        "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html"
+      }
+    ],
+    "legal_files": [
+      "ch.qos.logback.logback-classic-1.5.32/upstream/LICENSE.txt",
+      "standard/EPL-2.0.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "EPL-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Provide covered component corresponding source under its license; preserve notices and identify modifications."
+    ],
+    "bundled_corresponding_source": "source/logback-1.5.32.tar.gz",
+    "legal_file_sha256": {
+      "ch.qos.logback.logback-classic-1.5.32/upstream/LICENSE.txt": "f1eedf4f2cb9e901d6ae549a06d0c20dcde0136d37e38b50adaf51d4673f66d2",
+      "standard/EPL-2.0.txt": "0becf16567beb77fa252b7664631dd177c8f9a1889e48995b45379c7130e5303"
+    }
+  },
+  {
+    "coordinate": "ch.qos.logback:logback-core:1.5.32",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/ch/qos/logback/logback-core/1.5.32/logback-core-1.5.32.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/ch/qos/logback/logback-core/1.5.32/logback-core-1.5.32.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/ch/qos/logback/logback-core/1.5.32/logback-core-1.5.32-sources.jar",
+    "sha256": "6a904d5778d0e361a9692f9cbe68b1b0620ae0f3eda2ec2ed09102755bf036c4",
+    "declared_licenses": [
+      {
+        "name": "Eclipse Public License - v 2.0",
+        "url": "https://www.eclipse.org/legal/epl-v20.html"
+      },
+      {
+        "name": "GNU Lesser General Public License",
+        "url": "https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html"
+      }
+    ],
+    "legal_files": [
+      "ch.qos.logback.logback-core-1.5.32/upstream/LICENSE.txt",
+      "standard/EPL-2.0.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "EPL-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Provide covered component corresponding source under its license; preserve notices and identify modifications."
+    ],
+    "bundled_corresponding_source": "source/logback-1.5.32.tar.gz",
+    "legal_file_sha256": {
+      "ch.qos.logback.logback-core-1.5.32/upstream/LICENSE.txt": "f1eedf4f2cb9e901d6ae549a06d0c20dcde0136d37e38b50adaf51d4673f66d2",
+      "standard/EPL-2.0.txt": "0becf16567beb77fa252b7664631dd177c8f9a1889e48995b45379c7130e5303"
+    }
+  },
+  {
+    "coordinate": "org.apache.logging.log4j:log4j-to-slf4j:2.24.3",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-to-slf4j/2.24.3/log4j-to-slf4j-2.24.3.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-to-slf4j/2.24.3/log4j-to-slf4j-2.24.3.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-to-slf4j/2.24.3/log4j-to-slf4j-2.24.3-sources.jar",
+    "sha256": "c7f2b0c612a4eb05b1587d1c880eb4cf5f4f53850676a8ede8da2b8fabb4f73f",
+    "declared_licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "org.apache.logging.log4j.log4j-to-slf4j-2.24.3/jar/META-INF/LICENSE",
+      "org.apache.logging.log4j.log4j-to-slf4j-2.24.3/jar/META-INF/NOTICE"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.apache.logging.log4j.log4j-to-slf4j-2.24.3/jar/META-INF/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "org.apache.logging.log4j.log4j-to-slf4j-2.24.3/jar/META-INF/NOTICE": "a57ab7958eb6d37c460b0f64080c67ab184c4ffc97abdf06187168019c62b047"
+    }
+  },
+  {
+    "coordinate": "org.apache.logging.log4j:log4j-api:2.24.3",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-api/2.24.3/log4j-api-2.24.3.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-api/2.24.3/log4j-api-2.24.3.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/apache/logging/log4j/log4j-api/2.24.3/log4j-api-2.24.3-sources.jar",
+    "sha256": "5b4a0a0cd0e751ded431c162442bdbdd53328d1f8bb2bae5fc1bbeee0f66d80f",
+    "declared_licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "org.apache.logging.log4j.log4j-api-2.24.3/jar/META-INF/LICENSE",
+      "org.apache.logging.log4j.log4j-api-2.24.3/jar/META-INF/NOTICE"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.apache.logging.log4j.log4j-api-2.24.3/jar/META-INF/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "org.apache.logging.log4j.log4j-api-2.24.3/jar/META-INF/NOTICE": "6d95ce9a738c31425a584ee91eb6d9b6fbe18e351fb206b9f79104bcf7d7bf15"
+    }
+  },
+  {
+    "coordinate": "org.slf4j:jul-to-slf4j:2.0.17",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/slf4j/jul-to-slf4j/2.0.17/jul-to-slf4j-2.0.17.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/slf4j/jul-to-slf4j/2.0.17/jul-to-slf4j-2.0.17.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/slf4j/jul-to-slf4j/2.0.17/jul-to-slf4j-2.0.17-sources.jar",
+    "sha256": "a7afcd23b9cfd1475e55c94f943b808c5922035e7e2c2a5c65a487a4106bc538",
+    "declared_licenses": [
+      {
+        "name": "MIT",
+        "url": "https://opensource.org/license/mit"
+      }
+    ],
+    "legal_files": [
+      "org.slf4j.jul-to-slf4j-2.0.17/jar/META-INF/LICENSE.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "MIT",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Include copyright and permission notice in copies or substantial portions."
+    ],
+    "legal_file_sha256": {
+      "org.slf4j.jul-to-slf4j-2.0.17/jar/META-INF/LICENSE.txt": "4e7f90c86ab51278228bce153122f1d8df30149d13ce9ef524c8444a84c32dcc"
+    }
+  },
+  {
+    "coordinate": "org.yaml:snakeyaml:2.4",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/yaml/snakeyaml/2.4/snakeyaml-2.4.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/yaml/snakeyaml/2.4/snakeyaml-2.4.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/yaml/snakeyaml/2.4/snakeyaml-2.4-sources.jar",
+    "sha256": "ef779af5d29a9dde8cc70ce0341f5c6f7735e23edff9685ceaa9d35359b7bb7f",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "org.yaml.snakeyaml-2.4/upstream/SOURCE-COPYRIGHT-HEADER.txt",
+      "org.yaml.snakeyaml-2.4/upstream/LICENSE-2.0.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.yaml.snakeyaml-2.4/upstream/SOURCE-COPYRIGHT-HEADER.txt": "420e78e1fa6f2d1745346b81055f7ea6ab7aedc151b1faa22afbb48796544d4a",
+      "org.yaml.snakeyaml-2.4/upstream/LICENSE-2.0.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  },
+  {
+    "coordinate": "org.springframework.boot:spring-boot-starter-json:3.5.14",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-json/3.5.14/spring-boot-starter-json-3.5.14.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-json/3.5.14/spring-boot-starter-json-3.5.14.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-json/3.5.14/spring-boot-starter-json-3.5.14-sources.jar",
+    "sha256": "35f07c6a0bea7b6e854d12cb9a9e525f0581d8868cefaaffd44ecb14a34b87fe",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.boot.spring-boot-starter-json-3.5.14/jar/META-INF/LICENSE.txt",
+      "org.springframework.boot.spring-boot-starter-json-3.5.14/jar/META-INF/NOTICE.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.boot.spring-boot-starter-json-3.5.14/jar/META-INF/LICENSE.txt": "7200000367e0e8b47822d563a5ddd2dd3a97cc05b32bd7dbcc7b4eeb92b76628",
+      "org.springframework.boot.spring-boot-starter-json-3.5.14/jar/META-INF/NOTICE.txt": "c4c72eeb7d16be2176d6ceea25aedc6e1d9c8c892e74923deb5d9f51ee02f2e5"
+    }
+  },
+  {
+    "coordinate": "com.fasterxml.jackson.core:jackson-databind:2.21.2",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.21.2/jackson-databind-2.21.2.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.21.2/jackson-databind-2.21.2.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.21.2/jackson-databind-2.21.2-sources.jar",
+    "sha256": "8c982f01f148d805f0aaac2339011244757e0df7c6ff8951f2fa3f433b8ed849",
+    "declared_licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "com.fasterxml.jackson.core.jackson-databind-2.21.2/jar/META-INF/LICENSE",
+      "com.fasterxml.jackson.core.jackson-databind-2.21.2/jar/META-INF/NOTICE"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "com.fasterxml.jackson.core.jackson-databind-2.21.2/jar/META-INF/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "com.fasterxml.jackson.core.jackson-databind-2.21.2/jar/META-INF/NOTICE": "612b14bc77c944ce229cbba0d14919162cfea8ed802cbf06a8e865e032d03201"
+    }
+  },
+  {
+    "coordinate": "com.fasterxml.jackson.core:jackson-annotations:2.21",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.21/jackson-annotations-2.21.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.21/jackson-annotations-2.21.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.21/jackson-annotations-2.21-sources.jar",
+    "sha256": "53ca085f4a150f703f49e1aabd935bd03b43e1ea3d55d135438292af22cef56b",
+    "declared_licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "com.fasterxml.jackson.core.jackson-annotations-2.21/jar/META-INF/LICENSE",
+      "com.fasterxml.jackson.core.jackson-annotations-2.21/jar/META-INF/NOTICE"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "com.fasterxml.jackson.core.jackson-annotations-2.21/jar/META-INF/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "com.fasterxml.jackson.core.jackson-annotations-2.21/jar/META-INF/NOTICE": "612b14bc77c944ce229cbba0d14919162cfea8ed802cbf06a8e865e032d03201"
+    }
+  },
+  {
+    "coordinate": "com.fasterxml.jackson.core:jackson-core:2.21.2",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.21.2/jackson-core-2.21.2.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.21.2/jackson-core-2.21.2.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.21.2/jackson-core-2.21.2-sources.jar",
+    "sha256": "12e8655b100267b44d0f14d01b1f5082a5105e616174dc4307be1a761e92407b",
+    "declared_licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "com.fasterxml.jackson.core.jackson-core-2.21.2/jar/META-INF/LICENSE",
+      "com.fasterxml.jackson.core.jackson-core-2.21.2/jar/META-INF/NOTICE"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "com.fasterxml.jackson.core.jackson-core-2.21.2/jar/META-INF/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "com.fasterxml.jackson.core.jackson-core-2.21.2/jar/META-INF/NOTICE": "0a0042db627fe915c6a1d9ef74927af5081446063e8888494be6718d692dd2b8"
+    }
+  },
+  {
+    "coordinate": "com.fasterxml.jackson.datatype:jackson-datatype-jdk8:2.21.2",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.21.2/jackson-datatype-jdk8-2.21.2.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.21.2/jackson-datatype-jdk8-2.21.2.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.21.2/jackson-datatype-jdk8-2.21.2-sources.jar",
+    "sha256": "e581bbf3fc5622d16b57366dd41e10fc56921fb202879de2ef487f87dd9b30e7",
+    "declared_licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "com.fasterxml.jackson.datatype.jackson-datatype-jdk8-2.21.2/jar/META-INF/LICENSE",
+      "com.fasterxml.jackson.datatype.jackson-datatype-jdk8-2.21.2/jar/META-INF/NOTICE"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "com.fasterxml.jackson.datatype.jackson-datatype-jdk8-2.21.2/jar/META-INF/LICENSE": "bc3d1a9b9fe02f5b9186447ca2896a63015e5e626eccfdda6a04bd7d71be3ce0",
+      "com.fasterxml.jackson.datatype.jackson-datatype-jdk8-2.21.2/jar/META-INF/NOTICE": "7347397a0665f6898b32894a1869a514251abef7da7620902b0e57c5026cf1ed"
+    }
+  },
+  {
+    "coordinate": "com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.21.2",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.21.2/jackson-datatype-jsr310-2.21.2.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.21.2/jackson-datatype-jsr310-2.21.2.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.21.2/jackson-datatype-jsr310-2.21.2-sources.jar",
+    "sha256": "a083d57cd1c4a28fefcc6bd071740779eb7fc1c22a3c1b40451b5477c443f02f",
+    "declared_licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "com.fasterxml.jackson.datatype.jackson-datatype-jsr310-2.21.2/jar/META-INF/LICENSE",
+      "com.fasterxml.jackson.datatype.jackson-datatype-jsr310-2.21.2/jar/META-INF/NOTICE"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "com.fasterxml.jackson.datatype.jackson-datatype-jsr310-2.21.2/jar/META-INF/LICENSE": "66ea9c8987b1674aababbcc24f61c83ab4fb7baf3af1d701caf0a3aaea97fa92",
+      "com.fasterxml.jackson.datatype.jackson-datatype-jsr310-2.21.2/jar/META-INF/NOTICE": "7347397a0665f6898b32894a1869a514251abef7da7620902b0e57c5026cf1ed"
+    }
+  },
+  {
+    "coordinate": "com.fasterxml.jackson.module:jackson-module-parameter-names:2.21.2",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-parameter-names/2.21.2/jackson-module-parameter-names-2.21.2.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-parameter-names/2.21.2/jackson-module-parameter-names-2.21.2.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-parameter-names/2.21.2/jackson-module-parameter-names-2.21.2-sources.jar",
+    "sha256": "1f1c4449bde17778e9e8571667363923427b108622622a7d23206a465586864e",
+    "declared_licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "com.fasterxml.jackson.module.jackson-module-parameter-names-2.21.2/jar/META-INF/LICENSE",
+      "com.fasterxml.jackson.module.jackson-module-parameter-names-2.21.2/jar/META-INF/NOTICE"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "com.fasterxml.jackson.module.jackson-module-parameter-names-2.21.2/jar/META-INF/LICENSE": "a09ba3adcfdcac2d7e31b89e8e7799cec96d7303dc82c0bb3d38d8a352d41d19",
+      "com.fasterxml.jackson.module.jackson-module-parameter-names-2.21.2/jar/META-INF/NOTICE": "7347397a0665f6898b32894a1869a514251abef7da7620902b0e57c5026cf1ed"
+    }
+  },
+  {
+    "coordinate": "org.springframework:spring-web:6.2.18",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-web/6.2.18/spring-web-6.2.18.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-web/6.2.18/spring-web-6.2.18.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-web/6.2.18/spring-web-6.2.18-sources.jar",
+    "sha256": "db5b1324a1aa1fa1782175375ce7dd858c946c02cad574cadd43ac6def5db9c7",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.spring-web-6.2.18/jar/META-INF/license.txt",
+      "org.springframework.spring-web-6.2.18/jar/META-INF/notice.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.spring-web-6.2.18/jar/META-INF/license.txt": "0d1f1484da586390a2220f6de5e531d87057ebe8dc9412c3f7c6f973c656a781",
+      "org.springframework.spring-web-6.2.18/jar/META-INF/notice.txt": "b7e99791d3f2f8bb95b91c48f87c194375f51f17f1e10630b62ad555d8739c3a"
+    }
+  },
+  {
+    "coordinate": "org.springframework:spring-beans:6.2.18",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.18/spring-beans-6.2.18.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.18/spring-beans-6.2.18.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-beans/6.2.18/spring-beans-6.2.18-sources.jar",
+    "sha256": "963524e5573becf2fb779c8f9b2fd6e86bbe5e3bd77a01c70559d37f9e4ebccb",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.spring-beans-6.2.18/jar/META-INF/license.txt",
+      "org.springframework.spring-beans-6.2.18/jar/META-INF/notice.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.spring-beans-6.2.18/jar/META-INF/license.txt": "0d1f1484da586390a2220f6de5e531d87057ebe8dc9412c3f7c6f973c656a781",
+      "org.springframework.spring-beans-6.2.18/jar/META-INF/notice.txt": "b7e99791d3f2f8bb95b91c48f87c194375f51f17f1e10630b62ad555d8739c3a"
+    }
+  },
+  {
+    "coordinate": "io.micrometer:micrometer-observation:1.15.11",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/io/micrometer/micrometer-observation/1.15.11/micrometer-observation-1.15.11.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/io/micrometer/micrometer-observation/1.15.11/micrometer-observation-1.15.11.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/io/micrometer/micrometer-observation/1.15.11/micrometer-observation-1.15.11-sources.jar",
+    "sha256": "0c4320f3486d4528890a36d07776f2e71a6a91432d22d4822c45c033f81def56",
+    "declared_licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "io.micrometer.micrometer-observation-1.15.11/jar/META-INF/LICENSE",
+      "io.micrometer.micrometer-observation-1.15.11/jar/META-INF/NOTICE"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "io.micrometer.micrometer-observation-1.15.11/jar/META-INF/LICENSE": "62fb8a3a9621dc2388174caaabe9c2317b694bb9a1d46c98bcf5655b68f51be3",
+      "io.micrometer.micrometer-observation-1.15.11/jar/META-INF/NOTICE": "df207ca1a2ea3794caf112d7c1f024c87b4ddfe91d3f243977ad1d3cd085d538"
+    }
+  },
+  {
+    "coordinate": "io.micrometer:micrometer-commons:1.15.11",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/io/micrometer/micrometer-commons/1.15.11/micrometer-commons-1.15.11.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/io/micrometer/micrometer-commons/1.15.11/micrometer-commons-1.15.11.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/io/micrometer/micrometer-commons/1.15.11/micrometer-commons-1.15.11-sources.jar",
+    "sha256": "da0efba6ca0c4ea3f307b607ec513474f1a2c219ea12a72891122c8a89e04857",
+    "declared_licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "io.micrometer.micrometer-commons-1.15.11/jar/META-INF/LICENSE",
+      "io.micrometer.micrometer-commons-1.15.11/jar/META-INF/NOTICE"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "io.micrometer.micrometer-commons-1.15.11/jar/META-INF/LICENSE": "62fb8a3a9621dc2388174caaabe9c2317b694bb9a1d46c98bcf5655b68f51be3",
+      "io.micrometer.micrometer-commons-1.15.11/jar/META-INF/NOTICE": "df207ca1a2ea3794caf112d7c1f024c87b4ddfe91d3f243977ad1d3cd085d538"
+    }
+  },
+  {
+    "coordinate": "org.springframework:spring-webmvc:6.2.18",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-webmvc/6.2.18/spring-webmvc-6.2.18.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-webmvc/6.2.18/spring-webmvc-6.2.18.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-webmvc/6.2.18/spring-webmvc-6.2.18-sources.jar",
+    "sha256": "6c385b49fb1169fc66bdfa95548e40c611e6eac80ee2f904f653ac4b6a8880d1",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.spring-webmvc-6.2.18/jar/META-INF/license.txt",
+      "org.springframework.spring-webmvc-6.2.18/jar/META-INF/notice.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.spring-webmvc-6.2.18/jar/META-INF/license.txt": "0d1f1484da586390a2220f6de5e531d87057ebe8dc9412c3f7c6f973c656a781",
+      "org.springframework.spring-webmvc-6.2.18/jar/META-INF/notice.txt": "b7e99791d3f2f8bb95b91c48f87c194375f51f17f1e10630b62ad555d8739c3a"
+    }
+  },
+  {
+    "coordinate": "org.springframework:spring-context:6.2.18",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-context/6.2.18/spring-context-6.2.18.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-context/6.2.18/spring-context-6.2.18.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-context/6.2.18/spring-context-6.2.18-sources.jar",
+    "sha256": "55739b239e91944554dda6eeb813e63986e80dfac23177a6608f32de3f813131",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.spring-context-6.2.18/jar/META-INF/license.txt",
+      "org.springframework.spring-context-6.2.18/jar/META-INF/notice.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.spring-context-6.2.18/jar/META-INF/license.txt": "0d1f1484da586390a2220f6de5e531d87057ebe8dc9412c3f7c6f973c656a781",
+      "org.springframework.spring-context-6.2.18/jar/META-INF/notice.txt": "b7e99791d3f2f8bb95b91c48f87c194375f51f17f1e10630b62ad555d8739c3a"
+    }
+  },
+  {
+    "coordinate": "org.springframework:spring-expression:6.2.18",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-expression/6.2.18/spring-expression-6.2.18.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-expression/6.2.18/spring-expression-6.2.18.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-expression/6.2.18/spring-expression-6.2.18-sources.jar",
+    "sha256": "12c772bb6ec3e4942db0f83b93fb20c30df830eabfd40157e2c696d14fe3f971",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.spring-expression-6.2.18/jar/META-INF/license.txt",
+      "org.springframework.spring-expression-6.2.18/jar/META-INF/notice.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.spring-expression-6.2.18/jar/META-INF/license.txt": "0d1f1484da586390a2220f6de5e531d87057ebe8dc9412c3f7c6f973c656a781",
+      "org.springframework.spring-expression-6.2.18/jar/META-INF/notice.txt": "b7e99791d3f2f8bb95b91c48f87c194375f51f17f1e10630b62ad555d8739c3a"
+    }
+  },
+  {
+    "coordinate": "org.springframework.boot:spring-boot-starter-security:3.5.14",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-security/3.5.14/spring-boot-starter-security-3.5.14.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-security/3.5.14/spring-boot-starter-security-3.5.14.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-security/3.5.14/spring-boot-starter-security-3.5.14-sources.jar",
+    "sha256": "ee35c6dd8c860acb994b2a61333f3563a582e7d0f6d30df058776f8a65d097eb",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.boot.spring-boot-starter-security-3.5.14/jar/META-INF/LICENSE.txt",
+      "org.springframework.boot.spring-boot-starter-security-3.5.14/jar/META-INF/NOTICE.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": true,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.boot.spring-boot-starter-security-3.5.14/jar/META-INF/LICENSE.txt": "7200000367e0e8b47822d563a5ddd2dd3a97cc05b32bd7dbcc7b4eeb92b76628",
+      "org.springframework.boot.spring-boot-starter-security-3.5.14/jar/META-INF/NOTICE.txt": "c4c72eeb7d16be2176d6ceea25aedc6e1d9c8c892e74923deb5d9f51ee02f2e5"
+    }
+  },
+  {
+    "coordinate": "org.springframework:spring-aop:6.2.18",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-aop/6.2.18/spring-aop-6.2.18.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-aop/6.2.18/spring-aop-6.2.18.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-aop/6.2.18/spring-aop-6.2.18-sources.jar",
+    "sha256": "a07fbaacb1d740b9ec9797940765b0b37a134f36eed9319c641dab877d4b9af7",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.spring-aop-6.2.18/jar/META-INF/license.txt",
+      "org.springframework.spring-aop-6.2.18/jar/META-INF/notice.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.spring-aop-6.2.18/jar/META-INF/license.txt": "0d1f1484da586390a2220f6de5e531d87057ebe8dc9412c3f7c6f973c656a781",
+      "org.springframework.spring-aop-6.2.18/jar/META-INF/notice.txt": "b7e99791d3f2f8bb95b91c48f87c194375f51f17f1e10630b62ad555d8739c3a"
+    }
+  },
+  {
+    "coordinate": "org.springframework.security:spring-security-config:6.5.10",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-config/6.5.10/spring-security-config-6.5.10.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-config/6.5.10/spring-security-config-6.5.10.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-config/6.5.10/spring-security-config-6.5.10-sources.jar",
+    "sha256": "c8e2b4f22aea0c5c6b85c6a0d16817200a88ba516b5596d99e8028630d421999",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.security.spring-security-config-6.5.10/jar/META-INF/LICENSE.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.security.spring-security-config-6.5.10/jar/META-INF/LICENSE.txt": "7200000367e0e8b47822d563a5ddd2dd3a97cc05b32bd7dbcc7b4eeb92b76628"
+    }
+  },
+  {
+    "coordinate": "org.springframework.security:spring-security-web:6.5.10",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-web/6.5.10/spring-security-web-6.5.10.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-web/6.5.10/spring-security-web-6.5.10.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-web/6.5.10/spring-security-web-6.5.10-sources.jar",
+    "sha256": "1fda529e4bfced5e2c12dae49cc6ff596a3fc69e31cb4a3f076037931f735ece",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.security.spring-security-web-6.5.10/jar/META-INF/LICENSE.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.security.spring-security-web-6.5.10/jar/META-INF/LICENSE.txt": "7200000367e0e8b47822d563a5ddd2dd3a97cc05b32bd7dbcc7b4eeb92b76628"
+    }
+  },
+  {
+    "coordinate": "org.springframework.boot:spring-boot-starter-data-jpa:3.5.14",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-data-jpa/3.5.14/spring-boot-starter-data-jpa-3.5.14.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-data-jpa/3.5.14/spring-boot-starter-data-jpa-3.5.14.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-data-jpa/3.5.14/spring-boot-starter-data-jpa-3.5.14-sources.jar",
+    "sha256": "371c7048cb14a5dc38733e4a72617ee893dc56bf5939149e387bed032f84f96b",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.boot.spring-boot-starter-data-jpa-3.5.14/jar/META-INF/LICENSE.txt",
+      "org.springframework.boot.spring-boot-starter-data-jpa-3.5.14/jar/META-INF/NOTICE.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": true,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.boot.spring-boot-starter-data-jpa-3.5.14/jar/META-INF/LICENSE.txt": "7200000367e0e8b47822d563a5ddd2dd3a97cc05b32bd7dbcc7b4eeb92b76628",
+      "org.springframework.boot.spring-boot-starter-data-jpa-3.5.14/jar/META-INF/NOTICE.txt": "c4c72eeb7d16be2176d6ceea25aedc6e1d9c8c892e74923deb5d9f51ee02f2e5"
+    }
+  },
+  {
+    "coordinate": "org.springframework.boot:spring-boot-starter-jdbc:3.5.14",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-jdbc/3.5.14/spring-boot-starter-jdbc-3.5.14.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-jdbc/3.5.14/spring-boot-starter-jdbc-3.5.14.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-jdbc/3.5.14/spring-boot-starter-jdbc-3.5.14-sources.jar",
+    "sha256": "096f2711aa05ee5f059a66585b46480aa03202ad2e1572ea309c123939f8941e",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.boot.spring-boot-starter-jdbc-3.5.14/jar/META-INF/LICENSE.txt",
+      "org.springframework.boot.spring-boot-starter-jdbc-3.5.14/jar/META-INF/NOTICE.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.boot.spring-boot-starter-jdbc-3.5.14/jar/META-INF/LICENSE.txt": "7200000367e0e8b47822d563a5ddd2dd3a97cc05b32bd7dbcc7b4eeb92b76628",
+      "org.springframework.boot.spring-boot-starter-jdbc-3.5.14/jar/META-INF/NOTICE.txt": "c4c72eeb7d16be2176d6ceea25aedc6e1d9c8c892e74923deb5d9f51ee02f2e5"
+    }
+  },
+  {
+    "coordinate": "com.zaxxer:HikariCP:6.3.3",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/com/zaxxer/HikariCP/6.3.3/HikariCP-6.3.3.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/com/zaxxer/HikariCP/6.3.3/HikariCP-6.3.3.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/com/zaxxer/HikariCP/6.3.3/HikariCP-6.3.3-sources.jar",
+    "sha256": "709f378c05756280939ce50fc1b1f1a53bb8e1899dc1b249f21f12703640b48b",
+    "declared_licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "com.zaxxer.HikariCP-6.3.3/upstream/LICENSE"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "com.zaxxer.HikariCP-6.3.3/upstream/LICENSE": "73ba74dfaa520b49a401b5d21459a8523a146f3b7518a833eea5efa85130bf68"
+    }
+  },
+  {
+    "coordinate": "org.springframework:spring-jdbc:6.2.18",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-jdbc/6.2.18/spring-jdbc-6.2.18.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-jdbc/6.2.18/spring-jdbc-6.2.18.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-jdbc/6.2.18/spring-jdbc-6.2.18-sources.jar",
+    "sha256": "71aa0bdf41d01f19c7533ecd78ee8f8c9e2be7316ca838ce78ea1a2ae41068c6",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.spring-jdbc-6.2.18/jar/META-INF/license.txt",
+      "org.springframework.spring-jdbc-6.2.18/jar/META-INF/notice.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.spring-jdbc-6.2.18/jar/META-INF/license.txt": "0d1f1484da586390a2220f6de5e531d87057ebe8dc9412c3f7c6f973c656a781",
+      "org.springframework.spring-jdbc-6.2.18/jar/META-INF/notice.txt": "b7e99791d3f2f8bb95b91c48f87c194375f51f17f1e10630b62ad555d8739c3a"
+    }
+  },
+  {
+    "coordinate": "org.hibernate.orm:hibernate-core:6.6.49.Final",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/hibernate/orm/hibernate-core/6.6.49.Final/hibernate-core-6.6.49.Final.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/hibernate/orm/hibernate-core/6.6.49.Final/hibernate-core-6.6.49.Final.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/hibernate/orm/hibernate-core/6.6.49.Final/hibernate-core-6.6.49.Final-sources.jar",
+    "sha256": "3ab4a944dd596ede5bf4d5748ba0dc359a53b725d2a18ddb03440bfc9368a326",
+    "declared_licenses": [
+      {
+        "name": "GNU Library General Public License v2.1 or later",
+        "url": "https://www.opensource.org/licenses/LGPL-2.1"
+      }
+    ],
+    "legal_files": [
+      "org.hibernate.orm.hibernate-core-6.6.49.Final/upstream/lgpl.txt",
+      "standard/LGPL-2.1.txt",
+      "standard/GPL-2.0.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "LGPL-2.1-or-later",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Include LGPL-2.1 and covered corresponding source/build files; allow replacement/relinking with a modified library and reverse engineering to debug modifications."
+    ],
+    "bundled_corresponding_source": "source/hibernate-orm-6.6.49.Final.tar.gz",
+    "legal_file_sha256": {
+      "org.hibernate.orm.hibernate-core-6.6.49.Final/upstream/lgpl.txt": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551",
+      "standard/LGPL-2.1.txt": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551",
+      "standard/GPL-2.0.txt": "231f7edcc7352d7734a96eef0b8030f77982678c516876fcb81e25b32d68564c"
+    }
+  },
+  {
+    "coordinate": "jakarta.persistence:jakarta.persistence-api:3.1.0",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/jakarta/persistence/jakarta.persistence-api/3.1.0/jakarta.persistence-api-3.1.0.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/jakarta/persistence/jakarta.persistence-api/3.1.0/jakarta.persistence-api-3.1.0.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/jakarta/persistence/jakarta.persistence-api/3.1.0/jakarta.persistence-api-3.1.0-sources.jar",
+    "sha256": "475389446d35c6f46c565728b756dc508c284644ea2690644e0d8e7e339d42fd",
+    "declared_licenses": [
+      {
+        "name": "Eclipse Public License v. 2.0",
+        "url": "http://www.eclipse.org/legal/epl-2.0"
+      },
+      {
+        "name": "Eclipse Distribution License v. 1.0",
+        "url": "http://www.eclipse.org/org/documents/edl-v10.php"
+      }
+    ],
+    "legal_files": [
+      "jakarta.persistence.jakarta.persistence-api-3.1.0/jar/META-INF/LICENSE.md",
+      "jakarta.persistence.jakarta.persistence-api-3.1.0/jar/META-INF/NOTICE.md"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "EDL-1.0 (BSD-3-Clause)",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Do not use contributor names to endorse derived products."
+    ],
+    "legal_file_sha256": {
+      "jakarta.persistence.jakarta.persistence-api-3.1.0/jar/META-INF/LICENSE.md": "d269e92b25f0d30192f5a6937e1c20c0c30bd3130e084143fd5758e591544369",
+      "jakarta.persistence.jakarta.persistence-api-3.1.0/jar/META-INF/NOTICE.md": "40948f176f9c175035a18412ab8faab4c0d3e7905840384b76f70f8418497911"
+    }
+  },
+  {
+    "coordinate": "jakarta.transaction:jakarta.transaction-api:2.0.1",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/jakarta/transaction/jakarta.transaction-api/2.0.1/jakarta.transaction-api-2.0.1-sources.jar",
+    "sha256": "50c0a7c760c13ae6c042acf182b28f0047413db95b4636fb8879bcffab5ba875",
+    "declared_licenses": [
+      {
+        "name": "EPL 2.0",
+        "url": "http://www.eclipse.org/legal/epl-2.0"
+      },
+      {
+        "name": "GPL2 w/ CPE",
+        "url": "https://www.gnu.org/software/classpath/license.html"
+      }
+    ],
+    "legal_files": [
+      "jakarta.transaction.jakarta.transaction-api-2.0.1/jar/META-INF/LICENSE.md",
+      "jakarta.transaction.jakarta.transaction-api-2.0.1/jar/META-INF/NOTICE.md"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "EPL-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Provide covered component corresponding source under its license; preserve notices and identify modifications."
+    ],
+    "bundled_corresponding_source": "source/jakarta.transaction-api-2.0.1.tar.gz",
+    "legal_file_sha256": {
+      "jakarta.transaction.jakarta.transaction-api-2.0.1/jar/META-INF/LICENSE.md": "d2168df0a3797b5eb7bd8975e4568824d67a1e3efcd3054875b4d9d312805396",
+      "jakarta.transaction.jakarta.transaction-api-2.0.1/jar/META-INF/NOTICE.md": "4a6e9bab2092f9df1d6fc0eca9b24a74f32b24ef8391da6564c20a3486392e69"
+    }
+  },
+  {
+    "coordinate": "org.jboss.logging:jboss-logging:3.6.3.Final",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/jboss/logging/jboss-logging/3.6.3.Final/jboss-logging-3.6.3.Final.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/jboss/logging/jboss-logging/3.6.3.Final/jboss-logging-3.6.3.Final.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/jboss/logging/jboss-logging/3.6.3.Final/jboss-logging-3.6.3.Final-sources.jar",
+    "sha256": "7c12ee575508f81e22b1db9334b969d0ec54ef0fd1dcba24eeab1a44235fc366",
+    "declared_licenses": [
+      {
+        "name": "Apache License 2.0",
+        "url": "https://repository.jboss.org/licenses/apache-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "org.jboss.logging.jboss-logging-3.6.3.Final/upstream/LICENSE.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.jboss.logging.jboss-logging-3.6.3.Final/upstream/LICENSE.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  },
+  {
+    "coordinate": "org.hibernate.common:hibernate-commons-annotations:7.0.3.Final",
+    "scope": "runtime",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/hibernate/common/hibernate-commons-annotations/7.0.3.Final/hibernate-commons-annotations-7.0.3.Final.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/hibernate/common/hibernate-commons-annotations/7.0.3.Final/hibernate-commons-annotations-7.0.3.Final.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/hibernate/common/hibernate-commons-annotations/7.0.3.Final/hibernate-commons-annotations-7.0.3.Final-sources.jar",
+    "sha256": "0db2fd57d5e43688ac6ed5cdf36deaf05d84340dcc24c2dd2a2114de38e5175d",
+    "declared_licenses": [
+      {
+        "name": "Apache License Version 2.0",
+        "url": "https://opensource.org/licenses/Apache-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.hibernate.common.hibernate-commons-annotations-7.0.3.Final/upstream/LICENSE"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.hibernate.common.hibernate-commons-annotations-7.0.3.Final/upstream/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  },
+  {
+    "coordinate": "io.smallrye:jandex:3.2.0",
+    "scope": "runtime",
+    "jar_url": "https://repo.maven.apache.org/maven2/io/smallrye/jandex/3.2.0/jandex-3.2.0.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/io/smallrye/jandex/3.2.0/jandex-3.2.0.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/io/smallrye/jandex/3.2.0/jandex-3.2.0-sources.jar",
+    "sha256": "6da3e9ce8d0c0a433f3e7ce610a3c66accb00c71fee67aa0ff3e5a841395ac15",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "io.smallrye.jandex-3.2.0/upstream/LICENSE.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "io.smallrye.jandex-3.2.0/upstream/LICENSE.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  },
+  {
+    "coordinate": "com.fasterxml:classmate:1.7.3",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/com/fasterxml/classmate/1.7.3/classmate-1.7.3.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/com/fasterxml/classmate/1.7.3/classmate-1.7.3.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/com/fasterxml/classmate/1.7.3/classmate-1.7.3-sources.jar",
+    "sha256": "75fbda45456f123fb6e2028a6189442d8d0730b357adce4c0a6d7e789f70669b",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "com.fasterxml.classmate-1.7.3/jar/META-INF/LICENSE",
+      "com.fasterxml.classmate-1.7.3/jar/META-INF/NOTICE"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "com.fasterxml.classmate-1.7.3/jar/META-INF/LICENSE": "7d8d549eb31995fe67822c860acc7ac3dd958a03a5a71aef4069033e7df72d94",
+      "com.fasterxml.classmate-1.7.3/jar/META-INF/NOTICE": "1a8c67aaade274bc7bf06a7044571ab280d59fe3686941b6499b2176a072ea6d"
+    }
+  },
+  {
+    "coordinate": "net.bytebuddy:byte-buddy:1.17.8",
+    "scope": "runtime",
+    "jar_url": "https://repo.maven.apache.org/maven2/net/bytebuddy/byte-buddy/1.17.8/byte-buddy-1.17.8.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/net/bytebuddy/byte-buddy/1.17.8/byte-buddy-1.17.8.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/net/bytebuddy/byte-buddy/1.17.8/byte-buddy-1.17.8-sources.jar",
+    "sha256": "2b5ddc8c1f4234bdb7cb45338a8e10a13e0e3ca473e91d5d821d681127ea8ba1",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "net.bytebuddy.byte-buddy-1.17.8/jar/META-INF/NOTICE",
+      "net.bytebuddy.byte-buddy-1.17.8/jar/META-INF/LICENSE",
+      "net.bytebuddy.byte-buddy-1.17.8/jar/META-INF/licenses/ASM"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0 AND BSD-3-Clause (bundled ASM)",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement.",
+      "Do not use contributor names to endorse derived products."
+    ],
+    "legal_file_sha256": {
+      "net.bytebuddy.byte-buddy-1.17.8/jar/META-INF/NOTICE": "cfb119f8db2decb24e756fddec0e089029eaa73a7be594b2dd9676433d95d6e5",
+      "net.bytebuddy.byte-buddy-1.17.8/jar/META-INF/LICENSE": "8913cd1b544595ebb1aa5be0c4c39b52b162c282e58b45039feec5742166f7d3",
+      "net.bytebuddy.byte-buddy-1.17.8/jar/META-INF/licenses/ASM": "337e92fd361effe495d03978a34a3cd44681a63b8329adfd99c8996b306b2a8c"
+    }
+  },
+  {
+    "coordinate": "org.glassfish.jaxb:jaxb-runtime:4.0.6",
+    "scope": "runtime",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/glassfish/jaxb/jaxb-runtime/4.0.6/jaxb-runtime-4.0.6.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/glassfish/jaxb/jaxb-runtime/4.0.6/jaxb-runtime-4.0.6.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/glassfish/jaxb/jaxb-runtime/4.0.6/jaxb-runtime-4.0.6-sources.jar",
+    "sha256": "1c0d57f8c25f9605d5a2f7ad0a87581893776ac85b00b101b2651258edaa9118",
+    "declared_licenses": [
+      {
+        "name": "Eclipse Distribution License - v 1.0",
+        "url": "http://www.eclipse.org/org/documents/edl-v10.php"
+      }
+    ],
+    "legal_files": [
+      "org.glassfish.jaxb.jaxb-runtime-4.0.6/jar/META-INF/LICENSE.md",
+      "org.glassfish.jaxb.jaxb-runtime-4.0.6/jar/META-INF/NOTICE.md"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "EDL-1.0 (BSD-3-Clause)",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Do not use contributor names to endorse derived products."
+    ],
+    "legal_file_sha256": {
+      "org.glassfish.jaxb.jaxb-runtime-4.0.6/jar/META-INF/LICENSE.md": "c56e52168c596cb8ca8dca3a648886f19924461928eb8102f5eb31710aee9e31",
+      "org.glassfish.jaxb.jaxb-runtime-4.0.6/jar/META-INF/NOTICE.md": "757d97415f437b8e48ee96694425bbcf25330a2b355348272494fdf57950391a"
+    }
+  },
+  {
+    "coordinate": "org.glassfish.jaxb:jaxb-core:4.0.6",
+    "scope": "runtime",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/glassfish/jaxb/jaxb-core/4.0.6/jaxb-core-4.0.6.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/glassfish/jaxb/jaxb-core/4.0.6/jaxb-core-4.0.6.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/glassfish/jaxb/jaxb-core/4.0.6/jaxb-core-4.0.6-sources.jar",
+    "sha256": "ebbd274207b4860d0dc6e2d44d6dbdb5945cede01222d2e50661d45f5d46c0f7",
+    "declared_licenses": [
+      {
+        "name": "Eclipse Distribution License - v 1.0",
+        "url": "http://www.eclipse.org/org/documents/edl-v10.php"
+      }
+    ],
+    "legal_files": [
+      "org.glassfish.jaxb.jaxb-core-4.0.6/jar/META-INF/LICENSE.md",
+      "org.glassfish.jaxb.jaxb-core-4.0.6/jar/META-INF/NOTICE.md"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "EDL-1.0 (BSD-3-Clause)",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Do not use contributor names to endorse derived products."
+    ],
+    "legal_file_sha256": {
+      "org.glassfish.jaxb.jaxb-core-4.0.6/jar/META-INF/LICENSE.md": "c56e52168c596cb8ca8dca3a648886f19924461928eb8102f5eb31710aee9e31",
+      "org.glassfish.jaxb.jaxb-core-4.0.6/jar/META-INF/NOTICE.md": "757d97415f437b8e48ee96694425bbcf25330a2b355348272494fdf57950391a"
+    }
+  },
+  {
+    "coordinate": "org.eclipse.angus:angus-activation:2.0.3",
+    "scope": "runtime",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/eclipse/angus/angus-activation/2.0.3/angus-activation-2.0.3.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/eclipse/angus/angus-activation/2.0.3/angus-activation-2.0.3.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/eclipse/angus/angus-activation/2.0.3/angus-activation-2.0.3-sources.jar",
+    "sha256": "a6bd35c538cf90fff941ad6258c40c08fca0b5c9c3f536c657114f27ce0527a7",
+    "declared_licenses": [
+      {
+        "name": "EDL 1.0",
+        "url": "http://www.eclipse.org/org/documents/edl-v10.php"
+      }
+    ],
+    "legal_files": [
+      "org.eclipse.angus.angus-activation-2.0.3/jar/META-INF/LICENSE.md",
+      "org.eclipse.angus.angus-activation-2.0.3/jar/META-INF/NOTICE.md"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "EDL-1.0 (BSD-3-Clause)",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Do not use contributor names to endorse derived products."
+    ],
+    "legal_file_sha256": {
+      "org.eclipse.angus.angus-activation-2.0.3/jar/META-INF/LICENSE.md": "87eba02f8a415f1a25de6ca3ac6b5c77eb33f33f00ae5a5f9d6ee963147f7956",
+      "org.eclipse.angus.angus-activation-2.0.3/jar/META-INF/NOTICE.md": "203414df1bdc467ff3d2c53e44ed7a7b9bcba90067bd2f3442b1d509a308b21e"
+    }
+  },
+  {
+    "coordinate": "org.glassfish.jaxb:txw2:4.0.6",
+    "scope": "runtime",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/glassfish/jaxb/txw2/4.0.6/txw2-4.0.6.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/glassfish/jaxb/txw2/4.0.6/txw2-4.0.6.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/glassfish/jaxb/txw2/4.0.6/txw2-4.0.6-sources.jar",
+    "sha256": "fcc749785412ef3806fde1ce70f93ef5a0065dcc47fe449bc871db0795cb11af",
+    "declared_licenses": [
+      {
+        "name": "Eclipse Distribution License - v 1.0",
+        "url": "http://www.eclipse.org/org/documents/edl-v10.php"
+      }
+    ],
+    "legal_files": [
+      "org.glassfish.jaxb.txw2-4.0.6/jar/META-INF/LICENSE.md",
+      "org.glassfish.jaxb.txw2-4.0.6/jar/META-INF/NOTICE.md"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "EDL-1.0 (BSD-3-Clause)",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Do not use contributor names to endorse derived products."
+    ],
+    "legal_file_sha256": {
+      "org.glassfish.jaxb.txw2-4.0.6/jar/META-INF/LICENSE.md": "c56e52168c596cb8ca8dca3a648886f19924461928eb8102f5eb31710aee9e31",
+      "org.glassfish.jaxb.txw2-4.0.6/jar/META-INF/NOTICE.md": "757d97415f437b8e48ee96694425bbcf25330a2b355348272494fdf57950391a"
+    }
+  },
+  {
+    "coordinate": "com.sun.istack:istack-commons-runtime:4.1.2",
+    "scope": "runtime",
+    "jar_url": "https://repo.maven.apache.org/maven2/com/sun/istack/istack-commons-runtime/4.1.2/istack-commons-runtime-4.1.2.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/com/sun/istack/istack-commons-runtime/4.1.2/istack-commons-runtime-4.1.2.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/com/sun/istack/istack-commons-runtime/4.1.2/istack-commons-runtime-4.1.2-sources.jar",
+    "sha256": "7fd6792361f4dd00f8c56af4a20cecc0066deea4a8f3dec38348af23fc2296ee",
+    "declared_licenses": [
+      {
+        "name": "Eclipse Distribution License - v 1.0",
+        "url": "http://www.eclipse.org/org/documents/edl-v10.php"
+      }
+    ],
+    "legal_files": [
+      "com.sun.istack.istack-commons-runtime-4.1.2/upstream/LICENSE.md"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "EDL-1.0 (BSD-3-Clause)",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Do not use contributor names to endorse derived products."
+    ],
+    "legal_file_sha256": {
+      "com.sun.istack.istack-commons-runtime-4.1.2/upstream/LICENSE.md": "525447f3da8d1e96f48760714de8b27fbc5c5452b5283c9d74dfde810d95f30a"
+    }
+  },
+  {
+    "coordinate": "jakarta.inject:jakarta.inject-api:2.0.1",
+    "scope": "runtime",
+    "jar_url": "https://repo.maven.apache.org/maven2/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/jakarta/inject/jakarta.inject-api/2.0.1/jakarta.inject-api-2.0.1-sources.jar",
+    "sha256": "f7dc98062fccf14126abb751b64fab12c312566e8cbdc8483598bffcea93af7c",
+    "declared_licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "jakarta.inject.jakarta.inject-api-2.0.1/jar/META-INF/LICENSE.txt",
+      "jakarta.inject.jakarta.inject-api-2.0.1/jar/META-INF/NOTICE.md"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "jakarta.inject.jakarta.inject-api-2.0.1/jar/META-INF/LICENSE.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "jakarta.inject.jakarta.inject-api-2.0.1/jar/META-INF/NOTICE.md": "992ed62dd3ee17d73ce6a4a5e02dd0fed9eb326bf386aa5304e6a512214df540"
+    }
+  },
+  {
+    "coordinate": "org.antlr:antlr4-runtime:4.13.0",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/antlr/antlr4-runtime/4.13.0/antlr4-runtime-4.13.0.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/antlr/antlr4-runtime/4.13.0/antlr4-runtime-4.13.0.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/antlr/antlr4-runtime/4.13.0/antlr4-runtime-4.13.0-sources.jar",
+    "sha256": "bd7f7b5d07bc0b047f10915b32ca4bb1de9e57d8049098882e4453c88c076a5d",
+    "declared_licenses": [
+      {
+        "name": "BSD-3-Clause",
+        "url": "https://www.antlr.org/license.html"
+      }
+    ],
+    "legal_files": [
+      "org.antlr.antlr4-runtime-4.13.0/upstream/LICENSE.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "BSD-3-Clause",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Do not use contributor names to endorse derived products."
+    ],
+    "legal_file_sha256": {
+      "org.antlr.antlr4-runtime-4.13.0/upstream/LICENSE.txt": "3db1fb3ee79a4b4f9918fc4d0f6133bf18a3cf787f126cd22f8aa9b862281c0c"
+    }
+  },
+  {
+    "coordinate": "org.springframework.data:spring-data-jpa:3.5.11",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-jpa/3.5.11/spring-data-jpa-3.5.11.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-jpa/3.5.11/spring-data-jpa-3.5.11.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-jpa/3.5.11/spring-data-jpa-3.5.11-sources.jar",
+    "sha256": "79f734053ff1130cc69f29ec028ffe1f7c4b19a278a30e8a06defc3c0c0663b9",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.data.spring-data-jpa-3.5.11/jar/license.txt",
+      "org.springframework.data.spring-data-jpa-3.5.11/jar/notice.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.data.spring-data-jpa-3.5.11/jar/license.txt": "90aa4a23c24e6120e00ced9b3a8a3b15524c07ac522c03e92a755a709f93c1f7",
+      "org.springframework.data.spring-data-jpa-3.5.11/jar/notice.txt": "fcd558a5cc07c4536c46bb383405ec5d8c9cfd71d6ddbc7e40230bb82ef1c069"
+    }
+  },
+  {
+    "coordinate": "org.springframework.data:spring-data-commons:3.5.11",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-commons/3.5.11/spring-data-commons-3.5.11.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-commons/3.5.11/spring-data-commons-3.5.11.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/data/spring-data-commons/3.5.11/spring-data-commons-3.5.11-sources.jar",
+    "sha256": "776aa3a4c981da1544ebd989de601422abde5566df99e21701f9872b301e7fb6",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.data.spring-data-commons-3.5.11/jar/license.txt",
+      "org.springframework.data.spring-data-commons-3.5.11/jar/notice.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.data.spring-data-commons-3.5.11/jar/license.txt": "90aa4a23c24e6120e00ced9b3a8a3b15524c07ac522c03e92a755a709f93c1f7",
+      "org.springframework.data.spring-data-commons-3.5.11/jar/notice.txt": "e9eefe43bd0493d6c2b8c0a7defc4eca0b96cbbc4e46791a48760b06a398143c"
+    }
+  },
+  {
+    "coordinate": "org.springframework:spring-orm:6.2.18",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-orm/6.2.18/spring-orm-6.2.18.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-orm/6.2.18/spring-orm-6.2.18.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-orm/6.2.18/spring-orm-6.2.18-sources.jar",
+    "sha256": "4e38ad57053f37a86b57e78f9a3eb2425d875fff5de09148b703ef6e596fa930",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.spring-orm-6.2.18/jar/META-INF/license.txt",
+      "org.springframework.spring-orm-6.2.18/jar/META-INF/notice.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.spring-orm-6.2.18/jar/META-INF/license.txt": "0d1f1484da586390a2220f6de5e531d87057ebe8dc9412c3f7c6f973c656a781",
+      "org.springframework.spring-orm-6.2.18/jar/META-INF/notice.txt": "b7e99791d3f2f8bb95b91c48f87c194375f51f17f1e10630b62ad555d8739c3a"
+    }
+  },
+  {
+    "coordinate": "org.springframework:spring-tx:6.2.18",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-tx/6.2.18/spring-tx-6.2.18.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-tx/6.2.18/spring-tx-6.2.18.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-tx/6.2.18/spring-tx-6.2.18-sources.jar",
+    "sha256": "7267a0c23801972aa7f1548c840e062ebdec3dc8e26f326effb7d0091ff8083d",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.spring-tx-6.2.18/jar/META-INF/license.txt",
+      "org.springframework.spring-tx-6.2.18/jar/META-INF/notice.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.spring-tx-6.2.18/jar/META-INF/license.txt": "0d1f1484da586390a2220f6de5e531d87057ebe8dc9412c3f7c6f973c656a781",
+      "org.springframework.spring-tx-6.2.18/jar/META-INF/notice.txt": "b7e99791d3f2f8bb95b91c48f87c194375f51f17f1e10630b62ad555d8739c3a"
+    }
+  },
+  {
+    "coordinate": "org.slf4j:slf4j-api:2.0.17",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17-sources.jar",
+    "sha256": "7b751d952061954d5abfed7181c1f645d336091b679891591d63329c622eb832",
+    "declared_licenses": [
+      {
+        "name": "MIT",
+        "url": "https://opensource.org/license/mit"
+      }
+    ],
+    "legal_files": [
+      "org.slf4j.slf4j-api-2.0.17/jar/META-INF/LICENSE.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "MIT",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Include copyright and permission notice in copies or substantial portions."
+    ],
+    "legal_file_sha256": {
+      "org.slf4j.slf4j-api-2.0.17/jar/META-INF/LICENSE.txt": "4e7f90c86ab51278228bce153122f1d8df30149d13ce9ef524c8444a84c32dcc"
+    }
+  },
+  {
+    "coordinate": "org.springframework:spring-aspects:6.2.18",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-aspects/6.2.18/spring-aspects-6.2.18.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-aspects/6.2.18/spring-aspects-6.2.18.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-aspects/6.2.18/spring-aspects-6.2.18-sources.jar",
+    "sha256": "dd833ae4c837bf90daff3d85212c8dff306d57f74f91a04a384930080b216ee7",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.spring-aspects-6.2.18/jar/META-INF/license.txt",
+      "org.springframework.spring-aspects-6.2.18/jar/META-INF/notice.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.spring-aspects-6.2.18/jar/META-INF/license.txt": "0d1f1484da586390a2220f6de5e531d87057ebe8dc9412c3f7c6f973c656a781",
+      "org.springframework.spring-aspects-6.2.18/jar/META-INF/notice.txt": "b7e99791d3f2f8bb95b91c48f87c194375f51f17f1e10630b62ad555d8739c3a"
+    }
+  },
+  {
+    "coordinate": "org.aspectj:aspectjweaver:1.9.25.1",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/aspectj/aspectjweaver/1.9.25.1/aspectjweaver-1.9.25.1.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/aspectj/aspectjweaver/1.9.25.1/aspectjweaver-1.9.25.1.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/aspectj/aspectjweaver/1.9.25.1/aspectjweaver-1.9.25.1-sources.jar",
+    "sha256": "4fe86fdc18faea571f29129c70eaad5d121363504a06d7907be88f6c60ba3116",
+    "declared_licenses": [
+      {
+        "name": "Eclipse Public License - v 2.0",
+        "url": "https://www.eclipse.org/org/documents/epl-2.0/EPL-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "org.aspectj.aspectjweaver-1.9.25.1/jar/LICENSE-AspectJ.adoc",
+      "org.aspectj.aspectjweaver-1.9.25.1/jar/licenses/LICENSE-BSD-3-CLAUSE.txt",
+      "org.aspectj.aspectjweaver-1.9.25.1/jar/licenses/LICENSE-EPL-2.0.txt",
+      "org.aspectj.aspectjweaver-1.9.25.1/jar/licenses/LICENSE-Apache-1.1.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "EPL-2.0 AND BSD-3-Clause AND Apache-1.1",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement.",
+      "Do not use contributor names to endorse derived products.",
+      "Provide covered component corresponding source under its license; preserve notices and identify modifications."
+    ],
+    "bundled_corresponding_source": "source/aspectj-1.9.25.1.tar.gz",
+    "legal_file_sha256": {
+      "org.aspectj.aspectjweaver-1.9.25.1/jar/LICENSE-AspectJ.adoc": "4e2c7d9f5cc62bfe8ca3461be6fd659f744f508af1207bf5d633fd5f4270bb98",
+      "org.aspectj.aspectjweaver-1.9.25.1/jar/licenses/LICENSE-BSD-3-CLAUSE.txt": "d01a0236c408fdab84e7ce7f5f91a221a6c41f5b1900980ef510d34b646fba89",
+      "org.aspectj.aspectjweaver-1.9.25.1/jar/licenses/LICENSE-EPL-2.0.txt": "0becf16567beb77fa252b7664631dd177c8f9a1889e48995b45379c7130e5303",
+      "org.aspectj.aspectjweaver-1.9.25.1/jar/licenses/LICENSE-Apache-1.1.txt": "bf39ff355cccc08dc6d1eff1fde8a3829caa03a9e00df32320ab1dddd1650491"
+    }
+  },
+  {
+    "coordinate": "org.springframework.boot:spring-boot-starter-validation:3.5.14",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-validation/3.5.14/spring-boot-starter-validation-3.5.14.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-validation/3.5.14/spring-boot-starter-validation-3.5.14.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-validation/3.5.14/spring-boot-starter-validation-3.5.14-sources.jar",
+    "sha256": "5a55643945331f9effe84579e1bac9f4a46d1bd6b8dae7bea92eb407b87271a9",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.boot.spring-boot-starter-validation-3.5.14/jar/META-INF/LICENSE.txt",
+      "org.springframework.boot.spring-boot-starter-validation-3.5.14/jar/META-INF/NOTICE.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": true,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.boot.spring-boot-starter-validation-3.5.14/jar/META-INF/LICENSE.txt": "7200000367e0e8b47822d563a5ddd2dd3a97cc05b32bd7dbcc7b4eeb92b76628",
+      "org.springframework.boot.spring-boot-starter-validation-3.5.14/jar/META-INF/NOTICE.txt": "c4c72eeb7d16be2176d6ceea25aedc6e1d9c8c892e74923deb5d9f51ee02f2e5"
+    }
+  },
+  {
+    "coordinate": "org.hibernate.validator:hibernate-validator:8.0.3.Final",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/hibernate/validator/hibernate-validator/8.0.3.Final/hibernate-validator-8.0.3.Final.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/hibernate/validator/hibernate-validator/8.0.3.Final/hibernate-validator-8.0.3.Final.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/hibernate/validator/hibernate-validator/8.0.3.Final/hibernate-validator-8.0.3.Final-sources.jar",
+    "sha256": "2ad24670fd08e21d3f43d3105d5326bd5ef6b01e819c5cd103823866b954517e",
+    "declared_licenses": [
+      {
+        "name": "Apache License 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "org.hibernate.validator.hibernate-validator-8.0.3.Final/upstream/license.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.hibernate.validator.hibernate-validator-8.0.3.Final/upstream/license.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  },
+  {
+    "coordinate": "jakarta.validation:jakarta.validation-api:3.0.2",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/jakarta/validation/jakarta.validation-api/3.0.2/jakarta.validation-api-3.0.2.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/jakarta/validation/jakarta.validation-api/3.0.2/jakarta.validation-api-3.0.2.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/jakarta/validation/jakarta.validation-api/3.0.2/jakarta.validation-api-3.0.2-sources.jar",
+    "sha256": "291c25e6910cc6a7ebd96d4c6baebf6d7c37676c5482c2d96146e901b62c1fc9",
+    "declared_licenses": [
+      {
+        "name": "Apache License 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "jakarta.validation.jakarta.validation-api-3.0.2/upstream/license.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "jakarta.validation.jakarta.validation-api-3.0.2/upstream/license.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  },
+  {
+    "coordinate": "org.springframework.boot:spring-boot-starter-tomcat:3.5.14",
+    "scope": "provided",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-tomcat/3.5.14/spring-boot-starter-tomcat-3.5.14.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-tomcat/3.5.14/spring-boot-starter-tomcat-3.5.14.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-tomcat/3.5.14/spring-boot-starter-tomcat-3.5.14-sources.jar",
+    "sha256": "aae94846717c78c245bece6e89c3514b3ef283cc14c79dad6fd796a368b5d119",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.boot.spring-boot-starter-tomcat-3.5.14/jar/META-INF/LICENSE.txt",
+      "org.springframework.boot.spring-boot-starter-tomcat-3.5.14/jar/META-INF/NOTICE.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": true,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.boot.spring-boot-starter-tomcat-3.5.14/jar/META-INF/LICENSE.txt": "7200000367e0e8b47822d563a5ddd2dd3a97cc05b32bd7dbcc7b4eeb92b76628",
+      "org.springframework.boot.spring-boot-starter-tomcat-3.5.14/jar/META-INF/NOTICE.txt": "c4c72eeb7d16be2176d6ceea25aedc6e1d9c8c892e74923deb5d9f51ee02f2e5"
+    }
+  },
+  {
+    "coordinate": "jakarta.annotation:jakarta.annotation-api:2.1.1",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/jakarta/annotation/jakarta.annotation-api/2.1.1/jakarta.annotation-api-2.1.1-sources.jar",
+    "sha256": "5f65fdaf424eee2b55e1d882ba9bb376be93fb09b37b808be6e22e8851c909fe",
+    "declared_licenses": [
+      {
+        "name": "EPL 2.0",
+        "url": "http://www.eclipse.org/legal/epl-2.0"
+      },
+      {
+        "name": "GPL2 w/ CPE",
+        "url": "https://www.gnu.org/software/classpath/license.html"
+      }
+    ],
+    "legal_files": [
+      "jakarta.annotation.jakarta.annotation-api-2.1.1/jar/META-INF/LICENSE.md",
+      "jakarta.annotation.jakarta.annotation-api-2.1.1/jar/META-INF/NOTICE.md"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "EPL-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Provide covered component corresponding source under its license; preserve notices and identify modifications."
+    ],
+    "bundled_corresponding_source": "source/jakarta.annotation-api-2.1.1.tar.gz",
+    "legal_file_sha256": {
+      "jakarta.annotation.jakarta.annotation-api-2.1.1/jar/META-INF/LICENSE.md": "6e1f002892b81cbe0647019b150c8a056efc1add565671a4f8af629b6cd2cc7b",
+      "jakarta.annotation.jakarta.annotation-api-2.1.1/jar/META-INF/NOTICE.md": "3852834ebb4c2e04ecc18c9d099a05eab72cbd6edf35fb191390be6306019b4c"
+    }
+  },
+  {
+    "coordinate": "org.apache.tomcat.embed:tomcat-embed-core:10.1.55",
+    "scope": "provided",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/apache/tomcat/embed/tomcat-embed-core/10.1.55/tomcat-embed-core-10.1.55.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/apache/tomcat/embed/tomcat-embed-core/10.1.55/tomcat-embed-core-10.1.55.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/apache/tomcat/embed/tomcat-embed-core/10.1.55/tomcat-embed-core-10.1.55-sources.jar",
+    "sha256": "82473f841824095e03f2c938c18707e44e388e34fb1735b2b338bb4f22fd54f0",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "org.apache.tomcat.embed.tomcat-embed-core-10.1.55/jar/META-INF/LICENSE",
+      "org.apache.tomcat.embed.tomcat-embed-core-10.1.55/jar/META-INF/NOTICE"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.apache.tomcat.embed.tomcat-embed-core-10.1.55/jar/META-INF/LICENSE": "b15780b4c93aef25618df419dcde6cc9646f497c29fc615c1b67b6fa3bb26a65",
+      "org.apache.tomcat.embed.tomcat-embed-core-10.1.55/jar/META-INF/NOTICE": "234d3234bb332895157270092fa2a11e80aa0b3d70d59e13de0eed4c2adb1790"
+    }
+  },
+  {
+    "coordinate": "org.apache.tomcat.embed:tomcat-embed-websocket:10.1.55",
+    "scope": "provided",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/apache/tomcat/embed/tomcat-embed-websocket/10.1.55/tomcat-embed-websocket-10.1.55.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/apache/tomcat/embed/tomcat-embed-websocket/10.1.55/tomcat-embed-websocket-10.1.55.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/apache/tomcat/embed/tomcat-embed-websocket/10.1.55/tomcat-embed-websocket-10.1.55-sources.jar",
+    "sha256": "81800431395fe2ef317fc14075ed49faaa64679a3458ee8791159111a1aa1b37",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "org.apache.tomcat.embed.tomcat-embed-websocket-10.1.55/jar/META-INF/LICENSE",
+      "org.apache.tomcat.embed.tomcat-embed-websocket-10.1.55/jar/META-INF/NOTICE"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.apache.tomcat.embed.tomcat-embed-websocket-10.1.55/jar/META-INF/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "org.apache.tomcat.embed.tomcat-embed-websocket-10.1.55/jar/META-INF/NOTICE": "0317acaa42a5e48bec061cf009cb5c8b4b8ff845f3c6ba548f67c5c22c29fc96"
+    }
+  },
+  {
+    "coordinate": "org.apache.tomcat.embed:tomcat-embed-el:10.1.55",
+    "scope": "provided",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/apache/tomcat/embed/tomcat-embed-el/10.1.55/tomcat-embed-el-10.1.55.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/apache/tomcat/embed/tomcat-embed-el/10.1.55/tomcat-embed-el-10.1.55.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/apache/tomcat/embed/tomcat-embed-el/10.1.55/tomcat-embed-el-10.1.55-sources.jar",
+    "sha256": "a527fe51c6f9428c5116f78fe28588e55357b4492309b51fb0453372da16fa5f",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "org.apache.tomcat.embed.tomcat-embed-el-10.1.55/jar/META-INF/LICENSE",
+      "org.apache.tomcat.embed.tomcat-embed-el-10.1.55/jar/META-INF/NOTICE"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": true,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.apache.tomcat.embed.tomcat-embed-el-10.1.55/jar/META-INF/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "org.apache.tomcat.embed.tomcat-embed-el-10.1.55/jar/META-INF/NOTICE": "0317acaa42a5e48bec061cf009cb5c8b4b8ff845f3c6ba548f67c5c22c29fc96"
+    }
+  },
+  {
+    "coordinate": "com.h2database:h2:2.3.232",
+    "scope": "runtime",
+    "jar_url": "https://repo.maven.apache.org/maven2/com/h2database/h2/2.3.232/h2-2.3.232.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/com/h2database/h2/2.3.232/h2-2.3.232.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/com/h2database/h2/2.3.232/h2-2.3.232-sources.jar",
+    "sha256": "8dae62d22db8982c3dcb3826edb9c727c5d302063a67eef7d63d82de401f07d3",
+    "declared_licenses": [
+      {
+        "name": "MPL 2.0",
+        "url": "https://www.mozilla.org/en-US/MPL/2.0/"
+      },
+      {
+        "name": "EPL 1.0",
+        "url": "https://opensource.org/licenses/eclipse-1.0.php"
+      }
+    ],
+    "legal_files": [
+      "com.h2database.h2-2.3.232/upstream/LICENSE.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "MPL-2.0",
+    "direct_dependency": true,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Provide covered component corresponding source under its license; preserve notices and identify modifications."
+    ],
+    "bundled_corresponding_source": "source/h2-2.3.232.tar.gz",
+    "legal_file_sha256": {
+      "com.h2database.h2-2.3.232/upstream/LICENSE.txt": "827b84bb8f84dbd60d1a8955cefab142d65cc17d267e32996db400138a1e0fcf"
+    }
+  },
+  {
+    "coordinate": "com.googlecode.owasp-java-html-sanitizer:owasp-java-html-sanitizer:20261110.1",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/com/googlecode/owasp-java-html-sanitizer/owasp-java-html-sanitizer/20261110.1/owasp-java-html-sanitizer-20261110.1.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/com/googlecode/owasp-java-html-sanitizer/owasp-java-html-sanitizer/20261110.1/owasp-java-html-sanitizer-20261110.1.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/com/googlecode/owasp-java-html-sanitizer/owasp-java-html-sanitizer/20261110.1/owasp-java-html-sanitizer-20261110.1-sources.jar",
+    "sha256": "1de1e1ff5848cc11474035be9884ed18558f626e10d169d9362b2826f6e03aeb",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      },
+      {
+        "name": "BSD 2-Clause License",
+        "url": "https://opensource.org/licenses/BSD-2-Clause"
+      }
+    ],
+    "legal_files": [
+      "com.googlecode.owasp-java-html-sanitizer.owasp-java-html-sanitizer-20261110.1/upstream/COPYING"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": true,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "com.googlecode.owasp-java-html-sanitizer.owasp-java-html-sanitizer-20261110.1/upstream/COPYING": "57b225910b0323f1a4c849062576dbad05bdb4a75a722b0d8daec5ec10736301"
+    }
+  },
+  {
+    "coordinate": "org.springframework.boot:spring-boot-starter-test:3.5.14",
+    "scope": "test",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-test/3.5.14/spring-boot-starter-test-3.5.14.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-test/3.5.14/spring-boot-starter-test-3.5.14.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-starter-test/3.5.14/spring-boot-starter-test-3.5.14-sources.jar",
+    "sha256": "44c7d5dd6b183e422261d8de809032b2b8a05eaec0236f207ed4ff9b0cca16dc",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.boot.spring-boot-starter-test-3.5.14/jar/META-INF/LICENSE.txt",
+      "org.springframework.boot.spring-boot-starter-test-3.5.14/jar/META-INF/NOTICE.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": true,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.boot.spring-boot-starter-test-3.5.14/jar/META-INF/LICENSE.txt": "7200000367e0e8b47822d563a5ddd2dd3a97cc05b32bd7dbcc7b4eeb92b76628",
+      "org.springframework.boot.spring-boot-starter-test-3.5.14/jar/META-INF/NOTICE.txt": "c4c72eeb7d16be2176d6ceea25aedc6e1d9c8c892e74923deb5d9f51ee02f2e5"
+    }
+  },
+  {
+    "coordinate": "org.springframework.boot:spring-boot-test:3.5.14",
+    "scope": "test",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-test/3.5.14/spring-boot-test-3.5.14.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-test/3.5.14/spring-boot-test-3.5.14.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-test/3.5.14/spring-boot-test-3.5.14-sources.jar",
+    "sha256": "3ad7bf414c966891c44cec61201f850137ead361767b68a89d4541e5a82888a3",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.boot.spring-boot-test-3.5.14/jar/META-INF/LICENSE.txt",
+      "org.springframework.boot.spring-boot-test-3.5.14/jar/META-INF/NOTICE.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.boot.spring-boot-test-3.5.14/jar/META-INF/LICENSE.txt": "7200000367e0e8b47822d563a5ddd2dd3a97cc05b32bd7dbcc7b4eeb92b76628",
+      "org.springframework.boot.spring-boot-test-3.5.14/jar/META-INF/NOTICE.txt": "c4c72eeb7d16be2176d6ceea25aedc6e1d9c8c892e74923deb5d9f51ee02f2e5"
+    }
+  },
+  {
+    "coordinate": "org.springframework.boot:spring-boot-test-autoconfigure:3.5.14",
+    "scope": "test",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-test-autoconfigure/3.5.14/spring-boot-test-autoconfigure-3.5.14.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-test-autoconfigure/3.5.14/spring-boot-test-autoconfigure-3.5.14.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-test-autoconfigure/3.5.14/spring-boot-test-autoconfigure-3.5.14-sources.jar",
+    "sha256": "b72a5657966a7ce43ff119f970114c273861df8fa29604d3d1c9c35b404364f6",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.boot.spring-boot-test-autoconfigure-3.5.14/jar/META-INF/LICENSE.txt",
+      "org.springframework.boot.spring-boot-test-autoconfigure-3.5.14/jar/META-INF/NOTICE.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.boot.spring-boot-test-autoconfigure-3.5.14/jar/META-INF/LICENSE.txt": "7200000367e0e8b47822d563a5ddd2dd3a97cc05b32bd7dbcc7b4eeb92b76628",
+      "org.springframework.boot.spring-boot-test-autoconfigure-3.5.14/jar/META-INF/NOTICE.txt": "c4c72eeb7d16be2176d6ceea25aedc6e1d9c8c892e74923deb5d9f51ee02f2e5"
+    }
+  },
+  {
+    "coordinate": "com.jayway.jsonpath:json-path:2.9.0",
+    "scope": "test",
+    "jar_url": "https://repo.maven.apache.org/maven2/com/jayway/jsonpath/json-path/2.9.0/json-path-2.9.0.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/com/jayway/jsonpath/json-path/2.9.0/json-path-2.9.0.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/com/jayway/jsonpath/json-path/2.9.0/json-path-2.9.0-sources.jar",
+    "sha256": "11a9ee6f88bb31f1450108d1cf6441377dec84aca075eb6bb2343be157575bea",
+    "declared_licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "com.jayway.jsonpath.json-path-2.9.0/upstream/SOURCE-COPYRIGHT-HEADER.txt",
+      "com.jayway.jsonpath.json-path-2.9.0/upstream/LICENSE-2.0.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "com.jayway.jsonpath.json-path-2.9.0/upstream/SOURCE-COPYRIGHT-HEADER.txt": "229b25c60ebe94caf8822cd4260add8516e2e557ccf402fbfd2a338af7d8da0a",
+      "com.jayway.jsonpath.json-path-2.9.0/upstream/LICENSE-2.0.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  },
+  {
+    "coordinate": "jakarta.xml.bind:jakarta.xml.bind-api:4.0.4",
+    "scope": "runtime",
+    "jar_url": "https://repo.maven.apache.org/maven2/jakarta/xml/bind/jakarta.xml.bind-api/4.0.4/jakarta.xml.bind-api-4.0.4.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/jakarta/xml/bind/jakarta.xml.bind-api/4.0.4/jakarta.xml.bind-api-4.0.4.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/jakarta/xml/bind/jakarta.xml.bind-api/4.0.4/jakarta.xml.bind-api-4.0.4-sources.jar",
+    "sha256": "c507ca69a8c6dd11bf4afeec9e0d412c4fa3933fffb0a84680ea5727e8472124",
+    "declared_licenses": [
+      {
+        "name": "Eclipse Distribution License - v 1.0",
+        "url": "http://www.eclipse.org/org/documents/edl-v10.php"
+      }
+    ],
+    "legal_files": [
+      "jakarta.xml.bind.jakarta.xml.bind-api-4.0.4/jar/META-INF/LICENSE.md",
+      "jakarta.xml.bind.jakarta.xml.bind-api-4.0.4/jar/META-INF/NOTICE.md"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "EDL-1.0 (BSD-3-Clause)",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Do not use contributor names to endorse derived products."
+    ],
+    "legal_file_sha256": {
+      "jakarta.xml.bind.jakarta.xml.bind-api-4.0.4/jar/META-INF/LICENSE.md": "dcbbdbb512a272b5f1e01e82225a23eba92406ec28f7b36e490057478d8d1570",
+      "jakarta.xml.bind.jakarta.xml.bind-api-4.0.4/jar/META-INF/NOTICE.md": "b8dab89e51c7aa1d7f355c1bebcdef97a8d4b4e4deb9d7307b9257c58aa0d7a0"
+    }
+  },
+  {
+    "coordinate": "jakarta.activation:jakarta.activation-api:2.1.4",
+    "scope": "runtime",
+    "jar_url": "https://repo.maven.apache.org/maven2/jakarta/activation/jakarta.activation-api/2.1.4/jakarta.activation-api-2.1.4.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/jakarta/activation/jakarta.activation-api/2.1.4/jakarta.activation-api-2.1.4.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/jakarta/activation/jakarta.activation-api/2.1.4/jakarta.activation-api-2.1.4-sources.jar",
+    "sha256": "c9db52100ce6c8aac95cc39075f95720d2e561b11f8051b81c121ad4effd7004",
+    "declared_licenses": [
+      {
+        "name": "EDL 1.0",
+        "url": "http://www.eclipse.org/org/documents/edl-v10.php"
+      }
+    ],
+    "legal_files": [
+      "jakarta.activation.jakarta.activation-api-2.1.4/jar/META-INF/LICENSE.md",
+      "jakarta.activation.jakarta.activation-api-2.1.4/jar/META-INF/NOTICE.md"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "EDL-1.0 (BSD-3-Clause)",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Do not use contributor names to endorse derived products."
+    ],
+    "legal_file_sha256": {
+      "jakarta.activation.jakarta.activation-api-2.1.4/jar/META-INF/LICENSE.md": "87eba02f8a415f1a25de6ca3ac6b5c77eb33f33f00ae5a5f9d6ee963147f7956",
+      "jakarta.activation.jakarta.activation-api-2.1.4/jar/META-INF/NOTICE.md": "9d80664e28e61982d66ea3f65474597088d71b76b4259f139bb44a7a184c26f2"
+    }
+  },
+  {
+    "coordinate": "net.minidev:json-smart:2.5.2",
+    "scope": "test",
+    "jar_url": "https://repo.maven.apache.org/maven2/net/minidev/json-smart/2.5.2/json-smart-2.5.2.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/net/minidev/json-smart/2.5.2/json-smart-2.5.2.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/net/minidev/json-smart/2.5.2/json-smart-2.5.2-sources.jar",
+    "sha256": "4fbdedb0105cedc7f766b95c297d2e88fb6a560da48f3bbaa0cc538ea8b7bf71",
+    "declared_licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "net.minidev.json-smart-2.5.2/upstream/SOURCE-COPYRIGHT-HEADER.txt",
+      "net.minidev.json-smart-2.5.2/upstream/LICENSE-2.0.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "net.minidev.json-smart-2.5.2/upstream/SOURCE-COPYRIGHT-HEADER.txt": "3ef7c5d6f7203b53e12d280fc2de4c77df7e0be627ee27eef1a16877988e247a",
+      "net.minidev.json-smart-2.5.2/upstream/LICENSE-2.0.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  },
+  {
+    "coordinate": "net.minidev:accessors-smart:2.5.2",
+    "scope": "test",
+    "jar_url": "https://repo.maven.apache.org/maven2/net/minidev/accessors-smart/2.5.2/accessors-smart-2.5.2.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/net/minidev/accessors-smart/2.5.2/accessors-smart-2.5.2.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/net/minidev/accessors-smart/2.5.2/accessors-smart-2.5.2-sources.jar",
+    "sha256": "9b8a7bc43861d6156c021166d941fb7dddbe4463e2fa5ee88077e4b01452a836",
+    "declared_licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "net.minidev.accessors-smart-2.5.2/upstream/SOURCE-COPYRIGHT-HEADER.txt",
+      "net.minidev.accessors-smart-2.5.2/upstream/LICENSE-2.0.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "net.minidev.accessors-smart-2.5.2/upstream/SOURCE-COPYRIGHT-HEADER.txt": "3ec42679f56788d3a106c757ebf8e6f0ac6ff9a350d87d560e9689113ff0db1a",
+      "net.minidev.accessors-smart-2.5.2/upstream/LICENSE-2.0.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  },
+  {
+    "coordinate": "org.ow2.asm:asm:9.7.1",
+    "scope": "test",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.7.1/asm-9.7.1.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.7.1/asm-9.7.1.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.7.1/asm-9.7.1-sources.jar",
+    "sha256": "8cadd43ac5eb6d09de05faecca38b917a040bb9139c7edeb4cc81c740b713281",
+    "declared_licenses": [
+      {
+        "name": "BSD-3-Clause",
+        "url": "https://asm.ow2.io/license.html"
+      }
+    ],
+    "legal_files": [
+      "org.ow2.asm.asm-9.7.1/upstream/SOURCE-COPYRIGHT-HEADER.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "BSD-3-Clause",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Do not use contributor names to endorse derived products."
+    ],
+    "legal_file_sha256": {
+      "org.ow2.asm.asm-9.7.1/upstream/SOURCE-COPYRIGHT-HEADER.txt": "34b8dd2e1b4b5f822ba633602676297fa82328d9438ba4d7336ec7393d212e06"
+    }
+  },
+  {
+    "coordinate": "org.assertj:assertj-core:3.27.7",
+    "scope": "test",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/assertj/assertj-core/3.27.7/assertj-core-3.27.7.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/assertj/assertj-core/3.27.7/assertj-core-3.27.7.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/assertj/assertj-core/3.27.7/assertj-core-3.27.7-sources.jar",
+    "sha256": "c4a445426c3c2861666863b842cc4ec7bbb1c4226fefd370b6d2fe83d6c4ff0f",
+    "declared_licenses": [
+      {
+        "name": "Apache-2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "org.assertj.assertj-core-3.27.7/upstream/SOURCE-COPYRIGHT-HEADER.txt",
+      "org.assertj.assertj-core-3.27.7/upstream/LICENSE-2.0.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.assertj.assertj-core-3.27.7/upstream/SOURCE-COPYRIGHT-HEADER.txt": "ffa9831e03de07a09a7220df6a8dc25b3a411d561e7ca01a497646acca8c9a7e",
+      "org.assertj.assertj-core-3.27.7/upstream/LICENSE-2.0.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  },
+  {
+    "coordinate": "org.awaitility:awaitility:4.2.2",
+    "scope": "test",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/awaitility/awaitility/4.2.2/awaitility-4.2.2.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/awaitility/awaitility/4.2.2/awaitility-4.2.2.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/awaitility/awaitility/4.2.2/awaitility-4.2.2-sources.jar",
+    "sha256": "e831fee30ed401e2208f1bd5a0ef9add538d9cb1103c0e43216691b647bde9c6",
+    "declared_licenses": [
+      {
+        "name": "Apache 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "org.awaitility.awaitility-4.2.2/upstream/SOURCE-COPYRIGHT-HEADER.txt",
+      "org.awaitility.awaitility-4.2.2/upstream/LICENSE-2.0.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.awaitility.awaitility-4.2.2/upstream/SOURCE-COPYRIGHT-HEADER.txt": "085c5f224c29fb3ffc6556f67bdc4d6812998104e377ee8f6ffbfd710bc990c9",
+      "org.awaitility.awaitility-4.2.2/upstream/LICENSE-2.0.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  },
+  {
+    "coordinate": "org.hamcrest:hamcrest:3.0",
+    "scope": "test",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/hamcrest/hamcrest/3.0/hamcrest-3.0.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/hamcrest/hamcrest/3.0/hamcrest-3.0.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/hamcrest/hamcrest/3.0/hamcrest-3.0-sources.jar",
+    "sha256": "5d66b6a4a680755cb6ed7cb104fa7835ef644667586ff0737adeb977c39ecdbc",
+    "declared_licenses": [
+      {
+        "name": "BSD-3-Clause",
+        "url": "https://raw.githubusercontent.com/hamcrest/JavaHamcrest/master/LICENSE"
+      }
+    ],
+    "legal_files": [
+      "org.hamcrest.hamcrest-3.0/jar/META-INF/LICENSE"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "BSD-3-Clause",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Do not use contributor names to endorse derived products."
+    ],
+    "legal_file_sha256": {
+      "org.hamcrest.hamcrest-3.0/jar/META-INF/LICENSE": "1710cf0fc79043bb1ea1e6b3af96a3e8def96c4239794a17b0b95966e75929b8"
+    }
+  },
+  {
+    "coordinate": "org.junit.jupiter:junit-jupiter:5.12.2",
+    "scope": "test",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter/5.12.2/junit-jupiter-5.12.2.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter/5.12.2/junit-jupiter-5.12.2.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter/5.12.2/junit-jupiter-5.12.2-sources.jar",
+    "sha256": "3854b3ad434906b827fec474aa0d8da8b56e9e56d5fc7f2e20fc3f12ec4be894",
+    "declared_licenses": [
+      {
+        "name": "Eclipse Public License v2.0",
+        "url": "https://www.eclipse.org/legal/epl-v20.html"
+      }
+    ],
+    "legal_files": [
+      "org.junit.jupiter.junit-jupiter-5.12.2/jar/META-INF/LICENSE-notice.md",
+      "org.junit.jupiter.junit-jupiter-5.12.2/jar/META-INF/LICENSE.md"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "EPL-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Provide covered component corresponding source under its license; preserve notices and identify modifications."
+    ],
+    "legal_file_sha256": {
+      "org.junit.jupiter.junit-jupiter-5.12.2/jar/META-INF/LICENSE-notice.md": "c7d843e0faf8a251278c9220f6b5326a42a01f08b855c1ec871bcef6211a7e2a",
+      "org.junit.jupiter.junit-jupiter-5.12.2/jar/META-INF/LICENSE.md": "5aa4cd44c111add178d1c2e2fe36d58a484012c80167df925f826cd64d411bf0"
+    }
+  },
+  {
+    "coordinate": "org.junit.jupiter:junit-jupiter-api:5.12.2",
+    "scope": "test",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/5.12.2/junit-jupiter-api-5.12.2.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/5.12.2/junit-jupiter-api-5.12.2.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-api/5.12.2/junit-jupiter-api-5.12.2-sources.jar",
+    "sha256": "0b9ca728e4bcd9adc57f29deb9556ff9ed5e08b4e8843b875aba4e4e3e04f092",
+    "declared_licenses": [
+      {
+        "name": "Eclipse Public License v2.0",
+        "url": "https://www.eclipse.org/legal/epl-v20.html"
+      }
+    ],
+    "legal_files": [
+      "org.junit.jupiter.junit-jupiter-api-5.12.2/jar/META-INF/LICENSE-notice.md",
+      "org.junit.jupiter.junit-jupiter-api-5.12.2/jar/META-INF/LICENSE.md"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "EPL-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Provide covered component corresponding source under its license; preserve notices and identify modifications."
+    ],
+    "legal_file_sha256": {
+      "org.junit.jupiter.junit-jupiter-api-5.12.2/jar/META-INF/LICENSE-notice.md": "c7d843e0faf8a251278c9220f6b5326a42a01f08b855c1ec871bcef6211a7e2a",
+      "org.junit.jupiter.junit-jupiter-api-5.12.2/jar/META-INF/LICENSE.md": "5aa4cd44c111add178d1c2e2fe36d58a484012c80167df925f826cd64d411bf0"
+    }
+  },
+  {
+    "coordinate": "org.opentest4j:opentest4j:1.3.0",
+    "scope": "test",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0-sources.jar",
+    "sha256": "48e2df636cab6563ced64dcdff8abb2355627cb236ef0bf37598682ddf742f1b",
+    "declared_licenses": [
+      {
+        "name": "The Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "org.opentest4j.opentest4j-1.3.0/jar/META-INF/COPYRIGHT",
+      "org.opentest4j.opentest4j-1.3.0/jar/META-INF/LICENSE"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.opentest4j.opentest4j-1.3.0/jar/META-INF/COPYRIGHT": "44f85b9787bc9bd2ac6e265fddabd969c60e281750226d52e83a9253656c001c",
+      "org.opentest4j.opentest4j-1.3.0/jar/META-INF/LICENSE": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08"
+    }
+  },
+  {
+    "coordinate": "org.junit.platform:junit-platform-commons:1.12.2",
+    "scope": "test",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-commons/1.12.2/junit-platform-commons-1.12.2.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-commons/1.12.2/junit-platform-commons-1.12.2.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-commons/1.12.2/junit-platform-commons-1.12.2-sources.jar",
+    "sha256": "e683a01e85dfabea520c056ac6015a6162756e602ec653c0da85e233f0afbc18",
+    "declared_licenses": [
+      {
+        "name": "Eclipse Public License v2.0",
+        "url": "https://www.eclipse.org/legal/epl-v20.html"
+      }
+    ],
+    "legal_files": [
+      "org.junit.platform.junit-platform-commons-1.12.2/jar/META-INF/LICENSE-notice.md",
+      "org.junit.platform.junit-platform-commons-1.12.2/jar/META-INF/LICENSE.md"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "EPL-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Provide covered component corresponding source under its license; preserve notices and identify modifications."
+    ],
+    "legal_file_sha256": {
+      "org.junit.platform.junit-platform-commons-1.12.2/jar/META-INF/LICENSE-notice.md": "c7d843e0faf8a251278c9220f6b5326a42a01f08b855c1ec871bcef6211a7e2a",
+      "org.junit.platform.junit-platform-commons-1.12.2/jar/META-INF/LICENSE.md": "5aa4cd44c111add178d1c2e2fe36d58a484012c80167df925f826cd64d411bf0"
+    }
+  },
+  {
+    "coordinate": "org.apiguardian:apiguardian-api:1.1.2",
+    "scope": "test",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2-sources.jar",
+    "sha256": "b509448ac506d607319f182537f0b35d71007582ec741832a1f111e5b5b70b38",
+    "declared_licenses": [
+      {
+        "name": "The Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "org.apiguardian.apiguardian-api-1.1.2/jar/META-INF/LICENSE"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.apiguardian.apiguardian-api-1.1.2/jar/META-INF/LICENSE": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    }
+  },
+  {
+    "coordinate": "org.junit.jupiter:junit-jupiter-params:5.12.2",
+    "scope": "test",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-params/5.12.2/junit-jupiter-params-5.12.2.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-params/5.12.2/junit-jupiter-params-5.12.2.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-params/5.12.2/junit-jupiter-params-5.12.2-sources.jar",
+    "sha256": "b219ffa949b90a71aa3b6c2b606456b82bca0b2089b7459c8ff461156ff59b0f",
+    "declared_licenses": [
+      {
+        "name": "Eclipse Public License v2.0",
+        "url": "https://www.eclipse.org/legal/epl-v20.html"
+      }
+    ],
+    "legal_files": [
+      "org.junit.jupiter.junit-jupiter-params-5.12.2/jar/META-INF/LICENSE-notice.md",
+      "org.junit.jupiter.junit-jupiter-params-5.12.2/jar/META-INF/LICENSE-univocity-parsers.md",
+      "org.junit.jupiter.junit-jupiter-params-5.12.2/jar/META-INF/LICENSE.md"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "EPL-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Provide covered component corresponding source under its license; preserve notices and identify modifications."
+    ],
+    "legal_file_sha256": {
+      "org.junit.jupiter.junit-jupiter-params-5.12.2/jar/META-INF/LICENSE-notice.md": "c7d843e0faf8a251278c9220f6b5326a42a01f08b855c1ec871bcef6211a7e2a",
+      "org.junit.jupiter.junit-jupiter-params-5.12.2/jar/META-INF/LICENSE-univocity-parsers.md": "d25d17d20162cce14cdbb467a0f6d75a35ba488a4144637b17392eaa8042c122",
+      "org.junit.jupiter.junit-jupiter-params-5.12.2/jar/META-INF/LICENSE.md": "5aa4cd44c111add178d1c2e2fe36d58a484012c80167df925f826cd64d411bf0"
+    }
+  },
+  {
+    "coordinate": "org.junit.jupiter:junit-jupiter-engine:5.12.2",
+    "scope": "test",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-engine/5.12.2/junit-jupiter-engine-5.12.2.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-engine/5.12.2/junit-jupiter-engine-5.12.2.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/junit/jupiter/junit-jupiter-engine/5.12.2/junit-jupiter-engine-5.12.2-sources.jar",
+    "sha256": "f576c06b8accde9985063b8bc80526cb980eec24dee0b7221fc8ddd7ace65800",
+    "declared_licenses": [
+      {
+        "name": "Eclipse Public License v2.0",
+        "url": "https://www.eclipse.org/legal/epl-v20.html"
+      }
+    ],
+    "legal_files": [
+      "org.junit.jupiter.junit-jupiter-engine-5.12.2/jar/META-INF/LICENSE-notice.md",
+      "org.junit.jupiter.junit-jupiter-engine-5.12.2/jar/META-INF/LICENSE.md"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "EPL-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Provide covered component corresponding source under its license; preserve notices and identify modifications."
+    ],
+    "legal_file_sha256": {
+      "org.junit.jupiter.junit-jupiter-engine-5.12.2/jar/META-INF/LICENSE-notice.md": "c7d843e0faf8a251278c9220f6b5326a42a01f08b855c1ec871bcef6211a7e2a",
+      "org.junit.jupiter.junit-jupiter-engine-5.12.2/jar/META-INF/LICENSE.md": "5aa4cd44c111add178d1c2e2fe36d58a484012c80167df925f826cd64d411bf0"
+    }
+  },
+  {
+    "coordinate": "org.junit.platform:junit-platform-engine:1.12.2",
+    "scope": "test",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-engine/1.12.2/junit-platform-engine-1.12.2.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-engine/1.12.2/junit-platform-engine-1.12.2.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-engine/1.12.2/junit-platform-engine-1.12.2-sources.jar",
+    "sha256": "cef0efcb5bd2e05e2b808d38bab5c655089c0c3001527376e74cb606a7911ec8",
+    "declared_licenses": [
+      {
+        "name": "Eclipse Public License v2.0",
+        "url": "https://www.eclipse.org/legal/epl-v20.html"
+      }
+    ],
+    "legal_files": [
+      "org.junit.platform.junit-platform-engine-1.12.2/jar/META-INF/LICENSE-notice.md",
+      "org.junit.platform.junit-platform-engine-1.12.2/jar/META-INF/LICENSE.md"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "EPL-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Provide covered component corresponding source under its license; preserve notices and identify modifications."
+    ],
+    "legal_file_sha256": {
+      "org.junit.platform.junit-platform-engine-1.12.2/jar/META-INF/LICENSE-notice.md": "c7d843e0faf8a251278c9220f6b5326a42a01f08b855c1ec871bcef6211a7e2a",
+      "org.junit.platform.junit-platform-engine-1.12.2/jar/META-INF/LICENSE.md": "5aa4cd44c111add178d1c2e2fe36d58a484012c80167df925f826cd64d411bf0"
+    }
+  },
+  {
+    "coordinate": "org.mockito:mockito-core:5.17.0",
+    "scope": "test",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/mockito/mockito-core/5.17.0/mockito-core-5.17.0.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/mockito/mockito-core/5.17.0/mockito-core-5.17.0.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/mockito/mockito-core/5.17.0/mockito-core-5.17.0-sources.jar",
+    "sha256": "dff59ad8c61b026ef86cc113f94f2301eb06caaf81dec30c78a96a1a65595c5e",
+    "declared_licenses": [
+      {
+        "name": "MIT",
+        "url": "https://opensource.org/licenses/MIT"
+      }
+    ],
+    "legal_files": [
+      "org.mockito.mockito-core-5.17.0/jar/LICENSE"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "MIT",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Include copyright and permission notice in copies or substantial portions."
+    ],
+    "legal_file_sha256": {
+      "org.mockito.mockito-core-5.17.0/jar/LICENSE": "fc37ea05c14706d13ec54d477a5c8c456aec1a5393779c683404b0151d04d7d7"
+    }
+  },
+  {
+    "coordinate": "net.bytebuddy:byte-buddy-agent:1.17.8",
+    "scope": "test",
+    "jar_url": "https://repo.maven.apache.org/maven2/net/bytebuddy/byte-buddy-agent/1.17.8/byte-buddy-agent-1.17.8.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/net/bytebuddy/byte-buddy-agent/1.17.8/byte-buddy-agent-1.17.8.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/net/bytebuddy/byte-buddy-agent/1.17.8/byte-buddy-agent-1.17.8-sources.jar",
+    "sha256": "5b17113e66e77ca6f8af07ff367c216df964a980f0e9f11e3b1aa793253aa64f",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "net.bytebuddy.byte-buddy-agent-1.17.8/jar/META-INF/LICENSE",
+      "net.bytebuddy.byte-buddy-agent-1.17.8/jar/META-INF/NOTICE"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "net.bytebuddy.byte-buddy-agent-1.17.8/jar/META-INF/LICENSE": "bb28c48e3e078166e91cfc2b6db7ffebb8a0973b9e23b3df060561292d8d69ec",
+      "net.bytebuddy.byte-buddy-agent-1.17.8/jar/META-INF/NOTICE": "cfb119f8db2decb24e756fddec0e089029eaa73a7be594b2dd9676433d95d6e5"
+    }
+  },
+  {
+    "coordinate": "org.objenesis:objenesis:3.3",
+    "scope": "test",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/objenesis/objenesis/3.3/objenesis-3.3.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/objenesis/objenesis/3.3/objenesis-3.3.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/objenesis/objenesis/3.3/objenesis-3.3-sources.jar",
+    "sha256": "02dfd0b0439a5591e35b708ed2f5474eb0948f53abf74637e959b8e4ef69bfeb",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "org.objenesis.objenesis-3.3/jar/META-INF/LICENSE",
+      "org.objenesis.objenesis-3.3/jar/META-INF/NOTICE"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.objenesis.objenesis-3.3/jar/META-INF/LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "org.objenesis.objenesis-3.3/jar/META-INF/NOTICE": "f566b3e321dba2709b90b7d041c0dc4493c9df6f5a6832b488be1c37124d2190"
+    }
+  },
+  {
+    "coordinate": "org.mockito:mockito-junit-jupiter:5.17.0",
+    "scope": "test",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/mockito/mockito-junit-jupiter/5.17.0/mockito-junit-jupiter-5.17.0.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/mockito/mockito-junit-jupiter/5.17.0/mockito-junit-jupiter-5.17.0.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/mockito/mockito-junit-jupiter/5.17.0/mockito-junit-jupiter-5.17.0-sources.jar",
+    "sha256": "5c5442f8aaaa8f03df03e4862a0d69205d1b41f5edbf7d5aa7a2486a61de49b7",
+    "declared_licenses": [
+      {
+        "name": "MIT",
+        "url": "https://opensource.org/licenses/MIT"
+      }
+    ],
+    "legal_files": [
+      "org.mockito.mockito-junit-jupiter-5.17.0/jar/LICENSE"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "MIT",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Include copyright and permission notice in copies or substantial portions."
+    ],
+    "legal_file_sha256": {
+      "org.mockito.mockito-junit-jupiter-5.17.0/jar/LICENSE": "fc37ea05c14706d13ec54d477a5c8c456aec1a5393779c683404b0151d04d7d7"
+    }
+  },
+  {
+    "coordinate": "org.skyscreamer:jsonassert:1.5.3",
+    "scope": "test",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/skyscreamer/jsonassert/1.5.3/jsonassert-1.5.3.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/skyscreamer/jsonassert/1.5.3/jsonassert-1.5.3.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/skyscreamer/jsonassert/1.5.3/jsonassert-1.5.3-sources.jar",
+    "sha256": "719095c07d4203961320da593441d8b3b643c18eb1d81aa98ea933bb7eb351ba",
+    "declared_licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "org.skyscreamer.jsonassert-1.5.3/upstream/SOURCE-COPYRIGHT-HEADER.txt",
+      "org.skyscreamer.jsonassert-1.5.3/upstream/LICENSE-2.0.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.skyscreamer.jsonassert-1.5.3/upstream/SOURCE-COPYRIGHT-HEADER.txt": "544a7b8f77bdbe05358bc986e3559ef58b61f77d9e50c6a5d072a8be1e529138",
+      "org.skyscreamer.jsonassert-1.5.3/upstream/LICENSE-2.0.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  },
+  {
+    "coordinate": "com.vaadin.external.google:android-json:0.0.20131108.vaadin1",
+    "scope": "test",
+    "jar_url": "https://repo.maven.apache.org/maven2/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1-sources.jar",
+    "sha256": "dfb7bae2f404cfe0b72b4d23944698cb716b7665171812a0a4d0f5926c0fac79",
+    "declared_licenses": [
+      {
+        "name": "Apache License 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "com.vaadin.external.google.android-json-0.0.20131108.vaadin1/upstream/SOURCE-COPYRIGHT-HEADER.txt",
+      "com.vaadin.external.google.android-json-0.0.20131108.vaadin1/upstream/LICENSE-2.0.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "com.vaadin.external.google.android-json-0.0.20131108.vaadin1/upstream/SOURCE-COPYRIGHT-HEADER.txt": "131e5d98bc2082b1f9919c648a7f097191afe4ebfc1d1e69693b4d1faf8d47f2",
+      "com.vaadin.external.google.android-json-0.0.20131108.vaadin1/upstream/LICENSE-2.0.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  },
+  {
+    "coordinate": "org.springframework:spring-core:6.2.18",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.2.18/spring-core-6.2.18.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.2.18/spring-core-6.2.18.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-core/6.2.18/spring-core-6.2.18-sources.jar",
+    "sha256": "8f4e9f833b952c9af78e7aa1e38d742df4471648e39bc5696d2f03c0543208d5",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.spring-core-6.2.18/jar/META-INF/license.txt",
+      "org.springframework.spring-core-6.2.18/jar/META-INF/notice.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0 AND BSD-3-Clause (bundled ASM)",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement.",
+      "Do not use contributor names to endorse derived products."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.spring-core-6.2.18/jar/META-INF/license.txt": "0d1f1484da586390a2220f6de5e531d87057ebe8dc9412c3f7c6f973c656a781",
+      "org.springframework.spring-core-6.2.18/jar/META-INF/notice.txt": "b7e99791d3f2f8bb95b91c48f87c194375f51f17f1e10630b62ad555d8739c3a"
+    }
+  },
+  {
+    "coordinate": "org.springframework:spring-jcl:6.2.18",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-jcl/6.2.18/spring-jcl-6.2.18.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-jcl/6.2.18/spring-jcl-6.2.18.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-jcl/6.2.18/spring-jcl-6.2.18-sources.jar",
+    "sha256": "c0c0f3b2a22799cc04b91419c0b057e6470d1c58e5f3827852e7defa36514f14",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.spring-jcl-6.2.18/jar/META-INF/license.txt",
+      "org.springframework.spring-jcl-6.2.18/jar/META-INF/notice.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.spring-jcl-6.2.18/jar/META-INF/license.txt": "0d1f1484da586390a2220f6de5e531d87057ebe8dc9412c3f7c6f973c656a781",
+      "org.springframework.spring-jcl-6.2.18/jar/META-INF/notice.txt": "b7e99791d3f2f8bb95b91c48f87c194375f51f17f1e10630b62ad555d8739c3a"
+    }
+  },
+  {
+    "coordinate": "org.springframework:spring-test:6.2.18",
+    "scope": "test",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-test/6.2.18/spring-test-6.2.18.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-test/6.2.18/spring-test-6.2.18.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/spring-test/6.2.18/spring-test-6.2.18-sources.jar",
+    "sha256": "805e5a1e1cf878980671c476a2e19ad53318577314b0e07337a1b7ee88cbe396",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.spring-test-6.2.18/jar/META-INF/license.txt",
+      "org.springframework.spring-test-6.2.18/jar/META-INF/notice.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.spring-test-6.2.18/jar/META-INF/license.txt": "0d1f1484da586390a2220f6de5e531d87057ebe8dc9412c3f7c6f973c656a781",
+      "org.springframework.spring-test-6.2.18/jar/META-INF/notice.txt": "b7e99791d3f2f8bb95b91c48f87c194375f51f17f1e10630b62ad555d8739c3a"
+    }
+  },
+  {
+    "coordinate": "org.xmlunit:xmlunit-core:2.10.4",
+    "scope": "test",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/xmlunit/xmlunit-core/2.10.4/xmlunit-core-2.10.4.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/xmlunit/xmlunit-core/2.10.4/xmlunit-core-2.10.4.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/xmlunit/xmlunit-core/2.10.4/xmlunit-core-2.10.4-sources.jar",
+    "sha256": "208e0cee82aedd9183937e4b9ae44b83884179f724a706bef5795477acfcca91",
+    "declared_licenses": [
+      {
+        "name": "The Apache Software License, Version 2.0",
+        "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"
+      }
+    ],
+    "legal_files": [
+      "org.xmlunit.xmlunit-core-2.10.4/upstream/SOURCE-COPYRIGHT-HEADER.txt",
+      "org.xmlunit.xmlunit-core-2.10.4/upstream/LICENSE-2.0.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.xmlunit.xmlunit-core-2.10.4/upstream/SOURCE-COPYRIGHT-HEADER.txt": "13649cae20e026fadd04018a134c70f33b0554545e94fd27da66e2d20aab1ef2",
+      "org.xmlunit.xmlunit-core-2.10.4/upstream/LICENSE-2.0.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    }
+  },
+  {
+    "coordinate": "org.springframework.security:spring-security-test:6.5.10",
+    "scope": "test",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-test/6.5.10/spring-security-test-6.5.10.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-test/6.5.10/spring-security-test-6.5.10.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-test/6.5.10/spring-security-test-6.5.10-sources.jar",
+    "sha256": "e4b405faaec8f218f5c16b5b8873b4bba6361ea0773227741061f848985d3521",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.security.spring-security-test-6.5.10/jar/META-INF/LICENSE.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": true,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.security.spring-security-test-6.5.10/jar/META-INF/LICENSE.txt": "7200000367e0e8b47822d563a5ddd2dd3a97cc05b32bd7dbcc7b4eeb92b76628"
+    }
+  },
+  {
+    "coordinate": "org.springframework.security:spring-security-core:6.5.10",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-core/6.5.10/spring-security-core-6.5.10.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-core/6.5.10/spring-security-core-6.5.10.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-core/6.5.10/spring-security-core-6.5.10-sources.jar",
+    "sha256": "92dd1ec1cf39ca18573f8e05114ff6c65368e9dcffa16cab6241858c89cc0bfc",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.security.spring-security-core-6.5.10/jar/META-INF/LICENSE.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.security.spring-security-core-6.5.10/jar/META-INF/LICENSE.txt": "7200000367e0e8b47822d563a5ddd2dd3a97cc05b32bd7dbcc7b4eeb92b76628"
+    }
+  },
+  {
+    "coordinate": "org.springframework.security:spring-security-crypto:6.5.10",
+    "scope": "compile",
+    "jar_url": "https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-crypto/6.5.10/spring-security-crypto-6.5.10.jar",
+    "pom_url": "https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-crypto/6.5.10/spring-security-crypto-6.5.10.pom",
+    "source_url": "https://repo.maven.apache.org/maven2/org/springframework/security/spring-security-crypto/6.5.10/spring-security-crypto-6.5.10-sources.jar",
+    "sha256": "76aa4b5cd32ab4dbbd03348b619ee01f8a86f0f5b30591a04e80e44da8fb84f2",
+    "declared_licenses": [
+      {
+        "name": "Apache License, Version 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0"
+      }
+    ],
+    "legal_files": [
+      "org.springframework.security.spring-security-crypto-6.5.10/jar/META-INF/LICENSE.txt"
+    ],
+    "source_url_http_status": 200,
+    "selected_license": "Apache-2.0",
+    "direct_dependency": false,
+    "mandatory_license_fee": false,
+    "redistribution_obligations": [
+      "Retain license, copyright and disclaimer text; retain bundled third-party notices.",
+      "Retain NOTICE and mark changes to modified upstream files; no trademark endorsement."
+    ],
+    "legal_file_sha256": {
+      "org.springframework.security.spring-security-crypto-6.5.10/jar/META-INF/LICENSE.txt": "7200000367e0e8b47822d563a5ddd2dd3a97cc05b32bd7dbcc7b4eeb92b76628"
+    }
+  }
+]

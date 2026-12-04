@@ -1,0 +1,113 @@
+LOCALLY PACKAGED FRONTEND LIBRARIES
+
+These are unmodified upstream distribution files, not CDN dependencies.
+frontend-provenance.json records exact versions, verified source URLs, npm
+integrity values, distribution SHA-256 values, and individual packaged file
+SHA-256 values. All npm archives were checked against registry integrity
+metadata before copying files. Original copyright/license headers are retained.
+
+Library                 Version    License       License directory
+jQuery                  3.6.0      MIT           jquery-3.6.0
+  bundled Sizzle                   MIT           jquery-3.6.0/external/sizzle
+jQuery UI               1.13.0     MIT           jquery-ui-dist-1.13.0
+Bootstrap               5.3.8      MIT           bootstrap-5.3.8
+  bundled Popper core   2.11.8     MIT           popperjs-core-2.11.8
+DataTables              1.13.11    MIT           datatables.net-1.13.11
+DataTables Bootstrap 5  1.13.11    MIT           datatables.net-bs5-1.13.11
+TinyMCE                 5.10.9     LGPL-2.1      tinymce-5.10.9
+Moment                  2.29.4     MIT           moment-2.29.4
+D3                      3.5.17     BSD-3-Clause  d3-3.5.17
+Semantic UI CSS         2.2.7      MIT           semantic-ui-css-2.2.7
+
+Retain the supplied MIT copyright and permission notices in copies or
+substantial portions. D3's BSD license requires retaining its notice,
+conditions and disclaimer in source distributions, reproducing them in
+binary-distribution documentation/materials, and observing its no-endorsement
+condition. Preserve these license files when redistributing the WAR.
+
+Semantic UI is deliberately limited to label.min.css and statistic.min.css;
+these components have no external font/image URLs. jQuery UI includes the
+images referenced by its CSS. Bootstrap includes Popper in its bundle.
+TinyMCE includes all themes, plugins, icons and skins from the open-source npm
+distribution, including silver, default icons and oxide; no premium package
+or cloud service was added. Unrelated npm examples, tests and build outputs
+are not installed as runtime assets.
+
+TINYMCE LGPL SOURCE AND REPLACEMENT
+
+TinyMCE is supplied under the open-source LGPL-2.1 option, not a commercial
+license. Its unmodified upstream LGPL text is tinymce-5.10.9/license.txt;
+the accompanying GPL version 2 text is tinymce-5.10.9/GPL-2.0.txt.
+
+The complete, unmodified corresponding source archive is included alongside
+this notice as tinymce-5.10.9-source.tar.gz. This is the official 5.10.9 Git
+tag archive from https://github.com/tinymce/tinymce, containing the TypeScript
+monorepo, editor/plugins/themes/icons/skin sources, build scripts, package
+manifests, yarn.lock, CONTRIBUTING.md and original notices. It is not merely
+the minified runtime or an offer to download source later. Archive origin and
+SHA-256 are in frontend-provenance.json. Source-only tooling in this archive
+is not an application runtime dependency.
+
+The application WAR places these notices and source at its root under
+META-INF/licenses/. Extract
+tinymce-5.10.9-source.tar.gz with tar -xzf. To rebuild the library itself,
+follow the included CONTRIBUTING.md: install a compatible Node.js and Yarn
+Classic toolchain, run yarn in the extracted tinymce-5.10.9 directory, then
+yarn build. Upstream describes output in modules/tinymce/js and distribution
+ZIP files in modules/tinymce/dist. These optional library-development steps
+are not required to build or run this Java application.
+
+Recipients may modify TinyMCE and use their modified compatible library.
+Replace src/main/resources/static/vendor/tinymce/ with the rebuilt
+open-source distribution (preserving the tinymce.min.js, themes, plugins,
+icons and skins layout), then repackage the application. Alternatively,
+replace WEB-INF/classes/static/vendor/tinymce/ in an extracted WAR and
+repackage/redeploy it. The application loads ordinary separate JavaScript
+files and does not embed TinyMCE into an application-only bundle; replacing
+these files is the JavaScript equivalent of relinking. Keep all required
+notices, and identify any changes when distributing modified TinyMCE.
+
+Distribution terms must permit modification for the recipient's own use
+and reverse engineering for debugging such modifications as required by
+LGPL section 6. Do not prohibit replacing these library files. Redistribute
+the included corresponding source and license notices with the library/WAR;
+if TinyMCE is modified, provide its updated corresponding source under the
+LGPL as well. This notice does not impose LGPL licensing on unrelated
+application code or grant rights to any premium plugins.
+
+EXACT-VERSION SECURITY EXCEPTIONS
+
+The requested versions are pinned intentionally; no version was substituted.
+The required advisory-database tool was called before acquisition, including
+the actual jquery-ui-dist and semantic-ui-css package names and the Popper
+component. Because that tool did not report all applicable advisories,
+frontend-advisories.json also preserves exact-version GitHub Advisory
+Database API query results, severity, affected ranges and links.
+
+Applicable advisories reported on 2026-12-04:
+
+jQuery UI 1.13.0:
+  GHSA-h6gj-6jjq-h8g9 -- checkboxradio refresh XSS (fixed upstream in 1.13.2).
+
+Moment 2.29.4:
+  GHSA-4p3w-j4w9-5jqw -- crafted non-string locale path traversal
+  (fixed upstream in 2.31.0). Locale loading is primarily a Node.js concern;
+  this application ships the browser minified distribution, not Node locale
+  loading. Still recorded rather than silently discarding the finding.
+
+TinyMCE 5.10.9:
+  GHSA-vg35-5wq7-3x7w -- media data-mce-object XSS.
+  GHSA-v98h-vmpc-fpqv -- mce:protected comment XSS.
+  GHSA-q742-qvgc-gc2f -- data-mce-* src/href/style XSS.
+  GHSA-9hcv-j9pv-qmph -- noneditable_regexp XSS.
+  GHSA-w9jx-4g6g-rp7x -- noscript XSS.
+  GHSA-438c-3975-5x3f -- iframe handling XSS.
+  GHSA-5359-pvf2-pw78 -- external SVG object/embed XSS.
+
+These findings remain unresolved in the mandated versions. Do not treat
+TinyMCE as an HTML sanitizer or render editor output as trusted HTML.
+Keep rich-text input/output untrusted and escape it, or use a maintained
+server-side allowlist sanitizer before any HTML rendering. Avoid enabling
+unused media/noneditable features. Do not refresh checkboxradio controls
+with attacker-controlled labels. No advisory matches were returned for
+the other exact queried packages; that is not a security guarantee.
