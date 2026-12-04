@@ -3,6 +3,84 @@
 Verification date: 2026-12-04. This application deliberately preserves the
 requested versions for **isolated compatibility testing, not production**.
 
+## Build and automated verification results
+
+The final complete `mvn clean package` was executed using OpenJDK 21 and Maven
+3.9.8 and succeeded:
+
+| Test class | Tests | Failures / errors / skipped |
+|---|---:|---|
+| DatabaseEnvironmentInitializerTest | 17 | 0 / 0 / 0 |
+| HtmlSanitizerTest | 14 | 0 / 0 / 0 |
+| SecurityIntegrationTest | 57 | 0 / 0 / 0 |
+| TaskApiIntegrationTest | 28 | 0 / 0 / 0 |
+| TaskRepositoryTest | 6 | 0 / 0 / 0 |
+| **Total** | **122** | **0 / 0 / 0** |
+
+Coverage includes context startup and 15 samples, H2 persistence and timestamps,
+CRUD and statistics, invalid input/calendar dates, server-side sanitisation,
+form authentication, session/logout, unauthenticated/forbidden API responses,
+CSRF, local frontend resources, UTF-8 and non-root context paths. Credential
+tests cover missing, empty and whitespace-only variables for both bootstrap
+paths, rejecting datasource/property lookalikes and confirming OS precedence.
+Test credentials live only in `src/test/resources`; they are not packaged.
+
+Artifact: **`target/task-manager.war`**, **111,982,296 bytes** (approximately
+106.8 MiB). SHA-256:
+`cab771a9bdf21e83c6374e1c03ca1fae3cd9733f1d87638ed8bde7619d2b3f27`.
+The size intentionally includes corresponding-source archives, including
+Hibernate, AspectJ and TinyMCE, rather than relying on a future source offer.
+Maven dependency-tree and effective-POM reports were regenerated under `target/`.
+
+Secret scanning passed for authored files and all packaged vendor/legal/source
+files. An independent static code review reported no significant findings.
+**CodeQL could not complete**: two attempts failed in its infrastructure while
+running `git diff`, with a Git timeout/SIGPIPE before analysis began. No clean
+CodeQL result is claimed; rerun that analysis in an environment able to process
+the initial vendor/source-distribution diff.
+
+### WAR inspection
+
+The final ZIP was inspected directly:
+
+* **67** application JARs in `WEB-INF/lib`, including every backend version
+  listed below and only the H2 database driver.
+* **No** Tomcat or Servlet-implementation JARs in `WEB-INF/lib`, no executable
+  Boot loader, no test configuration and no duplicate ZIP entry names.
+* **206** local vendor resource files, including DataTables' Bootstrap 5
+  integration, jQuery UI images and the complete free TinyMCE distribution.
+* **207** files at WAR-root `META-INF/licenses/`, including notices,
+  redistribution instructions, exact dependency inventories and source archives.
+* Manifest reports Maven WAR Plugin 3.4.0, `Build-Jdk-Spec: 21`,
+  `Implementation-Title: task-manager` and version 1.0.0.
+* Maven's resolved tree and inspected JAR filenames agree on the mandatory
+  versions; no conflicting mandatory versions or other database drivers occur.
+
+### External Tomcat and browser results
+
+The generated standard WAR was actually deployed to external **Apache Tomcat
+10.1.55 on OpenJDK 21**, not an embedded server. Both `/task-manager/` and an
+alternate `/alternate-board/` context were exercised.
+
+Real session-cookie and CSRF requests verified login/logout, CRUD, 400/404
+responses, HTML sanitisation, status statistics and UTF-8 Unicode roundtrips.
+The clean-browser run verified local TinyMCE initialisation, rich Unicode
+content, link-dialog keyboard focus, date picker and create/update/delete with
+chart transitions `(6,5,5)` → `(5,5,6)` → `(5,5,5)`. Counts returned to 15.
+Moment timestamps and Semantic components rendered correctly. DataTables search,
+ascending/descending sort, next-page navigation, status filtering, priority
+filtering and combined filters were exercised against the loaded dataset.
+Final navigation/editor usage produced **zero console
+errors or warnings**, **zero remote requests** and **zero failed resources**;
+the generated login page emitted only a browser autocomplete suggestion.
+
+External deployment also failed clearly in four independent OS-environment
+cases: missing username, empty username, missing password with a valid username,
+and empty password with a valid username. The failed application did not become
+available. To verify the lifecycle rather than just deleting test data, a task
+was created (total 16), the final WAR/JVM was restarted, and the database returned
+to 15 samples with five tasks per status and the added title absent.
+
 ## Resolution and active usage
 
 The project inherits Spring Boot's 3.5.14 dependency management. Its BOM supplies
